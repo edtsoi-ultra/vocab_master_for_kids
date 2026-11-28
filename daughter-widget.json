@@ -1,7 +1,7 @@
 {
   "service": "daughter-school",
   "student": "琳琳 2A",
-  "updated": "2026-11-27T22:29:34.924009+00:00",
+  "updated": "2026-11-28T22:29:41.188421+00:00",
   "homework": [
     {
       "key": "ENG_SING_1",
@@ -12,7 +12,7 @@
       "subject_en": "English",
       "title_en": "Thanksgiving Singing Contest",
       "due_display": "11月26日 (四)",
-      "days_left": -2
+      "days_left": -3
     }
   ],
   "upcoming": [
@@ -27,22 +27,13 @@
       "subject_en": "Chinese",
       "title_en": "Chinese Dictation",
       "date_display": "12月10日 (四)",
-      "days_left": 12
+      "days_left": 11
     }
   ],
   "notices": {
-    "new_count": 1,
-    "latest_title": "航天AI科普班招生",
-    "latest_date": "2026-12-02",
-    "items": [
-      {
-        "code": "2627-185",
-        "title": "航天AI科普班招生",
-        "brief": "航天AI科普班招生",
-        "deadline": "2026-12-02",
-        "deadline_display": "12月2日 (三)",
-        "days_left": 4
-      }
-    ]
+    "new_count": 0,
+    "latest_title": "",
+    "latest_date": "",
+    "items": []
   }
 }
