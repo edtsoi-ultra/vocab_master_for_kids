@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-27T22:14:17.844509+00:00",
+ "updated": "2026-11-29T13:28:48.929984+00:00",
  "technical": {
   "status": "ok",
   "data_date": "2026-11-27",
@@ -346,8 +346,8 @@
   }
  },
  "sentiment": {
-  "as_of": "2026-11-22",
-  "note": "2026-11-22 週報採集：wishlist 三組為本週實測；Mag7 市場組仍沿用舊值（週報 Mag7 只做簡表，不做輿情深挖）。輿情異動 gate：SNDK 市場組 中性→偏淡（neg 0.27→0.73，+46pp），觸發 gate (b) 單週負面率跳升 >=20pp，列為本週異動；翻轉上週無同一新狀態初步跡象，(a) 不成立，但 (b) 已足夠。SPCX 市場組維持偏好（neg 0.18→0.10）。SNDK 顧客組、SPCX 顧客組本週樣本不足（N<5），不發狀態，上週 pending（SNDK 顧客 中性、SPCX 顧客 偏淡）未確認，留待下週。兩隻員工組繼續樣本不足。",
+  "as_of": "2026-11-29",
+  "note": "2026-11-29 週報採集：SNDK 市場組 偏淡→中性（neg 0.73→0.48，-25pp）：反彈週分歧極大（Elliott Wave 看 $40-60 vs 2-4x P/E 超賣論），BNP Paribas 11-24 指記憶體供需或 2027 中平衡、TrendForce 11-27 指 DRAM 漲幅收窄，利淡未除但洗版式恐慌退卻。Gate：翻轉但上週 pending 係偏淡（唔係新狀態中性），(a) 不成立；負面率係下跌唔係跳升，(b) 不成立——未達 gate，不作異動放大；新狀態中性記 pending 待下週確認。SPCX 市場組維持偏好（neg 0.10→0.17）：Jefferies 11-23 Buy $210 新覆蓋主導，12-08 解禁 7.976 億股係主要質疑。兩隻顧客組及員工組本週無新樣本（N=0），樣本不足，舊 pending（SNDK 顧客 中性、SPCX 顧客 偏淡）未確認保留。",
   "states": {
    "AAPL": {
     "market": {
@@ -398,43 +398,43 @@
     }
    },
    "SNDK": {
-    "customer": {
-     "conf": "樣本不足",
-     "driver": "本週無新獨立評測（N=1：Amazon 綜合 4.2★/4,726 評，褒貶參半，11-18 更新）；Extreme Pro USB4 評測好壞參半（極速快、持續寫入失望、4K 隨機寫入倒退）、舊款故障史仍被翻提",
-     "neg_rate": null,
-     "state": "樣本不足"
+    "market": {
+     "conf": "低信心",
+     "driver": "N=30（IG/Threads/FB 熱帖，按互動量取，關鍵詞抽取），neg 0.48：反彈週多空分歧——Elliott Wave 看 Wave 5 到 $40、BNP/TrendForce 2027 供需平衡論 vs 2-4x P/E、$939億長約、Strong Buy 共識（均目標 ~$227）；上週 偏淡→中性，neg -25pp，未達異動 gate，記 pending 中性",
+     "neg_rate": 0.48,
+     "state": "中性"
     },
     "employee": {
      "conf": "樣本不足",
-     "driver": "本週 Glassdoor／Blind 無新帖（N=0）；近兩週 Jobstore 新增 3 則（11-03/05，3.6–3.9★）：工程文化獲讚、管理層決策慢、晉升停滯；背景：Glassdoor 3.4★、62%推薦、44%正面展望，上次裁員 2026-08",
+     "driver": "本週 Glassdoor／Blind 無新帖（N=0）；背景不變：Glassdoor 3.4★、62%推薦、44%正面展望，近兩週 Jobstore 3 則（工程文化讚、管理決策慢、晉升停滯）",
      "neg_rate": null,
      "state": "樣本不足"
     },
-    "market": {
-     "conf": "低信心",
-     "driver": "N=30（IG/Threads/FB 熱帖，按互動量取，關鍵詞抽取），neg 0.73：TrendForce 削 NAND 2027 預測 + 8拆1 後首日 -16%，拆股混淆（-90% 截圖洗版）疊加記憶體見頂論；上週 中性→偏淡，neg +46pp，觸發異動 gate (b)",
-     "neg_rate": 0.73,
-     "state": "偏淡"
+    "customer": {
+     "conf": "樣本不足",
+     "driver": "本週無新獨立評測（N=0）；上週 pending 中性未確認保留；主題不變：Extreme Pro USB4 極速快但持續寫入／4K 隨機寫入倒退、舊款故障史",
+     "neg_rate": null,
+     "state": "樣本不足"
     }
    },
    "SPCX": {
-    "customer": {
-     "conf": "樣本不足",
-     "driver": "本週無新增 Starlink 加價投訴樣本（N=0）；上週 偏淡 pending 未確認；動態定價反彈（Residential Max $130→$156）仍是未解決主題，需下週再確認",
-     "neg_rate": null,
-     "state": "樣本不足"
+    "market": {
+     "conf": "低信心",
+     "driver": "N=30（IG/Threads/FB 熱帖，按互動量取，關鍵詞抽取），neg 0.17：Jefferies 11-23 Buy $210 新覆蓋（+64% 上行）主導好氣氛，Starship 回收餘溫；質疑集中 12-08 解禁 7.976 億股 + Q3 自由現金流 -$100億；維持偏好",
+     "neg_rate": 0.17,
+     "state": "偏好"
     },
     "employee": {
      "conf": "樣本不足",
-     "driver": "本週 Blind 無新評論（N=0）；最新一則 11-03（4.0★）：學習機會多、WLB 是禁忌詞；背景：Blind 3.5★、WLB 2.2★，工時長為長期主調",
+     "driver": "本週 Blind 無新評論（N=0）；最新 11-03（4.0★）：學習機會多、WLB 是禁忌詞；背景 Blind 3.5★、WLB 2.2★",
      "neg_rate": null,
      "state": "樣本不足"
     },
-    "market": {
-     "conf": "低信心",
-     "driver": "N=30（IG/Threads/FB 熱帖，按互動量取，關鍵詞抽取），neg 0.10：Starship Flight 15 成功回收上面級 + Q3 破紀錄抵銷週五 AI 拋售 -7.7%；估值貴（~39x P/S）仍是主要質疑",
-     "neg_rate": 0.1,
-     "state": "偏好"
+    "customer": {
+     "conf": "樣本不足",
+     "driver": "本週無新增 Starlink 加價投訴樣本（N=0）；上週 偏淡 pending 未確認保留；動態定價（Residential Max $130→$156）仍是未解決主題",
+     "neg_rate": null,
+     "state": "樣本不足"
     }
    },
    "TSLA": {
