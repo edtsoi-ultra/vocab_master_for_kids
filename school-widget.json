@@ -1,7 +1,7 @@
 {
   "service": "daughter-school",
   "student": "2A",
-  "updated": "2026-12-01T10:06:36.157381+00:00",
+  "updated": "2026-12-01T22:29:37.873365+00:00",
   "homework": [],
   "upcoming": [
     {
@@ -15,7 +15,7 @@
       "subject_en": "Chinese",
       "title_en": "Chinese Dictation",
       "date_display": "12月10日 (四)",
-      "days_left": 9
+      "days_left": 8
     }
   ],
   "notices": {
