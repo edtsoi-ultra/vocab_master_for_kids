@@ -1,7 +1,7 @@
 {
   "service": "daughter-school-detail",
   "student": "2A",
-  "updated": "2026-12-01T10:06:39.939474+00:00",
+  "updated": "2026-12-01T22:29:47.100732+00:00",
   "upcoming": [
     {
       "key": "CHI_DICT_20261210",
@@ -13,7 +13,7 @@
       "title_en": "Chinese Dictation",
       "date": "2026-12-10",
       "date_display": "12月10日 (四)",
-      "days_left": 9,
+      "days_left": 8,
       "scope": "二上二冊第十一、十二課",
       "detail": "第四次默書（12月10日，星期四）範圍 — 詞語：二上二冊第十一、十二課（12 個）；讀默課文：第十一課第二段；背默課文：第十二課第三段；考考你：老師抽五個詞組，默方格內的詞語。",
       "words": [
