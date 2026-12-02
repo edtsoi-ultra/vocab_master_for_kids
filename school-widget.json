@@ -1,7 +1,7 @@
 {
   "service": "daughter-school",
   "student": "2A",
-  "updated": "2026-12-02T10:05:23.819149+00:00",
+  "updated": "2026-12-02T18:22:58.474812+08:00",
   "homework": [],
   "upcoming": [
     {
@@ -19,9 +19,26 @@
     }
   ],
   "notices": {
-    "new_count": 0,
-    "latest_title": "",
-    "latest_date": "",
-    "items": []
+    "new_count": 2,
+    "latest_title": "家長足球隊",
+    "latest_date": "2026-12-08",
+    "items": [
+      {
+        "code": "2627-208",
+        "title": "家長足球隊",
+        "brief": "家長足球隊",
+        "deadline": "2026-12-08",
+        "deadline_display": "12月8日 (二)",
+        "days_left": 6
+      },
+      {
+        "code": "2627-219",
+        "title": "聖誕假期前有關學校事宜溫馨提示 通告",
+        "brief": "聖誕假期前有關學校事宜溫馨提示 通告",
+        "deadline": "2026-12-11",
+        "deadline_display": "12月11日 (五)",
+        "days_left": 9
+      }
+    ]
   }
 }
