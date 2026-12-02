@@ -1,7 +1,7 @@
 {
   "service": "daughter-school",
   "student": "琳琳 2A",
-  "updated": "2026-12-02T18:22:58.474812+08:00",
+  "updated": "2026-12-02T22:29:37.216589+00:00",
   "homework": [
     {
       "key": "ENG_SING_1",
@@ -12,7 +12,7 @@
       "subject_en": "English",
       "title_en": "Thanksgiving Singing Contest",
       "due_display": "11月26日 (四)",
-      "days_left": -6
+      "days_left": -7
     }
   ],
   "upcoming": [
@@ -27,7 +27,7 @@
       "subject_en": "Chinese",
       "title_en": "Chinese Dictation",
       "date_display": "12月10日 (四)",
-      "days_left": 8
+      "days_left": 7
     }
   ],
   "notices": {
@@ -41,7 +41,7 @@
         "brief": "家長足球隊",
         "deadline": "2026-12-08",
         "deadline_display": "12月8日 (二)",
-        "days_left": 6
+        "days_left": 5
       },
       {
         "code": "2627-219",
@@ -49,7 +49,7 @@
         "brief": "聖誕假期前有關學校事宜溫馨提示 通告",
         "deadline": "2026-12-11",
         "deadline_display": "12月11日 (五)",
-        "days_left": 9
+        "days_left": 8
       }
     ]
   }
