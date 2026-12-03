@@ -1,5 +1,156 @@
 {
   "service": "card-repayment",
-  "updated": "2026-12-01T09:26:58.543360+08:00",
-  "cards": []
+  "updated": "2026-12-03T21:21:38.449522+08:00",
+  "cards": [
+    {
+      "name": "HSBC",
+      "tail": "group",
+      "entries": [
+        {
+          "due_date": "2026-12-11",
+          "amount": null,
+          "estimated": false,
+          "unknown": true
+        }
+      ]
+    },
+    {
+      "name": "WeWa",
+      "tail": "4440/4457",
+      "entries": [
+        {
+          "due_date": "2026-12-04",
+          "amount": null,
+          "estimated": false,
+          "unknown": true
+        }
+      ]
+    },
+    {
+      "name": "AEON",
+      "tail": "3706",
+      "entries": [
+        {
+          "due_date": "2027-01-02",
+          "amount": null,
+          "estimated": false,
+          "unknown": true
+        }
+      ]
+    },
+    {
+      "name": "Explorer",
+      "tail": "51009",
+      "entries": [
+        {
+          "due_date": "2026-12-05",
+          "amount": null,
+          "estimated": false,
+          "unknown": true
+        }
+      ]
+    },
+    {
+      "name": "CCB Eye",
+      "tail": "7993",
+      "entries": [
+        {
+          "due_date": "2026-12-16",
+          "amount": null,
+          "estimated": false,
+          "unknown": true
+        }
+      ]
+    },
+    {
+      "name": "DBS",
+      "tail": "4011",
+      "entries": [
+        {
+          "due_date": "2026-12-19",
+          "amount": null,
+          "estimated": false,
+          "unknown": true
+        }
+      ]
+    },
+    {
+      "name": "Mox",
+      "tail": "4979",
+      "entries": [
+        {
+          "due_date": "2026-12-19",
+          "amount": null,
+          "estimated": false,
+          "unknown": true
+        }
+      ]
+    },
+    {
+      "name": "Motion",
+      "tail": "0856",
+      "entries": [
+        {
+          "due_date": "2026-12-21",
+          "amount": null,
+          "estimated": false,
+          "unknown": true
+        }
+      ]
+    },
+    {
+      "name": "MMPOWER",
+      "tail": "8887",
+      "entries": [
+        {
+          "due_date": "2026-12-14",
+          "amount": null,
+          "estimated": false,
+          "unknown": true
+        }
+      ]
+    },
+    {
+      "name": "ONE+",
+      "tail": "9006",
+      "entries": [
+        {
+          "due_date": "2026-12-11",
+          "amount": null,
+          "estimated": false,
+          "unknown": true
+        }
+      ]
+    },
+    {
+      "name": "SC Smart",
+      "tail": "9341",
+      "entries": [
+        {
+          "due_date": "2026-12-03",
+          "amount": null,
+          "estimated": false,
+          "unknown": true
+        },
+        {
+          "due_date": "2027-01-03",
+          "amount": null,
+          "estimated": false,
+          "unknown": true
+        }
+      ]
+    },
+    {
+      "name": "UA SIM",
+      "tail": "1185",
+      "entries": [
+        {
+          "due_date": "2026-12-20",
+          "amount": null,
+          "estimated": false,
+          "unknown": true
+        }
+      ]
+    }
+  ]
 }
