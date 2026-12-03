@@ -1,7 +1,7 @@
 {
   "service": "daughter-school",
   "student": "2A",
-  "updated": "2026-12-03T18:25:55.898564+08:00",
+  "updated": "2026-12-03T18:26:57.462746+08:00",
   "homework": [],
   "upcoming": [
     {
@@ -19,9 +19,19 @@
     }
   ],
   "notices": {
-    "new_count": 0,
-    "latest_title": "",
-    "latest_date": "",
-    "items": []
+    "new_count": 1,
+    "latest_title": "有關彈性更換冬季校服安排",
+    "latest_date": "2027-01-02",
+    "items": [
+      {
+        "key": "NOTICE_WINTER_UNIFORM_20261202",
+        "code": "學校宣布",
+        "title": "有關彈性更換冬季校服安排",
+        "brief": "12月3日至1月2日可彈性換冬季校服，須成套更換，不可混搭",
+        "deadline": "2027-01-02",
+        "deadline_display": "1月2日 (六)",
+        "days_left": 30
+      }
+    ]
   }
 }
