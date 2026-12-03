@@ -1,29 +1,8 @@
 {
   "service": "daughter-school-detail",
   "student": "琳琳 2A",
-  "updated": "2026-12-03T18:27:01.750390+08:00",
-  "homework": [
-    {
-      "key": "ENG_SING_1",
-      "subject": "英文",
-      "title": "26/11 ThanksGiving Singing Contest",
-      "due": "2026-11-26",
-      "status": "pending",
-      "subject_en": "English",
-      "title_en": "Thanksgiving Singing Contest",
-      "due_display": "11月26日 (四)",
-      "days_left": -7,
-      "detail": "「26/11 ThanksGiving Singing Contest --lyrics」（羅欣怡老師，11月10日發佈）｜班際歌唱比賽將於 11月26日舉行（感恩節）。\n\n老師指示（原文）：\"This year we'll be having inter-class singing contest on 26/11---Thanksgiving❤️ Please sing along with the video and practice singing the song. :)\"\n\n附件：YouTube 影片「Thank You Song | CoComelon Nursery Rhymes & Kids Songs」（3 分鐘）— https://www.youtube.com/watch?v=0eEkWvekQiE\n\nClassroom 沒有顯示截止日期（比賽日期 11月26日）。繳交方式：沒有檔案要交，練習後在 Classroom 按「標示為完成」。",
-      "hints": [
-        "每日跟住 YouTube 片唱 2–3 次，熟習旋律同歌詞，唔使一次過背晒。",
-        "逐句跟唱：邊句唔熟就重播嗰句，唱熟先接下一句。",
-        "比賽喺 11月26日，提前幾日練好，唔好臨比賽先練。",
-        "練習完之後，喺 Classroom 按「標示為完成」。"
-      ],
-      "source_tier": "verified_capture",
-      "source": "Google Classroom 功課指示"
-    }
-  ],
+  "updated": "2026-12-03T22:29:46.951264+00:00",
+  "homework": [],
   "homework_done": [],
   "upcoming": [
     {
@@ -37,7 +16,7 @@
       "subject_en": "Chinese",
       "title_en": "Chinese Dictation",
       "date_display": "12月10日 (四)",
-      "days_left": 7,
+      "days_left": 6,
       "detail": "第四次默書（12月10日，星期四）範圍 — 詞語：二上二冊第十一、十二課（12 個）；讀默課文：第十一課第二段；背默課文：第十二課第三段；考考你：老師抽五個詞組，默方格內的詞語。",
       "words": [
         {
@@ -113,7 +92,7 @@
         "brief": "12月3日至1月2日可彈性換冬季校服，須成套更換，不可混搭",
         "deadline": "2027-01-02",
         "deadline_display": "1月2日 (六)",
-        "days_left": 30,
+        "days_left": 29,
         "detail": "學校宣布（2026-12-02 20:34 發出）：「有關彈性更換冬季校服安排」。因應近日天氣轉涼，由2026年12月3日（星期四）至2027年1月2日（星期六）為彈性更換冬季校服期。期間家長可按當天之天氣及子女之體質，決定子女穿著夏季或冬季校服回校；惟須穿著整套夏季或整套冬季校服，不可混合穿著。",
         "points": [
           "彈性更換冬季校服期：2026年12月3日（四）至2027年1月2日（六）",
