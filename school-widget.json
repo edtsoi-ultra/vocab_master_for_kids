@@ -1,7 +1,7 @@
 {
   "service": "daughter-school",
   "student": "2A",
-  "updated": "2026-12-03T18:26:57.462746+08:00",
+  "updated": "2026-12-03T22:29:41.577578+00:00",
   "homework": [],
   "upcoming": [
     {
@@ -15,7 +15,7 @@
       "subject_en": "Chinese",
       "title_en": "Chinese Dictation",
       "date_display": "12月10日 (四)",
-      "days_left": 7
+      "days_left": 6
     }
   ],
   "notices": {
@@ -30,7 +30,7 @@
         "brief": "12月3日至1月2日可彈性換冬季校服，須成套更換，不可混搭",
         "deadline": "2027-01-02",
         "deadline_display": "1月2日 (六)",
-        "days_left": 30
+        "days_left": 29
       }
     ]
   }
