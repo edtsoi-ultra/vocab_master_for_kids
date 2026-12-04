@@ -1,6 +1,6 @@
 {
   "service": "card-repayment",
-  "updated": "2026-12-03T21:21:38.449522+08:00",
+  "updated": "2026-12-04T19:54:04.263941+08:00",
   "cards": [
     {
       "name": "HSBC",
@@ -20,6 +20,12 @@
       "entries": [
         {
           "due_date": "2026-12-04",
+          "amount": null,
+          "estimated": false,
+          "unknown": true
+        },
+        {
+          "due_date": "2027-01-04",
           "amount": null,
           "estimated": false,
           "unknown": true
@@ -43,7 +49,7 @@
       "tail": "51009",
       "entries": [
         {
-          "due_date": "2026-12-05",
+          "due_date": "2026-12-07",
           "amount": null,
           "estimated": false,
           "unknown": true
@@ -126,12 +132,6 @@
       "name": "SC Smart",
       "tail": "9341",
       "entries": [
-        {
-          "due_date": "2026-12-03",
-          "amount": null,
-          "estimated": false,
-          "unknown": true
-        },
         {
           "due_date": "2027-01-03",
           "amount": null,
