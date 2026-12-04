@@ -1,7 +1,7 @@
 {
   "service": "daughter-school",
   "student": "2A",
-  "updated": "2026-12-04T18:20:44.388672+08:00",
+  "updated": "2026-12-04T18:21:21.685981+08:00",
   "homework": [],
   "upcoming": [
     {
@@ -19,10 +19,19 @@
     }
   ],
   "notices": {
-    "new_count": 1,
-    "latest_title": "有關彈性更換冬季校服安排",
-    "latest_date": "2027-01-02",
+    "new_count": 2,
+    "latest_title": "學校旅行事項",
+    "latest_date": "2026-12-21",
     "items": [
+      {
+        "key": "2627-222",
+        "code": "學校通告",
+        "title": "學校旅行事項",
+        "brief": "學校旅行：12月21日（一）大棠郊野公園",
+        "deadline": "2026-12-21",
+        "deadline_display": "12月21日 (一)",
+        "days_left": 17
+      },
       {
         "key": "NOTICE_WINTER_UNIFORM_20261202",
         "code": "學校宣布",
