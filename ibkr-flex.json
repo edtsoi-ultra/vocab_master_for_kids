@@ -1,9 +1,9 @@
 {
  "service": "ibkr-flex",
- "updated": "2026-12-04T19:49:41.504447+08:00",
+ "updated": "2026-12-05T06:59:52.987988+08:00",
  "statement_from": "2026-11-04",
  "statement_to": "2026-12-03",
- "usd_hkd": 7.8333,
+ "usd_hkd": 7.8346,
  "positions": [
   {
    "symbol": "SPCX",
@@ -20,7 +20,7 @@
    "expiry": null,
    "put_call": null,
    "currency": "USD",
-   "unrealized_hkd": 2008.0,
+   "unrealized_hkd": 2009.0,
    "days_held": 29
   },
   {
@@ -290,7 +290,7 @@
    "expiry": null,
    "put_call": null,
    "currency": "USD",
-   "unrealized_hkd": 375.0,
+   "unrealized_hkd": 376.0,
    "days_held": null
   },
   {
@@ -353,7 +353,7 @@
    "expiry": null,
    "put_call": null,
    "currency": "USD",
-   "unrealized_hkd": 646.0,
+   "unrealized_hkd": 647.0,
    "days_held": null
   },
   {
