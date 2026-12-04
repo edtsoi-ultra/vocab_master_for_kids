@@ -1,7 +1,7 @@
 {
   "service": "daughter-school",
   "student": "2A",
-  "updated": "2026-12-04T19:54:04.293769+08:00",
+  "updated": "2026-12-04T19:55:23.727035+08:00",
   "homework": [],
   "upcoming": [
     {
@@ -19,10 +19,19 @@
     }
   ],
   "notices": {
-    "new_count": 2,
-    "latest_title": "學校旅行事項",
-    "latest_date": "2026-12-21",
+    "new_count": 3,
+    "latest_title": "公共圖書館「一生一卡」計劃",
+    "latest_date": "2026-12-05",
     "items": [
+      {
+        "key": "2627-212",
+        "code": "學校通告",
+        "title": "公共圖書館「一生一卡」計劃",
+        "brief": "公共圖書館「一生一卡」計劃（回條已簽）",
+        "deadline": "2026-12-05",
+        "deadline_display": "12月5日 (六)",
+        "days_left": 1
+      },
       {
         "key": "2627-222",
         "code": "學校通告",
