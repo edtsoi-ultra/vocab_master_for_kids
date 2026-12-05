@@ -1,7 +1,7 @@
 {
   "service": "daughter-school",
   "student": "2A",
-  "updated": "2026-12-04T22:29:37.051284+00:00",
+  "updated": "2026-12-05T22:29:37.215331+00:00",
   "homework": [],
   "upcoming": [
     {
@@ -15,23 +15,14 @@
       "subject_en": "Chinese",
       "title_en": "Chinese Dictation",
       "date_display": "12月10日 (四)",
-      "days_left": 5
+      "days_left": 4
     }
   ],
   "notices": {
-    "new_count": 3,
-    "latest_title": "公共圖書館「一生一卡」計劃",
-    "latest_date": "2026-12-05",
+    "new_count": 2,
+    "latest_title": "學校旅行事項",
+    "latest_date": "2026-12-21",
     "items": [
-      {
-        "key": "2627-212",
-        "code": "學校通告",
-        "title": "公共圖書館「一生一卡」計劃",
-        "brief": "公共圖書館「一生一卡」計劃（回條已簽）",
-        "deadline": "2026-12-05",
-        "deadline_display": "12月5日 (六)",
-        "days_left": 0
-      },
       {
         "key": "2627-222",
         "code": "學校通告",
@@ -39,7 +30,7 @@
         "brief": "學校旅行：12月21日（一）大棠郊野公園",
         "deadline": "2026-12-21",
         "deadline_display": "12月21日 (一)",
-        "days_left": 16
+        "days_left": 15
       },
       {
         "key": "NOTICE_WINTER_UNIFORM_20261202",
@@ -48,7 +39,7 @@
         "brief": "12月3日至1月2日可彈性換冬季校服，須成套更換，不可混搭",
         "deadline": "2027-01-02",
         "deadline_display": "1月2日 (六)",
-        "days_left": 28
+        "days_left": 27
       }
     ]
   }
