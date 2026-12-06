@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T22:14:02.852615+00:00",
+ "updated": "2026-12-06T13:28:35.706683+00:00",
  "technical": {
   "status": "ok",
   "data_date": "2026-12-04",
@@ -229,7 +229,7 @@
      "trend": 1.0,
      "mom": 0.48,
      "str": 0,
-     "vol": 0.21,
+     "vol": 0.2,
      "pos": 0.17,
      "vola": -0.63
     },
@@ -325,12 +325,548 @@
     "sample_ok": true,
     "warnings": [],
     "severe": false
+   },
+   "ABSI": {
+    "symbol": "ABSI",
+    "tier": "holdings",
+    "score": 73.2,
+    "band": "強勢",
+    "close": 11.16,
+    "sma50": 9.67,
+    "subs": {
+     "trend": 1.0,
+     "mom": 0.53,
+     "str": 0.09,
+     "vol": 0.2,
+     "pos": 0.81,
+     "vola": -0.34
+    },
+    "trend_formula": "standard",
+    "divergence_detail": {
+     "warn_items": [
+      "pct52>=90"
+     ],
+     "death_cross": null
+    },
+    "rsi": 61.0,
+    "adx": 14.0,
+    "pct52": 96.0,
+    "range_pos": 90.0,
+    "history_days": 501,
+    "degraded": [],
+    "data_quality": [],
+    "flags": [],
+    "divergence": false,
+    "subs_row": "趨+1.0 動+0.5 強+0.1 量+0.2 位+0.8 波-0.3",
+    "sample_ok": true,
+    "warnings": [
+     "高位"
+    ],
+    "severe": false
+   },
+   "ANT": {
+    "symbol": "ANT",
+    "tier": "holdings",
+    "score": null,
+    "band": "資料不足",
+    "insufficient_history": true,
+    "history_days": 11,
+    "close": null,
+    "sma50": null,
+    "subs": null,
+    "rsi": null,
+    "adx": null,
+    "pct52": null,
+    "flags": [],
+    "divergence": false,
+    "data_quality": [
+     "歷史不足"
+    ],
+    "degraded": [],
+    "subs_row": "趨+0.0 動+0.0 強+0.0 量+0.0 位+0.0 波+0.0",
+    "sample_ok": false,
+    "warnings": [
+     "歷史不足"
+    ],
+    "severe": false
+   },
+   "BYND": {
+    "symbol": "BYND",
+    "tier": "holdings",
+    "score": 63.3,
+    "band": "偏強",
+    "close": 7.95,
+    "sma50": 6.52,
+    "subs": {
+     "trend": -0.4,
+     "mom": 0.63,
+     "str": 0.84,
+     "vol": 1.0,
+     "pos": -0.75,
+     "vola": 0.25
+    },
+    "trend_formula": "standard",
+    "divergence_detail": {
+     "warn_items": [],
+     "death_cross": null
+    },
+    "rsi": 69.0,
+    "adx": 36.0,
+    "pct52": 17.0,
+    "range_pos": 12.0,
+    "history_days": 501,
+    "degraded": [],
+    "data_quality": [],
+    "flags": [
+     "布林上破"
+    ],
+    "divergence": false,
+    "subs_row": "趨-0.4 動+0.6 強+0.8 量+1.0 位-0.8 波+0.2",
+    "sample_ok": true,
+    "warnings": [
+     "布林上破"
+    ],
+    "severe": false
+   },
+   "CIBR": {
+    "symbol": "CIBR",
+    "tier": "holdings",
+    "score": 78.1,
+    "band": "強勢",
+    "close": 111.47,
+    "sma50": 100.94,
+    "subs": {
+     "trend": 1.0,
+     "mom": 0.64,
+     "str": 0.22,
+     "vol": 0.7,
+     "pos": 1.0,
+     "vola": -0.87
+    },
+    "trend_formula": "standard",
+    "divergence_detail": {
+     "warn_items": [
+      "pct52>=90"
+     ],
+     "death_cross": null
+    },
+    "rsi": 70.0,
+    "adx": 18.0,
+    "pct52": 100.0,
+    "range_pos": 100.0,
+    "history_days": 501,
+    "degraded": [],
+    "data_quality": [],
+    "flags": [
+     "52週新高",
+     "布林上破"
+    ],
+    "divergence": false,
+    "subs_row": "趨+1.0 動+0.6 強+0.2 量+0.7 位+1.0 波-0.9",
+    "sample_ok": true,
+    "warnings": [
+     "52週新高",
+     "布林上破",
+     "高位"
+    ],
+    "severe": false
+   },
+   "ISRG": {
+    "symbol": "ISRG",
+    "tier": "holdings",
+    "score": 33.1,
+    "band": "偏弱",
+    "close": 421.63,
+    "sma50": 429.48,
+    "subs": {
+     "trend": -0.4,
+     "mom": -0.44,
+     "str": -0.1,
+     "vol": -0.15,
+     "pos": -0.31,
+     "vola": -0.63
+    },
+    "trend_formula": "standard",
+    "divergence_detail": {
+     "warn_items": [],
+     "death_cross": null
+    },
+    "rsi": 47.0,
+    "adx": 15.0,
+    "pct52": 39.0,
+    "range_pos": 34.0,
+    "history_days": 501,
+    "degraded": [],
+    "data_quality": [],
+    "flags": [],
+    "divergence": false,
+    "subs_row": "趨-0.4 動-0.4 強-0.1 量-0.1 位-0.3 波-0.6",
+    "sample_ok": true,
+    "warnings": [],
+    "severe": false
+   },
+   "KO": {
+    "symbol": "KO",
+    "tier": "holdings",
+    "score": 56.3,
+    "band": "偏強",
+    "close": 95.72,
+    "sma50": 93.19,
+    "subs": {
+     "trend": 1.0,
+     "mom": -0.39,
+     "str": -0.28,
+     "vol": -0.0,
+     "pos": 0.76,
+     "vola": -0.48
+    },
+    "trend_formula": "standard",
+    "divergence_detail": {
+     "warn_items": [
+      "pct52>=90"
+     ],
+     "death_cross": null
+    },
+    "rsi": 51.0,
+    "adx": 20.0,
+    "pct52": 93.0,
+    "range_pos": 88.0,
+    "history_days": 501,
+    "degraded": [],
+    "data_quality": [],
+    "flags": [],
+    "divergence": false,
+    "subs_row": "趨+1.0 動-0.4 強-0.3 量-0.0 位+0.8 波-0.5",
+    "sample_ok": true,
+    "warnings": [
+     "高位"
+    ],
+    "severe": false
+   },
+   "LEN": {
+    "symbol": "LEN",
+    "tier": "holdings",
+    "score": 23.6,
+    "band": "弱勢",
+    "close": 79.67,
+    "sma50": 82.17,
+    "subs": {
+     "trend": -1.0,
+     "mom": -0.48,
+     "str": -0.14,
+     "vol": -0.02,
+     "pos": -0.77,
+     "vola": -0.66
+    },
+    "trend_formula": "standard",
+    "divergence_detail": {
+     "warn_items": [],
+     "death_cross": null
+    },
+    "rsi": 43.0,
+    "adx": 16.0,
+    "pct52": 8.0,
+    "range_pos": 12.0,
+    "history_days": 501,
+    "degraded": [],
+    "data_quality": [],
+    "flags": [],
+    "divergence": false,
+    "subs_row": "趨-1.0 動-0.5 強-0.1 量-0.0 位-0.8 波-0.7",
+    "sample_ok": true,
+    "warnings": [],
+    "severe": false
+   },
+   "NFLX": {
+    "symbol": "NFLX",
+    "tier": "holdings",
+    "score": 29.2,
+    "band": "弱勢",
+    "close": 57.98,
+    "sma50": 64.76,
+    "subs": {
+     "trend": -1.0,
+     "mom": 0.24,
+     "str": -0.51,
+     "vol": -0.02,
+     "pos": -0.95,
+     "vola": -0.54
+    },
+    "trend_formula": "standard",
+    "divergence_detail": {
+     "warn_items": [],
+     "death_cross": null
+    },
+    "rsi": 36.0,
+    "adx": 26.0,
+    "pct52": 1.0,
+    "range_pos": 2.0,
+    "history_days": 501,
+    "degraded": [],
+    "data_quality": [],
+    "flags": [],
+    "divergence": false,
+    "subs_row": "趨-1.0 動+0.2 強-0.5 量-0.0 位-0.9 波-0.5",
+    "sample_ok": true,
+    "warnings": [],
+    "severe": false
+   },
+   "SOXL": {
+    "symbol": "SOXL",
+    "tier": "holdings",
+    "score": 24.4,
+    "band": "弱勢",
+    "close": 38.2,
+    "sma50": 87.29,
+    "subs": {
+     "trend": -1.0,
+     "mom": 0.27,
+     "str": -0.78,
+     "vol": -0.19,
+     "pos": -0.95,
+     "vola": -0.92
+    },
+    "trend_formula": "standard",
+    "divergence_detail": {
+     "warn_items": [],
+     "death_cross": null
+    },
+    "rsi": 40.0,
+    "adx": 34.0,
+    "pct52": 2.0,
+    "range_pos": 3.0,
+    "history_days": 501,
+    "degraded": [],
+    "data_quality": [],
+    "flags": [],
+    "divergence": false,
+    "subs_row": "趨-1.0 動+0.3 強-0.8 量-0.2 位-0.9 波-0.9",
+    "sample_ok": true,
+    "warnings": [],
+    "severe": false
+   },
+   "SYM": {
+    "symbol": "SYM",
+    "tier": "holdings",
+    "score": 54.1,
+    "band": "中性",
+    "close": 39.3,
+    "sma50": 38.9,
+    "subs": {
+     "trend": -0.4,
+     "mom": 0.44,
+     "str": 0.32,
+     "vol": 0.69,
+     "pos": -0.61,
+     "vola": -0.09
+    },
+    "trend_formula": "standard",
+    "divergence_detail": {
+     "warn_items": [],
+     "death_cross": null
+    },
+    "rsi": 54.0,
+    "adx": 21.0,
+    "pct52": 12.0,
+    "range_pos": 19.0,
+    "history_days": 501,
+    "degraded": [],
+    "data_quality": [],
+    "flags": [],
+    "divergence": false,
+    "subs_row": "趨-0.4 動+0.4 強+0.3 量+0.7 位-0.6 波-0.1",
+    "sample_ok": true,
+    "warnings": [],
+    "severe": false
+   },
+   "TQQQ": {
+    "symbol": "TQQQ",
+    "tier": "holdings",
+    "score": 28.2,
+    "band": "弱勢",
+    "close": 49.39,
+    "sma50": 64.43,
+    "subs": {
+     "trend": -1.0,
+     "mom": 0.31,
+     "str": -0.69,
+     "vol": -0.23,
+     "pos": -0.53,
+     "vola": -0.94
+    },
+    "trend_formula": "standard",
+    "divergence_detail": {
+     "warn_items": [
+      "死叉"
+     ],
+     "death_cross": {
+      "days_ago": 2,
+      "days_remaining": 2
+     }
+    },
+    "rsi": 42.0,
+    "adx": 31.0,
+    "pct52": 15.0,
+    "range_pos": 23.0,
+    "history_days": 501,
+    "degraded": [],
+    "data_quality": [],
+    "flags": [
+     "死叉（5日內）"
+    ],
+    "divergence": false,
+    "subs_row": "趨-1.0 動+0.3 強-0.7 量-0.2 位-0.5 波-0.9",
+    "sample_ok": true,
+    "warnings": [
+     "死叉（5日內）"
+    ],
+    "severe": true
+   },
+   "TXG": {
+    "symbol": "TXG",
+    "tier": "holdings",
+    "score": 52.8,
+    "band": "中性",
+    "close": 60.79,
+    "sma50": 69.55,
+    "subs": {
+     "trend": 0.4,
+     "mom": 0.39,
+     "str": -0.22,
+     "vol": -0.16,
+     "pos": 0.1,
+     "vola": -0.79
+    },
+    "trend_formula": "standard",
+    "divergence_detail": {
+     "warn_items": [],
+     "death_cross": null
+    },
+    "rsi": 49.0,
+    "adx": 18.0,
+    "pct52": 77.0,
+    "range_pos": 55.0,
+    "history_days": 501,
+    "degraded": [],
+    "data_quality": [],
+    "flags": [],
+    "divergence": false,
+    "subs_row": "趨+0.4 動+0.4 強-0.2 量-0.2 位+0.1 波-0.8",
+    "sample_ok": true,
+    "warnings": [],
+    "severe": false
+   },
+   "VOO": {
+    "symbol": "VOO",
+    "tier": "holdings",
+    "score": 41.3,
+    "band": "偏弱",
+    "close": 669.37,
+    "sma50": 693.05,
+    "subs": {
+     "trend": -0.4,
+     "mom": 0.34,
+     "str": -0.55,
+     "vol": -0.32,
+     "pos": 0.31,
+     "vola": -0.94
+    },
+    "trend_formula": "standard",
+    "divergence_detail": {
+     "warn_items": [],
+     "death_cross": null
+    },
+    "rsi": 45.0,
+    "adx": 27.0,
+    "pct52": 44.0,
+    "range_pos": 65.0,
+    "history_days": 501,
+    "degraded": [],
+    "data_quality": [],
+    "flags": [],
+    "divergence": false,
+    "subs_row": "趨-0.4 動+0.3 強-0.6 量-0.3 位+0.3 波-0.9",
+    "sample_ok": true,
+    "warnings": [],
+    "severe": false
+   },
+   "VT": {
+    "symbol": "VT",
+    "tier": "holdings",
+    "score": 44.8,
+    "band": "偏弱",
+    "close": 150.86,
+    "sma50": 155.19,
+    "subs": {
+     "trend": -0.4,
+     "mom": 0.36,
+     "str": -0.48,
+     "vol": 0.07,
+     "pos": 0.18,
+     "vola": -0.82
+    },
+    "trend_formula": "standard",
+    "divergence_detail": {
+     "warn_items": [],
+     "death_cross": null
+    },
+    "rsi": 47.0,
+    "adx": 25.0,
+    "pct52": 44.0,
+    "range_pos": 59.0,
+    "history_days": 501,
+    "degraded": [],
+    "data_quality": [],
+    "flags": [],
+    "divergence": false,
+    "subs_row": "趨-0.4 動+0.4 強-0.5 量+0.1 位+0.2 波-0.8",
+    "sample_ok": true,
+    "warnings": [],
+    "severe": false
+   },
+   "XLV": {
+    "symbol": "XLV",
+    "tier": "holdings",
+    "score": 59.9,
+    "band": "偏強",
+    "close": 185.38,
+    "sma50": 179.1,
+    "subs": {
+     "trend": 1.0,
+     "mom": -0.33,
+     "str": 0.44,
+     "vol": -0.12,
+     "pos": 0.82,
+     "vola": -0.9
+    },
+    "trend_formula": "standard",
+    "divergence_detail": {
+     "warn_items": [
+      "pct52>=90"
+     ],
+     "death_cross": null
+    },
+    "rsi": 56.0,
+    "adx": 24.0,
+    "pct52": 97.0,
+    "range_pos": 91.0,
+    "history_days": 501,
+    "degraded": [],
+    "data_quality": [],
+    "flags": [],
+    "divergence": false,
+    "subs_row": "趨+1.0 動-0.3 強+0.4 量-0.1 位+0.8 波-0.9",
+    "sample_ok": true,
+    "warnings": [
+     "高位"
+    ],
+    "severe": false
    }
   }
  },
  "sentiment": {
-  "as_of": "2026-11-29",
-  "note": "2026-11-29 週報採集：SNDK 市場組 偏淡→中性（neg 0.73→0.48，-25pp）：反彈週分歧極大（Elliott Wave 看 $40-60 vs 2-4x P/E 超賣論），BNP Paribas 11-24 指記憶體供需或 2027 中平衡、TrendForce 11-27 指 DRAM 漲幅收窄，利淡未除但洗版式恐慌退卻。Gate：翻轉但上週 pending 係偏淡（唔係新狀態中性），(a) 不成立；負面率係下跌唔係跳升，(b) 不成立——未達 gate，不作異動放大；新狀態中性記 pending 待下週確認。SPCX 市場組維持偏好（neg 0.10→0.17）：Jefferies 11-23 Buy $210 新覆蓋主導，12-08 解禁 7.976 億股係主要質疑。兩隻顧客組及員工組本週無新樣本（N=0），樣本不足，舊 pending（SNDK 顧客 中性、SPCX 顧客 偏淡）未確認保留。",
+  "as_of": "2026-12-06",
+  "note": "2026-12-06 週報採集：SNDK 市場組 中性→偏淡（neg 0.48→0.65，+17pp）：NAND 現貨價裂口（128Gb MLC 11月合約價 -8%、23個月首跌）+ TrendForce 2027 合約價 -20~25% 預測主導，CEO 長約論+3x P/E+週四 +12.27% 反彈撐住部分氣氛。翻轉但上週 pending 係中性（非新狀態偏淡），gate (a) 不成立；+17pp 未達 +20pp，gate (b) 不成立——未達 gate，記 pending 偏淡。SPCX 市場組 偏好→中性（neg 0.17→0.35，+18pp）：樣本被 12-08 解禁主導（教育式解說為主、夾週期圖偏淡解讀），Starmind FCC 批准+Tesla 合併傳聞屬正面；上週無 pending，(a) 不成立；+18pp 未達門檻，(b) 不成立——記 pending 中性。兩隻顧客組及員工組本週 N=0 樣本不足；舊 pending（SNDK 顧客 中性、SPCX 顧客 偏淡）保留。",
   "states": {
    "AAPL": {
     "market": {
@@ -383,19 +919,19 @@
    "SNDK": {
     "market": {
      "conf": "低信心",
-     "driver": "N=30（IG/Threads/FB 熱帖，按互動量取，關鍵詞抽取），neg 0.48：反彈週多空分歧——Elliott Wave 看 Wave 5 到 $40、BNP/TrendForce 2027 供需平衡論 vs 2-4x P/E、$939億長約、Strong Buy 共識（均目標 ~$227）；上週 偏淡→中性，neg -25pp，未達異動 gate，記 pending 中性",
-     "neg_rate": 0.48,
-     "state": "中性"
+     "driver": "N=30（IG/Threads/FB 熱帖，按互動量取，關鍵詞抽取），neg 0.65：NAND 現貨價裂口（11月 128Gb MLC 合約價 -8%，23個月首跌；512Gb wafer 現貨 -20%）+ TrendForce 2027 合約價 -20~25% 預測 + 高峰盈利見頂論主導；好友靠 CEO 長約論（FY27 約半數產量已鎖）、3x 前瞻 P/E、週四 Goldman 升 MU 帶動 +12.27% 反彈。上週 中性→偏淡，neg +17pp，未達異動 gate，記 pending 偏淡",
+     "neg_rate": 0.65,
+     "state": "偏淡"
     },
     "employee": {
      "conf": "樣本不足",
-     "driver": "本週 Glassdoor／Blind 無新帖（N=0）；背景不變：Glassdoor 3.4★、62%推薦、44%正面展望，近兩週 Jobstore 3 則（工程文化讚、管理決策慢、晉升停滯）",
+     "driver": "本週 Glassdoor／Blind 無新帖（N=0）；背景不變：Glassdoor 3.4★（589則）、62%推薦、44%正面展望",
      "neg_rate": null,
      "state": "樣本不足"
     },
     "customer": {
      "conf": "樣本不足",
-     "driver": "本週無新獨立評測（N=0）；上週 pending 中性未確認保留；主題不變：Extreme Pro USB4 極速快但持續寫入／4K 隨機寫入倒退、舊款故障史",
+     "driver": "本週無新獨立評測樣本（N=0）；上週 pending 中性未確認保留；主題不變：Extreme Pro 可靠性口碑兩極（故障投訴 vs 保固好評）、持續寫入表現一般",
      "neg_rate": null,
      "state": "樣本不足"
     }
@@ -403,19 +939,19 @@
    "SPCX": {
     "market": {
      "conf": "低信心",
-     "driver": "N=30（IG/Threads/FB 熱帖，按互動量取，關鍵詞抽取），neg 0.17：Jefferies 11-23 Buy $210 新覆蓋（+64% 上行）主導好氣氛，Starship 回收餘溫；質疑集中 12-08 解禁 7.976 億股 + Q3 自由現金流 -$100億；維持偏好",
-     "neg_rate": 0.17,
-     "state": "偏好"
+     "driver": "N=30（IG/Threads/FB 熱帖，按互動量取，關鍵詞抽取），neg 0.35：樣本被 12-08 解禁（7.976億股）主導，多為教育式解說，夾市場週期圖偏淡解讀（較高位 -38%）；正面有 FCC 批准 Starmind 百萬衛星 + WSJ Tesla 合併傳聞。上週 偏好→中性，neg +18pp，未達異動 gate，記 pending 中性",
+     "neg_rate": 0.35,
+     "state": "中性"
     },
     "employee": {
      "conf": "樣本不足",
-     "driver": "本週 Blind 無新評論（N=0）；最新 11-03（4.0★）：學習機會多、WLB 是禁忌詞；背景 Blind 3.5★、WLB 2.2★",
+     "driver": "本週 Blind 無新評論（N=0）；背景不變：Blind 3.5★、WLB 2.2★；最新 11-03：學習機會多、WLB 是禁忌詞",
      "neg_rate": null,
      "state": "樣本不足"
     },
     "customer": {
      "conf": "樣本不足",
-     "driver": "本週無新增 Starlink 加價投訴樣本（N=0）；上週 偏淡 pending 未確認保留；動態定價（Residential Max $130→$156）仍是未解決主題",
+     "driver": "本週無新增 Starlink 投訴樣本（N=0）；上週 pending 偏淡未確認保留；動態定價（Residential Max $130→$156）仍是未解決主題",
      "neg_rate": null,
      "state": "樣本不足"
     }
