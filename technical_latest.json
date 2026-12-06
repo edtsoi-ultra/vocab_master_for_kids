@@ -310,6 +310,26 @@
   "flags": [],
   "divergence": false
  },
+ "ANT": {
+  "symbol": "ANT",
+  "tier": "holdings",
+  "score": null,
+  "band": "資料不足",
+  "insufficient_history": true,
+  "history_days": 11,
+  "close": null,
+  "sma50": null,
+  "subs": null,
+  "rsi": null,
+  "adx": null,
+  "pct52": null,
+  "flags": [],
+  "divergence": false,
+  "data_quality": [
+   "歷史不足"
+  ],
+  "degraded": []
+ },
  "BYND": {
   "symbol": "BYND",
   "tier": "holdings",
@@ -720,6 +740,6 @@
  },
  "_meta": {
   "data_date": "2026-12-04",
-  "generated_at": "2026-12-06T06:24:21.344381+08:00"
+  "generated_at": "2026-12-06T16:09:34.162377+08:00"
  }
 }
