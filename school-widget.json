@@ -1,7 +1,7 @@
 {
   "service": "daughter-school",
   "student": "2A",
-  "updated": "2026-12-07T18:05:21.393167+08:00",
+  "updated": "2026-12-07T22:29:37.536111+00:00",
   "homework": [],
   "upcoming": [
     {
@@ -15,7 +15,7 @@
       "subject_en": "Chinese",
       "title_en": "Chinese Dictation",
       "date_display": "12月10日 (四)",
-      "days_left": 3
+      "days_left": 2
     }
   ],
   "notices": {
@@ -29,7 +29,7 @@
         "brief": "主題學習周」活動安排 通告",
         "deadline": "2026-12-14",
         "deadline_display": "12月14日 (一)",
-        "days_left": 7
+        "days_left": 6
       },
       {
         "code": "2627-228",
@@ -37,7 +37,7 @@
         "brief": "主題學習周」活動安排 通告",
         "deadline": "2026-12-14",
         "deadline_display": "12月14日 (一)",
-        "days_left": 7
+        "days_left": 6
       },
       {
         "key": "2627-222",
@@ -46,7 +46,7 @@
         "brief": "學校旅行：12月21日（一）大棠郊野公園",
         "deadline": "2026-12-21",
         "deadline_display": "12月21日 (一)",
-        "days_left": 14
+        "days_left": 13
       }
     ]
   }
