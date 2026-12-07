@@ -1,7 +1,7 @@
 {
   "service": "daughter-school",
   "student": "琳琳 2A",
-  "updated": "2026-12-06T22:29:36.589221+00:00",
+  "updated": "2026-12-07T10:03:58.517139+00:00",
   "homework": [],
   "upcoming": [
     {
@@ -19,10 +19,26 @@
     }
   ],
   "notices": {
-    "new_count": 2,
-    "latest_title": "學校旅行事項",
-    "latest_date": "2026-12-21",
+    "new_count": 4,
+    "latest_title": "有關「主題學習周」活動安排 通告",
+    "latest_date": "2026-12-14",
     "items": [
+      {
+        "code": "2627-228",
+        "title": "有關「主題學習周」活動安排 通告",
+        "brief": "主題學習周」活動安排 通告",
+        "deadline": "2026-12-14",
+        "deadline_display": "12月14日 (一)",
+        "days_left": 7
+      },
+      {
+        "code": "2627-228",
+        "title": "有關「主題學習周」活動安排 通告",
+        "brief": "主題學習周」活動安排 通告",
+        "deadline": "2026-12-14",
+        "deadline_display": "12月14日 (一)",
+        "days_left": 7
+      },
       {
         "key": "2627-222",
         "code": "學校通告",
@@ -31,15 +47,6 @@
         "deadline": "2026-12-21",
         "deadline_display": "12月21日 (一)",
         "days_left": 14
-      },
-      {
-        "key": "NOTICE_WINTER_UNIFORM_20261202",
-        "code": "學校宣布",
-        "title": "有關彈性更換冬季校服安排",
-        "brief": "12月3日至1月2日可彈性換冬季校服，須成套更換，不可混搭",
-        "deadline": "2027-01-02",
-        "deadline_display": "1月2日 (六)",
-        "days_left": 26
       }
     ]
   }
