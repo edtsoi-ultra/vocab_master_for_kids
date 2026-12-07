@@ -1,1 +1,1 @@
-{"service":"Muse","plan":"Power","usage_percent":16,"period":"weekly","reset":"2026-12-12T09:50:00+08:00","reset_display":"Dec 12 9:50AM","extra_tokens_percent":3,"extra_tokens_left":"3.8B tokens left","updated":"2026-12-07T10:34:05+08:00"}
+{"service": "Muse", "plan": "Power", "usage_percent": 20, "period": "weekly", "reset": "2026-12-12T09:50:00+08:00", "reset_display": "Dec 12 9:50AM", "extra_tokens_percent": 3, "extra_tokens_left": "3.8B tokens left", "updated": "2026-12-07T16:34:09+08:00"}
