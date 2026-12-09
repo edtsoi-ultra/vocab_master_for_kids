@@ -1,0 +1,417 @@
+{
+  "id": "eng_fa2_u4",
+  "schema_version": 2,
+  "subject": "英文",
+  "title": "Unit 4 · Who's the thief? (FA2)",
+  "apply": {
+    "label": "應用題一",
+    "items": [
+      {
+        "type": "mc",
+        "skill": "Simple Present Question (Do / Does)",
+        "tag": "MC",
+        "q": "___ you have hairbands? — Yes, I do.",
+        "opts": [
+          "Do",
+          "Does",
+          "Are",
+          "Is"
+        ],
+        "ans": 0,
+        "why": "We use \"Do\" with the pronoun \"you\" in simple present tense questions (Do you have...?).",
+        "hint": "💡 Look at the answer: \"Yes, I do.\"",
+        "label": "Grammar: Do you have...?",
+        "wrongWhy": "\"Does\" is used with singular third-person pronouns (he / she / it).",
+        "qid": "eng_fa2_u4_ap_01",
+        "skill_id": "eng.grammar"
+      },
+      {
+        "type": "mc",
+        "skill": "Short Answer (Do / Does)",
+        "tag": "MC",
+        "q": "Do you have a watch? — Yes, I ___.",
+        "opts": [
+          "am",
+          "do",
+          "does",
+          "have"
+        ],
+        "ans": 1,
+        "why": "Questions starting with \"Do you...?\" are answered with \"Yes, I do.\" or \"No, I don't.\"",
+        "hint": "💡 The question begins with \"Do\", so match with \"do\".",
+        "label": "Grammar: Yes, I do",
+        "wrongWhy": "\"Yes, I have\" is not the standard short response to a \"Do you...?\" question.",
+        "qid": "eng_fa2_u4_ap_02",
+        "skill_id": "eng.grammar"
+      },
+      {
+        "type": "mc",
+        "skill": "Negative Short Answer",
+        "tag": "MC",
+        "q": "Do you have an umbrella? — No, I ___.",
+        "opts": [
+          "doesn't",
+          "don't",
+          "am not",
+          "not"
+        ],
+        "ans": 1,
+        "why": "Negative short answer for \"you\": No, I don't. (do + not).",
+        "hint": "💡 I + do not = I don't.",
+        "label": "Grammar: No, I don't",
+        "wrongWhy": "\"Doesn't\" is for he/she/it; \"am not\" is for the verb 'to be'.",
+        "qid": "eng_fa2_u4_ap_03",
+        "skill_id": "eng.grammar"
+      },
+      {
+        "type": "mc",
+        "skill": "Simple Present Question (Does)",
+        "tag": "MC",
+        "q": "___ he have a pencil case? — Yes, he does.",
+        "opts": [
+          "Is",
+          "Are",
+          "Does",
+          "Do"
+        ],
+        "ans": 2,
+        "why": "We use \"Does\" with singular pronouns like \"he\" or \"she\" (Does he have...?).",
+        "hint": "💡 Look at the answer: \"Yes, he does.\"",
+        "label": "Grammar: Does he have...?",
+        "wrongWhy": "\"Do\" is only used with I / you / we / they.",
+        "qid": "eng_fa2_u4_ap_04",
+        "skill_id": "eng.grammar"
+      },
+      {
+        "type": "mc",
+        "skill": "Negative Short Answer (Does)",
+        "tag": "MC",
+        "q": "Does she have a comb? — No, she ___.",
+        "opts": [
+          "don't",
+          "not",
+          "doesn't",
+          "isn't"
+        ],
+        "ans": 2,
+        "why": "Negative short answer for \"she\": No, she doesn't. (does + not).",
+        "hint": "💡 Does + not = doesn't.",
+        "label": "Grammar: No, she doesn't",
+        "wrongWhy": "\"Don't\" is used with I/you/they, not she.",
+        "qid": "eng_fa2_u4_ap_05",
+        "skill_id": "eng.grammar"
+      }
+    ]
+  },
+  "challenge": {
+    "label": "應用題二",
+    "items": [
+      {
+        "type": "mc",
+        "skill": "Base Verb after Does",
+        "tag": "MC",
+        "q": "Does Bob ___ his watch? — Yes, he does.",
+        "opts": [
+          "have",
+          "has",
+          "having",
+          "haves"
+        ],
+        "ans": 0,
+        "why": "After \"Does\", the main verb must return to its base form: have (never has).",
+        "hint": "💡 Does is already doing the work, so use base word \"have\".",
+        "label": "Grammar: Does Bob have...?",
+        "wrongWhy": "\"Does Bob has\" is a common error; \"Does\" already carries the third-person -s.",
+        "qid": "eng_fa2_u4_ch_01",
+        "skill_id": "eng.tense"
+      },
+      {
+        "type": "mc",
+        "skill": "Simple Present Question (Do)",
+        "tag": "MC",
+        "q": "___ they have their school bags? — Yes, they do.",
+        "opts": [
+          "Do",
+          "Are",
+          "Is",
+          "Does"
+        ],
+        "ans": 0,
+        "why": "\"They\" is plural, so we use \"Do they have...?\".",
+        "hint": "💡 They = plural, so use \"Do\".",
+        "label": "Grammar: Do they have...?",
+        "wrongWhy": "\"Does\" cannot be used with plural subjects like \"they\".",
+        "qid": "eng_fa2_u4_ch_02",
+        "skill_id": "eng.grammar"
+      },
+      {
+        "type": "mc",
+        "skill": "Short Answer (Does)",
+        "tag": "MC",
+        "q": "Does Mary have a tissue pack? — Yes, she ___.",
+        "opts": [
+          "is",
+          "has",
+          "does",
+          "do"
+        ],
+        "ans": 2,
+        "why": "Question starts with \"Does Mary...?\", so the answer is Yes, she does.",
+        "hint": "💡 Match \"Does\" with \"does\".",
+        "label": "Grammar: Yes, she does",
+        "wrongWhy": "Do not switch to \"do\" or \"has\".",
+        "qid": "eng_fa2_u4_ch_03",
+        "skill_id": "eng.grammar"
+      },
+      {
+        "type": "order",
+        "skill": "Question Structure Reordering",
+        "tag": "Order",
+        "q": "排好句子：按詞語放入框。",
+        "parts": [
+          "Do ",
+          "you ",
+          "have ",
+          "hairbands",
+          "?"
+        ],
+        "shuffled": [
+          "you ",
+          "hairbands",
+          "Do ",
+          "?",
+          "have "
+        ],
+        "ans": "Do you have hairbands?",
+        "why": "Standard question pattern: Auxiliary (Do) + Subject (you) + Verb (have) + Object (hairbands)?",
+        "hint": "💡 Start with \"Do\", then \"you\", then \"have\".",
+        "label": "Reorder: Do you have hairbands?",
+        "wrongWhy": "A statement word order with a question mark is not a proper question.",
+        "qid": "eng_fa2_u4_ch_04",
+        "skill_id": "eng.grammar"
+      },
+      {
+        "type": "order",
+        "skill": "Question Structure Reordering",
+        "tag": "Order",
+        "q": "排好句子：按詞語放入框。",
+        "parts": [
+          "Does ",
+          "Bob ",
+          "have ",
+          "his watch",
+          "?"
+        ],
+        "shuffled": [
+          "Bob ",
+          "his watch",
+          "Does ",
+          "?",
+          "have "
+        ],
+        "ans": "Does Bob have his watch?",
+        "why": "Pattern: Does + Subject (Bob) + base verb (have) + Object (his watch)?",
+        "hint": "💡 Auxiliary \"Does\" comes first, and use base verb \"have\".",
+        "label": "Reorder: Does Bob have his watch?",
+        "wrongWhy": "Using \"has\" after \"Does\" is incorrect — \"Does\" already carries the third-person -s.",
+        "qid": "eng_fa2_u4_ch_05",
+        "skill_id": "eng.grammar"
+      }
+    ]
+  },
+  "textbook": {
+    "label": "課文題",
+    "items": [
+      {
+        "type": "mc",
+        "skill": "Possessive Nouns ('s)",
+        "tag": "MC",
+        "q": "This watch belongs to Bob. It is ___.",
+        "opts": [
+          "of Bob watch",
+          "Bob watch",
+          "Bob's watch",
+          "Bobs' watch"
+        ],
+        "ans": 2,
+        "why": "We add an apostrophe and 's' ('s) after a singular name to show ownership: Bob's watch.",
+        "hint": "💡 Put an apostrophe and 's' after Bob's name.",
+        "label": "Grammar: Bob's watch",
+        "wrongWhy": "\"Bobs'\" is for plural names ending in s; \"Bob watch\" lacks the possessive marker.",
+        "qid": "eng_fa2_u4_te_01",
+        "skill_id": "eng.grammar"
+      },
+      {
+        "type": "mc",
+        "skill": "Possessive Nouns ('s)",
+        "tag": "MC",
+        "q": "This pencil case belongs to Mary. It is ___.",
+        "opts": [
+          "Mary pencil case",
+          "Mary' pencil case",
+          "Mary's pencil case",
+          "Marys pencil case"
+        ],
+        "ans": 2,
+        "why": "We write Mary's to show that the pencil case belongs to Mary.",
+        "hint": "💡 You need the little mark (') and then 's'.",
+        "label": "Grammar: Mary's pencil case",
+        "wrongWhy": "\"Marys\" without an apostrophe is just an incorrect plural form.",
+        "qid": "eng_fa2_u4_te_02",
+        "skill_id": "eng.grammar"
+      },
+      {
+        "type": "mc",
+        "skill": "Possessive Nouns ('s)",
+        "tag": "MC",
+        "q": "Ken lost his water bottle. We found ___.",
+        "opts": [
+          "Ken water bottle",
+          "Ken is water bottle",
+          "Kens' water bottle",
+          "Ken's water bottle"
+        ],
+        "ans": 3,
+        "why": "The bottle belongs to Ken, so it is Ken's water bottle.",
+        "hint": "💡 Add 's to Ken.",
+        "label": "Grammar: Ken's water bottle",
+        "wrongWhy": "\"Ken is water bottle\" means Ken is a bottle!",
+        "qid": "eng_fa2_u4_te_03",
+        "skill_id": "eng.grammar"
+      },
+      {
+        "type": "mc",
+        "skill": "Possessive Nouns ('s)",
+        "tag": "MC",
+        "q": "These hairbands belong to Amy. They are ___.",
+        "opts": [
+          "Amy hairbands",
+          "Amy's hairbands",
+          "of Amy hairbands",
+          "Amys' hairbands"
+        ],
+        "ans": 1,
+        "why": "Even when the object is plural (hairbands), the owner is singular (Amy's).",
+        "hint": "💡 Amy is one girl: Amy + 's.",
+        "label": "Grammar: Amy's hairbands",
+        "wrongWhy": "Amy is one person, so we use 's, not s'.",
+        "qid": "eng_fa2_u4_te_04",
+        "skill_id": "eng.grammar"
+      },
+      {
+        "type": "mc",
+        "skill": "Possessive Nouns ('s)",
+        "tag": "MC",
+        "q": "Look at ___ school bag. It is very neat.",
+        "opts": [
+          "Tim is",
+          "Tims",
+          "Tim'",
+          "Tim's"
+        ],
+        "ans": 3,
+        "why": "We say Tim's school bag to show ownership.",
+        "hint": "💡 Which one has the possessive apostrophe-s?",
+        "label": "Grammar: Tim's school bag",
+        "wrongWhy": "\"Tims\" without an apostrophe does not show possession.",
+        "qid": "eng_fa2_u4_te_05",
+        "skill_id": "eng.grammar"
+      },
+      {
+        "type": "mc",
+        "skill": "Possessive Syntax Recognition",
+        "tag": "MC",
+        "q": "Which sentence shows correct ownership?",
+        "opts": [
+          "This is Tom's jacket.",
+          "This is Toms jacket.",
+          "This is Tom' jacket.",
+          "This is Tom jacket."
+        ],
+        "ans": 0,
+        "why": "Singular nouns add 's (Tom's jacket).",
+        "hint": "💡 Look for the name with 's.",
+        "label": "Syntax: Tom's jacket",
+        "wrongWhy": "The other options are missing the correct apostrophe-s.",
+        "qid": "eng_fa2_u4_te_06",
+        "skill_id": "eng.grammar"
+      },
+      {
+        "type": "mc",
+        "skill": "Possessive Nouns ('s)",
+        "tag": "MC",
+        "q": "Sam found a wallet on the desk. It is ___.",
+        "opts": [
+          "teacher wallet",
+          "teachers wallet",
+          "of teacher wallet",
+          "teacher's wallet"
+        ],
+        "ans": 3,
+        "why": "The wallet belongs to the teacher, so it is the teacher's wallet.",
+        "hint": "💡 Add 's to teacher.",
+        "label": "Grammar: teacher's wallet",
+        "wrongWhy": "Without 's, the noun cannot act as an owner.",
+        "qid": "eng_fa2_u4_te_07",
+        "skill_id": "eng.grammar"
+      },
+      {
+        "type": "mc",
+        "skill": "Possessive Nouns ('s)",
+        "tag": "MC",
+        "q": "Peter is looking for his umbrella. Is this ___?",
+        "opts": [
+          "Peter umbrella",
+          "Peter is umbrella",
+          "Peters' umbrella",
+          "Peter's umbrella"
+        ],
+        "ans": 3,
+        "why": "The umbrella belongs to Peter, so we write Peter's umbrella.",
+        "hint": "💡 Peter + 's.",
+        "label": "Grammar: Peter's umbrella",
+        "wrongWhy": "Do not put the apostrophe after 's' for a singular name.",
+        "qid": "eng_fa2_u4_te_08",
+        "skill_id": "eng.grammar"
+      },
+      {
+        "type": "mc",
+        "skill": "Possessive Nouns ('s)",
+        "tag": "MC",
+        "q": "That is not my ruler. It is ___.",
+        "opts": [
+          "Kelly ruler",
+          "Kelly's ruler",
+          "Kellys ruler",
+          "Kelly' ruler"
+        ],
+        "ans": 1,
+        "why": "To show the ruler belongs to Kelly, write Kelly's ruler.",
+        "hint": "💡 Kelly + 's.",
+        "label": "Grammar: Kelly's ruler",
+        "wrongWhy": "\"Kellys\" is missing the apostrophe.",
+        "qid": "eng_fa2_u4_te_09",
+        "skill_id": "eng.grammar"
+      },
+      {
+        "type": "mc",
+        "skill": "Question Word (Whose)",
+        "tag": "MC",
+        "q": "Which question asks about the owner of the watch?",
+        "opts": [
+          "Where watch is this?",
+          "Whose watch is this?",
+          "Who watch is this?",
+          "What watch is this?"
+        ],
+        "ans": 1,
+        "why": "\"Whose\" asks who owns something (Whose watch is this? It is Bob's watch.).",
+        "hint": "💡 \"Whose\" sounds like \"who's\" but asks about ownership.",
+        "label": "Question Word: Whose",
+        "wrongWhy": "\"Where\" asks for location; \"Who\" means which person, not possessive.",
+        "qid": "eng_fa2_u4_te_10",
+        "skill_id": "eng.grammar"
+      }
+    ]
+  }
+}

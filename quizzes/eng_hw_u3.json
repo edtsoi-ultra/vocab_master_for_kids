@@ -1,0 +1,235 @@
+{
+  "id": "eng_hw_u3",
+  "schema_version": 2,
+  "subject": "英文",
+  "title": "Unit 3 功課練習",
+  "apply": {
+    "label": "文法練習",
+    "items": [
+      {
+        "ans": 0,
+        "hint": "💡 Find library in the table, then read its floor.",
+        "label": "third floor",
+        "opts": [
+          "on the third floor",
+          "on the first floor",
+          "on the second floor",
+          "on the fourth floor"
+        ],
+        "q": "Look at the school floor table: 5/F music room, 4/F staffroom, 3/F library, 2/F art room, 1/F school hall, G/F classrooms. Where is the library?",
+        "skill": "U3 Grammar",
+        "tag": "MC・Grammar",
+        "type": "mc",
+        "why": "In the table, the library is on the third floor (3/F).",
+        "wrongWhy": "Look at the library row in the table: it says 3/F, the third floor.",
+        "qid": "eng_hw_u3_ap_01",
+        "skill_id": "eng.grammar"
+      },
+      {
+        "ans": 2,
+        "hint": "💡 Check the school floor table.",
+        "label": "first floor",
+        "opts": [
+          "on the third floor",
+          "on the fifth floor",
+          "on the first floor",
+          "on the ground floor"
+        ],
+        "q": "Where is the school hall?",
+        "skill": "U3 Grammar",
+        "tag": "MC・Grammar",
+        "type": "mc",
+        "why": "The school hall is on the first floor.",
+        "wrongWhy": "In the table, the school hall is on the first floor.",
+        "qid": "eng_hw_u3_ap_02",
+        "skill_id": "eng.grammar"
+      },
+      {
+        "ans": 1,
+        "hint": "💡 Classrooms is plural, so use are.",
+        "label": "ground floor",
+        "opts": [
+          "on the first floor",
+          "on the ground floor",
+          "on the second floor",
+          "on the fifth floor"
+        ],
+        "q": "Where are the classrooms?",
+        "skill": "U3 Grammar",
+        "tag": "MC・Grammar",
+        "type": "mc",
+        "why": "The classrooms are on the ground floor.",
+        "wrongWhy": "In the table, the classrooms are on the ground floor.",
+        "qid": "eng_hw_u3_ap_03",
+        "skill_id": "eng.grammar"
+      },
+      {
+        "ans": [
+          "draw"
+        ],
+        "bank": [
+          "sing",
+          "draw",
+          "see",
+          "buy"
+        ],
+        "hint": "💡 Pictures go with draw.",
+        "label": "draw",
+        "q": "Fill in the blank: draw.",
+        "segs": [
+          "We can ",
+          " pictures in the art room."
+        ],
+        "skill": "U3 Grammar",
+        "tag": "Fill",
+        "type": "fill",
+        "why": "We can draw pictures in the art room.",
+        "wrongWhy": "We draw pictures, not sing them.",
+        "qid": "eng_hw_u3_ap_04",
+        "skill_id": "eng.grammar"
+      },
+      {
+        "ans": [
+          "snacks"
+        ],
+        "bank": [
+          "songs",
+          "lessons",
+          "flowers",
+          "snacks"
+        ],
+        "hint": "💡 A tuck shop sells snacks.",
+        "label": "snacks",
+        "q": "Fill in the blank: snacks.",
+        "segs": [
+          "We can buy ",
+          " in the tuck shop."
+        ],
+        "skill": "U3 Grammar",
+        "tag": "Fill",
+        "type": "fill",
+        "why": "We can buy snacks in the tuck shop.",
+        "wrongWhy": "Snacks are sold in the tuck shop.",
+        "qid": "eng_hw_u3_ap_05",
+        "skill_id": "eng.grammar"
+      }
+    ]
+  },
+  "challenge": {
+    "label": "閱讀理解",
+    "items": [
+      {
+        "ans": 0,
+        "hint": "💡 Miss Lam and Miss Leung tell funny stories.",
+        "label": "Story Time",
+        "opts": [
+          "Story Time",
+          "Make Your Cards",
+          "Yummy Sandwiches",
+          "Yummy Cakes"
+        ],
+        "q": "For storybooks, join:",
+        "skill": "U3 Reading",
+        "tag": "MC・Reading",
+        "type": "mc",
+        "why": "Story Time is for storybooks.",
+        "wrongWhy": "Story Time is the storybook activity.",
+        "qid": "eng_hw_u3_ch_01",
+        "skill_id": "eng.reading"
+      },
+      {
+        "ans": 2,
+        "hint": "💡 The poster gives the dates.",
+        "label": "21 December",
+        "opts": [
+          "19 December",
+          "20 December",
+          "21 December",
+          "22 December"
+        ],
+        "q": "Yummy Sandwiches is on:",
+        "skill": "U3 Reading",
+        "tag": "MC・Reading",
+        "type": "mc",
+        "why": "Yummy Sandwiches is on 21 December.",
+        "wrongWhy": "The poster gives 21 December for Yummy Sandwiches.",
+        "qid": "eng_hw_u3_ch_02",
+        "skill_id": "eng.reading"
+      },
+      {
+        "ans": 3,
+        "hint": "💡 Miss Ma practises with them in the music room.",
+        "label": "the music room",
+        "opts": [
+          "the art room",
+          "the classroom",
+          "the playground",
+          "the music room"
+        ],
+        "q": "Rachel and Annie are in:",
+        "skill": "U3 Reading",
+        "tag": "MC・Reading",
+        "type": "mc",
+        "why": "Rachel and Annie are singing in the music room.",
+        "wrongWhy": "They are singing in the music room with Miss Ma.",
+        "qid": "eng_hw_u3_ch_03",
+        "skill_id": "eng.reading"
+      }
+    ]
+  },
+  "textbook": {
+    "label": "詞語練習",
+    "items": [
+      {
+        "ans": [
+          "music room"
+        ],
+        "bank": [
+          "art room",
+          "office",
+          "music room",
+          "library"
+        ],
+        "hint": "💡 Pianos and music notes mean music room.",
+        "label": "music room",
+        "q": "Fill in the blank: music.",
+        "segs": [
+          "Yoyo sees a piano. It is a ",
+          "."
+        ],
+        "skill": "U3 Vocabulary",
+        "tag": "Fill",
+        "type": "fill",
+        "why": "A piano is in a music room.",
+        "wrongWhy": "A piano belongs in a music room.",
+        "qid": "eng_hw_u3_te_01",
+        "skill_id": "eng.vocab"
+      },
+      {
+        "ans": [
+          "library"
+        ],
+        "bank": [
+          "tuck shop",
+          "office",
+          "classroom",
+          "library"
+        ],
+        "hint": "💡 Books live in a library.",
+        "label": "library",
+        "q": "Fill in the blank: books.",
+        "segs": [
+          "Yoyo sees bookshelves. It is a ",
+          "."
+        ],
+        "skill": "U3 Vocabulary",
+        "tag": "Fill",
+        "type": "fill",
+        "why": "Bookshelves are in a library.",
+        "wrongWhy": "Bookshelves mean a library.",
+        "qid": "eng_hw_u3_te_02",
+        "skill_id": "eng.vocab"
+      }
+    ]
+  }
+}

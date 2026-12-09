@@ -1,0 +1,605 @@
+{
+  "id": "eng_fa2_u3",
+  "schema_version": 2,
+  "subject": "英文",
+  "title": "Unit 3 · My school (FA2)",
+  "apply": {
+    "label": "應用題一",
+    "items": [
+      {
+        "type": "mc",
+        "skill": "Preposition of Floor",
+        "tag": "MC",
+        "q": "The tuck shop is ___ the ground floor.",
+        "opts": [
+          "in",
+          "under",
+          "on",
+          "at"
+        ],
+        "ans": 2,
+        "why": "We always use the preposition \"on\" with building floors (on the ground floor).",
+        "hint": "💡 Remember the textbook rule: \"on the ___ floor\".",
+        "label": "Preposition: on the ground floor",
+        "wrongWhy": "We use \"in\" for rooms or enclosed areas, not for floors.",
+        "qid": "eng_fa2_u3_ap_01",
+        "skill_id": "eng.prep"
+      },
+      {
+        "type": "mc",
+        "skill": "Preposition of Room",
+        "tag": "MC",
+        "q": "We can have lessons ___ the classroom.",
+        "opts": [
+          "to",
+          "on",
+          "of",
+          "in"
+        ],
+        "ans": 3,
+        "why": "We use \"in\" for rooms and buildings (in the classroom).",
+        "hint": "💡 You are inside the room, so use \"in\".",
+        "label": "Preposition: in the classroom",
+        "wrongWhy": "We use \"on\" for floors or surfaces, not inside rooms.",
+        "qid": "eng_fa2_u3_ap_02",
+        "skill_id": "eng.prep"
+      },
+      {
+        "type": "mc",
+        "skill": "Ordinal Numbers",
+        "tag": "MC",
+        "q": "The staffroom is on the ___ floor. (Floor 3)",
+        "opts": [
+          "second",
+          "thirteen",
+          "third",
+          "three"
+        ],
+        "ans": 2,
+        "why": "Floor 3 is called the \"third\" floor.",
+        "hint": "💡 1st = first, 2nd = second, 3rd = third.",
+        "label": "Ordinal: third floor",
+        "wrongWhy": "\"Three\" is a cardinal number; floors use ordinal numbers (first, second, third).",
+        "qid": "eng_fa2_u3_ap_03",
+        "skill_id": "eng.vocab"
+      },
+      {
+        "type": "mc",
+        "skill": "Ordinal Numbers Spelling",
+        "tag": "MC",
+        "q": "Floor 4 is called the ___ floor.",
+        "opts": [
+          "fourteen",
+          "forth",
+          "four",
+          "fourth"
+        ],
+        "ans": 3,
+        "why": "The ordinal number for 4 is \"fourth\" (spelled f-o-u-r-t-h).",
+        "hint": "💡 Write \"four\" and add \"-th\".",
+        "label": "Ordinal: fourth",
+        "wrongWhy": "\"Four\" is cardinal; \"forth\" means forward in old English.",
+        "qid": "eng_fa2_u3_ap_04",
+        "skill_id": "eng.vocab"
+      },
+      {
+        "type": "mc",
+        "skill": "Ordinal Numbers Spelling",
+        "tag": "MC",
+        "q": "Floor 5 is called the ___ floor.",
+        "opts": [
+          "five",
+          "fifteen",
+          "fifth",
+          "fiveth"
+        ],
+        "ans": 2,
+        "why": "The ordinal form of five changes spelling to \"fifth\".",
+        "hint": "💡 The letter 'v' changes to 'f' in \"fifth\".",
+        "label": "Ordinal: fifth",
+        "wrongWhy": "\"Fiveth\" is an incorrect spelling; \"five\" is cardinal.",
+        "qid": "eng_fa2_u3_ap_05",
+        "skill_id": "eng.vocab"
+      },
+      {
+        "type": "mc",
+        "skill": "Ordinal Numbers Spelling",
+        "tag": "MC",
+        "q": "Floor 6 is called the ___ floor.",
+        "opts": [
+          "sixthe",
+          "six",
+          "sixteen",
+          "sixth"
+        ],
+        "ans": 3,
+        "why": "6th is written as \"sixth\".",
+        "hint": "💡 Write \"six\" and add \"-th\".",
+        "label": "Ordinal: sixth",
+        "wrongWhy": "\"Six\" is cardinal; \"sixteen\" is 16.",
+        "qid": "eng_fa2_u3_ap_06",
+        "skill_id": "eng.vocab"
+      },
+      {
+        "type": "mc",
+        "skill": "Preposition of Floor",
+        "tag": "MC",
+        "q": "Where is the school hall? It is ___ the first floor.",
+        "opts": [
+          "in",
+          "into",
+          "by",
+          "on"
+        ],
+        "ans": 3,
+        "why": "Floors take \"on\": It is on the first floor.",
+        "hint": "💡 Rule: on + the + ordinal number + floor.",
+        "label": "Preposition: on the first floor",
+        "wrongWhy": "\"In the first floor\" is grammatically incorrect.",
+        "qid": "eng_fa2_u3_ap_07",
+        "skill_id": "eng.prep"
+      },
+      {
+        "type": "mc",
+        "skill": "Preposition of Room",
+        "tag": "MC",
+        "q": "We can read books ___ the library.",
+        "opts": [
+          "on",
+          "in",
+          "at on",
+          "under"
+        ],
+        "ans": 1,
+        "why": "We are inside the library room, so we use \"in\".",
+        "hint": "💡 You sit inside the room to read.",
+        "label": "Preposition: in the library",
+        "wrongWhy": "\"On the library\" would mean on top of the library roof!",
+        "qid": "eng_fa2_u3_ap_08",
+        "skill_id": "eng.prep"
+      },
+      {
+        "type": "mc",
+        "skill": "Preposition of Floor",
+        "tag": "MC",
+        "q": "We can have recess ___ the second floor.",
+        "opts": [
+          "on",
+          "to",
+          "with",
+          "in"
+        ],
+        "ans": 0,
+        "why": "We say on the second floor.",
+        "hint": "💡 Which preposition goes with \"the second floor\"?",
+        "label": "Preposition: on the second floor",
+        "wrongWhy": "Do not use \"in\" for floor levels.",
+        "qid": "eng_fa2_u3_ap_09",
+        "skill_id": "eng.prep"
+      },
+      {
+        "type": "mc",
+        "skill": "Preposition of Place",
+        "tag": "MC",
+        "q": "We can see our school cat ___ the garden.",
+        "opts": [
+          "on",
+          "in",
+          "above",
+          "under"
+        ],
+        "ans": 1,
+        "why": "Textbook sentence 5: We can see our school cat in the garden.",
+        "hint": "💡 The cat is inside the garden area.",
+        "label": "Preposition: in the garden",
+        "wrongWhy": "We say \"in the garden\", not \"on the garden\".",
+        "qid": "eng_fa2_u3_ap_10",
+        "skill_id": "eng.prep"
+      }
+    ]
+  },
+  "challenge": {
+    "label": "應用題二",
+    "items": [
+      {
+        "type": "mc",
+        "skill": "Question Word (Where)",
+        "tag": "MC",
+        "q": "___ is the library? — It is on the second floor.",
+        "opts": [
+          "Where",
+          "When",
+          "What",
+          "Who"
+        ],
+        "ans": 0,
+        "why": "\"Where\" asks about location and places.",
+        "hint": "💡 The answer tells you a place (on the second floor).",
+        "label": "Question Word: Where",
+        "wrongWhy": "\"What\" asks about things; \"Who\" asks about people.",
+        "qid": "eng_fa2_u3_ch_01",
+        "skill_id": "eng.grammar"
+      },
+      {
+        "type": "mc",
+        "skill": "Textbook Sentence Collocation",
+        "tag": "MC",
+        "q": "I can watch a ___ in the school hall.",
+        "opts": [
+          "game",
+          "play",
+          "cat",
+          "book"
+        ],
+        "ans": 1,
+        "why": "Textbook sentence 9: I can watch a play in the school hall.",
+        "hint": "💡 A drama performance on stage is called a \"play\".",
+        "label": "Sentence: watch a play",
+        "wrongWhy": "We read a book and play a game; we \"watch a play\" (drama).",
+        "qid": "eng_fa2_u3_ch_02",
+        "skill_id": "eng.vocab"
+      },
+      {
+        "type": "mc",
+        "skill": "Textbook Sentence Collocation",
+        "tag": "MC",
+        "q": "Fred can play ___ games with his friends in the playground.",
+        "opts": [
+          "book",
+          "desk",
+          "ball",
+          "snack"
+        ],
+        "ans": 2,
+        "why": "Textbook sentence 10: Fred can play ball games with his friends.",
+        "hint": "💡 Basketball and football are kinds of \"_____ games\".",
+        "label": "Sentence: play ball games",
+        "wrongWhy": "\"Book games\" and \"desk games\" do not match the textbook sentence.",
+        "qid": "eng_fa2_u3_ch_03",
+        "skill_id": "eng.vocab"
+      },
+      {
+        "type": "mc",
+        "skill": "Action-Place Match",
+        "tag": "MC",
+        "q": "We can ___ books in the library.",
+        "opts": [
+          "draw",
+          "read",
+          "sing",
+          "wash"
+        ],
+        "ans": 1,
+        "why": "In a library, students \"read books\".",
+        "hint": "💡 What do you do with a storybook?",
+        "label": "Collocation: read books",
+        "wrongWhy": "You sing in the music room and draw in the art room.",
+        "qid": "eng_fa2_u3_ch_04",
+        "skill_id": "eng.vocab"
+      },
+      {
+        "type": "mc",
+        "skill": "Textbook Vocabulary (favourite)",
+        "tag": "MC",
+        "q": "The playground is my ___ place at school.",
+        "opts": [
+          "favourite",
+          "hungry",
+          "heavy",
+          "delicious"
+        ],
+        "ans": 0,
+        "why": "Textbook sentence 7: The playground is my favourite place at school.",
+        "hint": "💡 It means the place you like best of all.",
+        "label": "Sentence: favourite place",
+        "wrongWhy": "\"Delicious\" and \"hungry\" describe food or appetite, not a place.",
+        "qid": "eng_fa2_u3_ch_05",
+        "skill_id": "eng.vocab"
+      },
+      {
+        "type": "mc",
+        "skill": "Adjective Usage (healthy)",
+        "tag": "MC",
+        "q": "Megan can buy some ___ snacks.",
+        "opts": [
+          "noisy",
+          "healthy",
+          "sick",
+          "sunny"
+        ],
+        "ans": 1,
+        "why": "Textbook sentence 8 & Life skills: Megan can buy some healthy snacks.",
+        "hint": "💡 Good food like fruit that is good for your body is \"_____\".",
+        "label": "Sentence: healthy snacks",
+        "wrongWhy": "\"Noisy\" and \"sick\" snacks make no sense.",
+        "qid": "eng_fa2_u3_ch_06",
+        "skill_id": "eng.vocab"
+      },
+      {
+        "type": "order",
+        "skill": "Sentence Structure Reordering",
+        "tag": "Order",
+        "q": "排好句子：按詞語放入框。",
+        "parts": [
+          "The music room ",
+          "is ",
+          "on the first floor",
+          "."
+        ],
+        "shuffled": [
+          "on the first floor",
+          ".",
+          "The music room ",
+          "is "
+        ],
+        "ans": "The music room is on the first floor.",
+        "why": "Subject (The music room) + verb (is) + prepositional phrase (on the first floor).",
+        "hint": "💡 Start with \"The music room\", then add \"is\".",
+        "label": "Reorder: The music room is...",
+        "wrongWhy": "One wrong option puts the verb \"is\" in the wrong position.",
+        "qid": "eng_fa2_u3_ch_07",
+        "skill_id": "eng.grammar"
+      },
+      {
+        "type": "order",
+        "skill": "Sentence Structure Reordering",
+        "tag": "Order",
+        "q": "排好句子：按詞語放入框。",
+        "parts": [
+          "We ",
+          "can ",
+          "have lessons ",
+          "in the classroom",
+          "."
+        ],
+        "shuffled": [
+          "in the classroom",
+          "We ",
+          ".",
+          "can ",
+          "have lessons "
+        ],
+        "ans": "We can have lessons in the classroom.",
+        "why": "Pattern: Subject (We) + modal (can) + verb phrase (have lessons) + place (in the classroom).",
+        "hint": "💡 Start with \"We can\", then the action, then the place.",
+        "label": "Reorder: We can have lessons...",
+        "wrongWhy": "\"Can\" must be followed directly by the action verb \"have\".",
+        "qid": "eng_fa2_u3_ch_08",
+        "skill_id": "eng.grammar"
+      },
+      {
+        "type": "mc",
+        "skill": "Learn by Heart Recitation",
+        "tag": "MC",
+        "q": "Complete the recitation: \"Today is sunny. Let's go to the garden. The flowers are ___.\"",
+        "opts": [
+          "sick",
+          "hungry",
+          "beautiful",
+          "fourth"
+        ],
+        "ans": 2,
+        "why": "Recitation passage: The flowers are beautiful. What a wonderful day!",
+        "hint": "💡 Which nice word describes lovely flowers?",
+        "label": "Recite: The flowers are beautiful",
+        "wrongWhy": "Flowers are not sick or hungry.",
+        "qid": "eng_fa2_u3_ch_09",
+        "skill_id": "eng.vocab"
+      },
+      {
+        "type": "mc",
+        "skill": "Learn by Heart Recitation",
+        "tag": "MC",
+        "q": "Complete the recitation: \"What a ___ day!\"",
+        "opts": [
+          "wonderful",
+          "cold",
+          "rainy",
+          "third"
+        ],
+        "ans": 0,
+        "why": "Unit 3 Learn by Heart ending: What a wonderful day!",
+        "hint": "💡 It starts with 'w' and means great or fantastic!",
+        "label": "Recite: wonderful day",
+        "wrongWhy": "The passage begins with \"Today is sunny\", so it is not rainy or cold.",
+        "qid": "eng_fa2_u3_ch_10",
+        "skill_id": "eng.vocab"
+      }
+    ]
+  },
+  "textbook": {
+    "label": "課文題",
+    "items": [
+      {
+        "type": "mc",
+        "skill": "School Places Vocabulary",
+        "tag": "MC",
+        "q": "We sing songs in the ___.",
+        "opts": [
+          "music room",
+          "computer room",
+          "sick room",
+          "tuck shop"
+        ],
+        "ans": 0,
+        "why": "We sing songs and play instruments in the music room.",
+        "hint": "💡 Think about where musical instruments and singing happen.",
+        "label": "Vocab: music room",
+        "wrongWhy": "The sick room is for resting when unwell; the tuck shop is for buying snacks.",
+        "qid": "eng_fa2_u3_te_01",
+        "skill_id": "eng.vocab"
+      },
+      {
+        "type": "mc",
+        "skill": "School Places Vocabulary",
+        "tag": "MC",
+        "q": "We draw pictures in the ___.",
+        "opts": [
+          "staffroom",
+          "art room",
+          "corridor",
+          "toilets"
+        ],
+        "ans": 1,
+        "why": "We draw, paint, and create artwork in the art room.",
+        "hint": "💡 \"Art\" means drawing and painting.",
+        "label": "Vocab: art room",
+        "wrongWhy": "A corridor is a hallway; toilets are washrooms.",
+        "qid": "eng_fa2_u3_te_02",
+        "skill_id": "eng.vocab"
+      },
+      {
+        "type": "mc",
+        "skill": "School Places Vocabulary",
+        "tag": "MC",
+        "q": "Megan can buy some healthy snacks at the ___.",
+        "opts": [
+          "library",
+          "garden",
+          "tuck shop",
+          "music room"
+        ],
+        "ans": 2,
+        "why": "Students buy snacks and drinks at the school tuck shop.",
+        "hint": "💡 Where do you buy food and drinks at recess?",
+        "label": "Vocab: tuck shop",
+        "wrongWhy": "You borrow books in the library and see flowers in the garden.",
+        "qid": "eng_fa2_u3_te_03",
+        "skill_id": "eng.vocab"
+      },
+      {
+        "type": "mc",
+        "skill": "School Places Vocabulary",
+        "tag": "MC",
+        "q": "When students feel sick, they rest in the ___.",
+        "opts": [
+          "playground",
+          "sick room",
+          "classroom",
+          "art room"
+        ],
+        "ans": 1,
+        "why": "The sick room is where sick students rest and see the school nurse.",
+        "hint": "💡 Look at the word \"sick\" in the question.",
+        "label": "Vocab: sick room",
+        "wrongWhy": "The playground is for playing; the classroom is for lessons.",
+        "qid": "eng_fa2_u3_te_04",
+        "skill_id": "eng.vocab"
+      },
+      {
+        "type": "mc",
+        "skill": "School Places Vocabulary",
+        "tag": "MC",
+        "q": "We use keyboards and mice to learn in the ___.",
+        "opts": [
+          "computer room",
+          "staffroom",
+          "garden",
+          "school hall"
+        ],
+        "ans": 0,
+        "why": "Computer rooms have computers, keyboards, and screens for lessons.",
+        "hint": "💡 Which room has computers for students?",
+        "label": "Vocab: computer room",
+        "wrongWhy": "The school hall is used for assemblies and watching plays.",
+        "qid": "eng_fa2_u3_te_05",
+        "skill_id": "eng.vocab"
+      },
+      {
+        "type": "mc",
+        "skill": "School Places Vocabulary",
+        "tag": "MC",
+        "q": "Please do not run in the ___ outside the classrooms.",
+        "opts": [
+          "garden",
+          "playground",
+          "hall",
+          "corridor"
+        ],
+        "ans": 3,
+        "why": "A corridor is the narrow passage connecting classrooms. Running there is dangerous.",
+        "hint": "💡 It is the long walkway outside your classroom door.",
+        "label": "Vocab: corridor",
+        "wrongWhy": "Playgrounds and gardens are outdoor open areas.",
+        "qid": "eng_fa2_u3_te_06",
+        "skill_id": "eng.vocab"
+      },
+      {
+        "type": "mc",
+        "skill": "School Places Vocabulary",
+        "tag": "MC",
+        "q": "The principal and school clerks work in the ___.",
+        "opts": [
+          "art room",
+          "office",
+          "toilets",
+          "tuck shop"
+        ],
+        "ans": 1,
+        "why": "Administrative staff and the principal work in the school office.",
+        "hint": "💡 Where does your parent go when visiting the school?",
+        "label": "Vocab: an office",
+        "wrongWhy": "The tuck shop sells food; the art room is for painting.",
+        "qid": "eng_fa2_u3_te_07",
+        "skill_id": "eng.vocab"
+      },
+      {
+        "type": "mc",
+        "skill": "School Places Vocabulary",
+        "tag": "MC",
+        "q": "Students wash their hands in the ___.",
+        "opts": [
+          "staffroom",
+          "corridor",
+          "library",
+          "toilets"
+        ],
+        "ans": 3,
+        "why": "Sinks, soap, and restrooms are located in the toilets.",
+        "hint": "💡 Where do you go to use the washroom?",
+        "label": "Vocab: toilets",
+        "wrongWhy": "A staffroom is for teachers only.",
+        "qid": "eng_fa2_u3_te_08",
+        "skill_id": "eng.vocab"
+      },
+      {
+        "type": "mc",
+        "skill": "School Places Vocabulary",
+        "tag": "MC",
+        "q": "We have English and Chinese lessons in our ___.",
+        "opts": [
+          "classroom",
+          "tuck shop",
+          "sick room",
+          "garden"
+        ],
+        "ans": 0,
+        "why": "Normal daily lessons take place in the classroom.",
+        "hint": "💡 Where do your desks and blackboards stay every day?",
+        "label": "Vocab: classroom",
+        "wrongWhy": "The tuck shop is for snacks, and the sick room is for resting.",
+        "qid": "eng_fa2_u3_te_09",
+        "skill_id": "eng.vocab"
+      },
+      {
+        "type": "mc",
+        "skill": "Verb-Noun Collocation",
+        "tag": "MC",
+        "q": "Which action matches the art room?",
+        "opts": [
+          "draw pictures",
+          "sing songs",
+          "play ball games",
+          "buy snacks"
+        ],
+        "ans": 0,
+        "why": "We \"draw pictures\" in the art room.",
+        "hint": "💡 What do you do with crayons and paper?",
+        "label": "Collocation: draw pictures",
+        "wrongWhy": "We \"sing songs\" in the music room and \"buy snacks\" at the tuck shop.",
+        "qid": "eng_fa2_u3_te_10",
+        "skill_id": "eng.vocab"
+      }
+    ]
+  }
+}

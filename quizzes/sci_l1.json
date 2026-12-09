@@ -1,0 +1,213 @@
+{
+  "id": "sci_l1",
+  "schema_version": 2,
+  "subject": "科學",
+  "title": "第1課 生物和非生物",
+  "apply": {
+    "label": "應用題一",
+    "items": [
+      {
+        "type": "mc",
+        "skill": "生物和非生物",
+        "tag": "點選題 MC",
+        "q": "哪一樣是生物？",
+        "opts": [
+          "小狗",
+          "石頭",
+          "雨傘",
+          "書包"
+        ],
+        "ans": 0,
+        "why": "小狗會生長、要吃東西，是生物。",
+        "wrongWhy": "石頭不會生長，不是生物。",
+        "label": "應用：哪樣是生物",
+        "qid": "sci_l1_ap_01",
+        "skill_id": "sci.living"
+      },
+      {
+        "type": "drag",
+        "skill": "生物和非生物",
+        "tag": "拖放 Drag & Drop",
+        "q": "把東西放入正確的籃子：先按東西，再按籃子。",
+        "chips": [
+          {
+            "ch": "小貓",
+            "cat": "living"
+          },
+          {
+            "ch": "蝴蝶",
+            "cat": "living"
+          },
+          {
+            "ch": "椅子",
+            "cat": "nonliving"
+          },
+          {
+            "ch": "鉛筆",
+            "cat": "nonliving"
+          }
+        ],
+        "cats": [
+          [
+            "living",
+            "生物"
+          ],
+          [
+            "nonliving",
+            "非生物"
+          ]
+        ],
+        "why": "小貓同蝴蝶會生長，是生物；椅子同鉛筆不會生長。",
+        "wrongWhy": "會生長的才是生物。",
+        "label": "應用拖放：生物分類",
+        "qid": "sci_l1_ap_02",
+        "skill_id": "sci.living"
+      }
+    ]
+  },
+  "challenge": {
+    "label": "應用題二",
+    "items": [
+      {
+        "type": "mc",
+        "skill": "生物和非生物",
+        "tag": "點選題 MC",
+        "q": "哪一樣不是生物？",
+        "opts": [
+          "會生長的小樹苗。",
+          "會吃東西的小狗。",
+          "會發芽的種子。",
+          "會反光的鏡子。"
+        ],
+        "ans": 3,
+        "why": "鏡子不會生長，都不用吃東西，不是生物。",
+        "wrongWhy": "會反光不是生物的特徵。",
+        "label": "挑戰：哪樣不是生物",
+        "qid": "sci_l1_ch_01",
+        "skill_id": "sci.living"
+      }
+    ]
+  },
+  "textbook": {
+    "label": "課文題",
+    "items": [
+      {
+        "type": "drag",
+        "skill": "生物和非生物",
+        "tag": "拖放 Drag & Drop",
+        "q": "分類：拖入正確的籃。",
+        "chips": [
+          {
+            "ch": "小狗",
+            "cat": "living"
+          },
+          {
+            "ch": "玫瑰花",
+            "cat": "living"
+          },
+          {
+            "ch": "小鳥",
+            "cat": "living"
+          },
+          {
+            "ch": "石頭",
+            "cat": "nonliving"
+          },
+          {
+            "ch": "木椅",
+            "cat": "nonliving"
+          },
+          {
+            "ch": "泥土",
+            "cat": "nonliving"
+          }
+        ],
+        "cats": [
+          [
+            "living",
+            "生物"
+          ],
+          [
+            "nonliving",
+            "非生物"
+          ]
+        ],
+        "hint": "💡 生物識生長，又要飲水吃東西。",
+        "label": "生物分類",
+        "wrongWhy": "生物會生長，非生物不會，要分清楚。",
+        "qid": "sci_l1_te_01",
+        "skill_id": "sci.living"
+      },
+      {
+        "type": "mc",
+        "skill": "生物和非生物",
+        "tag": "點選題 MC",
+        "q": "哪樣是生物？",
+        "opts": [
+          "膠樽",
+          "小樹苗",
+          "鐵釘",
+          "紙張"
+        ],
+        "ans": 1,
+        "why": "小樹苗識生長，是生物。",
+        "hint": "💡 識長大那樣。",
+        "label": "哪一樣是生物",
+        "wrongWhy": "小樹苗會生長，是生物。",
+        "qid": "sci_l1_te_02",
+        "skill_id": "sci.living"
+      },
+      {
+        "type": "reveal",
+        "skill": "生物和非生物",
+        "tag": "深層思考",
+        "q": "怎樣分生物和非生物？",
+        "answer": "生物識生長，又需要食物同水，例如小狗、花草。非生物不會生長，例如石頭、木椅。",
+        "label": "分生物",
+        "wrongWhy": "會生長、需要水同食物的才是生物。",
+        "qid": "sci_l1_te_03",
+        "skill_id": "sci.living"
+      },
+      {
+        "type": "mc",
+        "skill": "生物和非生物",
+        "tag": "點選題 MC",
+        "q": "哪樣不是生物的特徵？",
+        "opts": [
+          "會長大",
+          "需要飲水",
+          "不會生長",
+          "需要吃物"
+        ],
+        "ans": 2,
+        "why": "生物先識生長；不會生長是非生物。",
+        "label": "生物特徵",
+        "wrongWhy": "不會生長不是生物的特徵。",
+        "qid": "sci_l1_te_04",
+        "skill_id": "sci.living"
+      },
+      {
+        "type": "order",
+        "skill": "生物和非生物",
+        "tag": "句子重組 Order",
+        "q": "按分辨生物的步驟排好：按句子放入框。",
+        "parts": [
+          "看看它會不會生長",
+          "看看它需不需要水和食物",
+          "會生長的就是生物"
+        ],
+        "shuffled": [
+          "會生長的就是生物",
+          "看看它會不會生長",
+          "看看它需不需要水和食物"
+        ],
+        "ans": "看看它會不會生長看看它需不需要水和食物會生長的就是生物",
+        "why": "先看會不會生長，再看需不需要水同食物，兩樣都有的就是生物。",
+        "wrongWhy": "先看生長，再看需要，最後判斷。",
+        "label": "分辨生物步驟",
+        "qid": "sci_l1_te_05",
+        "skill_id": "sci.living"
+      }
+    ]
+  }
+}

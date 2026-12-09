@@ -1,0 +1,415 @@
+{
+  "id": "eng_u4",
+  "schema_version": 2,
+  "subject": "英文",
+  "title": "Unit 4 · Who's the thief?",
+  "apply": {
+    "label": "應用題一",
+    "items": [
+      {
+        "type": "mc",
+        "skill": "U4 所有格",
+        "tag": "MC",
+        "q": "This is ___ schoolbag.（Mary 的）",
+        "opts": [
+          "Mary's",
+          "Mary",
+          "Marys",
+          "of Mary"
+        ],
+        "ans": 0,
+        "why": "Mary's schoolbag = Mary 的書包。",
+        "wrongWhy": "人名後面加 's 表示擁有。",
+        "label": "應用：Mary's",
+        "qid": "eng_u4_ap_01",
+        "skill_id": "eng.grammar"
+      },
+      {
+        "type": "mc",
+        "skill": "U4 問句",
+        "tag": "MC",
+        "q": "___ she have a ruler?",
+        "opts": [
+          "Do",
+          "Does",
+          "Is",
+          "Are"
+        ],
+        "ans": 1,
+        "why": "She → Does she have...? Yes, she does.",
+        "label": "Does she",
+        "wrongWhy": "She 配 Does，不要用 Do。",
+        "qid": "eng_u4_ap_02",
+        "skill_id": "eng.grammar"
+      },
+      {
+        "type": "mc",
+        "skill": "動詞填形",
+        "tag": "MC・歷屆卷 B 部",
+        "q": "Tom ___ to school by bus every day.",
+        "opts": [
+          "goes",
+          "go",
+          "going",
+          "went"
+        ],
+        "ans": 0,
+        "why": "Tom 一個人，每天的習慣用 goes。",
+        "wrongWhy": "一個人做習慣的事，go 要變 goes。",
+        "label": "應用：goes",
+        "qid": "eng_u4_ap_03",
+        "skill_id": "eng.tense"
+      },
+      {
+        "type": "mc",
+        "skill": "代名詞",
+        "tag": "MC・歷屆卷 A 部",
+        "q": "Mary is my sister. ___ is tall.",
+        "opts": [
+          "She",
+          "He",
+          "It",
+          "They"
+        ],
+        "ans": 0,
+        "why": "Mary 是女孩子，要用 She。",
+        "wrongWhy": "女孩子用 She，不要用 He。",
+        "label": "應用：She",
+        "qid": "eng_u4_ap_04",
+        "skill_id": "eng.grammar"
+      },
+      {
+        "type": "reveal",
+        "skill": "運用",
+        "tag": "Think・歷屆卷風格",
+        "q": "用英文答：What do you do after school? 先自己想一想，再看例子。",
+        "answer": "例如：I do my homework after school.",
+        "why": "用完整的英文句子回答問題。",
+        "wrongWhy": "要用完整的英文句子回答。",
+        "label": "應用思考：after school",
+        "qid": "eng_u4_ap_05",
+        "skill_id": "eng.grammar"
+      }
+    ]
+  },
+  "challenge": {
+    "label": "應用題二",
+    "items": [
+      {
+        "type": "mc",
+        "skill": "改錯",
+        "tag": "MC・歷屆卷 C 部",
+        "q": "Which sentence is correct?",
+        "opts": [
+          "She don't like apples.",
+          "She doesn't likes apples.",
+          "She doesn't like apples.",
+          "She not like apples."
+        ],
+        "ans": 2,
+        "why": "She 用 doesn't，後面 like 不加 s。",
+        "wrongWhy": "Doesn't 後面的動詞不加 s。",
+        "label": "挑戰：doesn't like",
+        "qid": "eng_u4_ch_01",
+        "skill_id": "eng.grammar"
+      },
+      {
+        "type": "mc",
+        "skill": "動詞填形",
+        "tag": "MC・歷屆卷 B 部",
+        "q": "My brother and I ___ football on Saturdays.",
+        "opts": [
+          "plays",
+          "play",
+          "playing",
+          "is play"
+        ],
+        "ans": 1,
+        "why": "My brother and I 是兩個人，要用 play。",
+        "wrongWhy": "兩個人做習慣的事，不要加 s。",
+        "label": "挑戰：My brother and I",
+        "qid": "eng_u4_ch_02",
+        "skill_id": "eng.tense"
+      },
+      {
+        "type": "order",
+        "skill": "動詞填形",
+        "tag": "Order・歷屆卷 B 部",
+        "q": "排好句子：按詞語放入框。",
+        "parts": [
+          "She ",
+          "does ",
+          "not like fish",
+          "."
+        ],
+        "shuffled": [
+          "not like fish",
+          "She ",
+          ".",
+          "does "
+        ],
+        "ans": "She does not like fish.",
+        "why": "She does not like fish. 他不喜歡魚。",
+        "wrongWhy": "She 用 does not，後面 like 不加 s。",
+        "label": "挑戰：does not like",
+        "qid": "eng_u4_ch_03",
+        "skill_id": "eng.tense"
+      },
+      {
+        "type": "order",
+        "skill": "U1 問句",
+        "tag": "Order",
+        "q": "排好句子：按詞語放入框。",
+        "parts": [
+          "Do ",
+          "you ",
+          "have a ruler",
+          "?"
+        ],
+        "shuffled": [
+          "have a ruler",
+          "Do ",
+          "?",
+          "you "
+        ],
+        "ans": "Do you have a ruler?",
+        "why": "Do you have a ruler? 問你有沒有尺子。",
+        "wrongWhy": "You 配 Do，放在句首。",
+        "label": "挑戰：Do you have",
+        "qid": "eng_u4_ch_04",
+        "skill_id": "eng.grammar"
+      }
+    ]
+  },
+  "textbook": {
+    "label": "課文題",
+    "items": [
+      {
+        "type": "mc",
+        "skill": "U4 所有格",
+        "tag": "MC",
+        "q": "This watch is ___.（Bob 的）",
+        "opts": [
+          "Bobs",
+          "Bob",
+          "of Bob",
+          "Bob's"
+        ],
+        "ans": 3,
+        "why": "Bob's watch — 's after a name shows the owner.",
+        "hint": "💡 人名後面加 's。",
+        "label": "Bob's",
+        "wrongWhy": "Bob 的東西，要用 Bob's。",
+        "qid": "eng_u4_te_01",
+        "skill_id": "eng.grammar"
+      },
+      {
+        "type": "mc",
+        "skill": "U4 問句",
+        "tag": "MC",
+        "q": "___ you have hairbands?",
+        "opts": [
+          "Does",
+          "Do",
+          "Is",
+          "Are"
+        ],
+        "ans": 1,
+        "why": "Do you have hairbands? Yes, I do.",
+        "hint": "💡 You 配 Do。",
+        "label": "Do you",
+        "wrongWhy": "You 配 Do，不要用 Does。",
+        "qid": "eng_u4_te_02",
+        "skill_id": "eng.grammar"
+      },
+      {
+        "type": "mc",
+        "skill": "代名詞",
+        "tag": "MC・歷屆卷 D 部",
+        "q": "Miss Lee is my teacher. ___ is nice.",
+        "opts": [
+          "She",
+          "He",
+          "It",
+          "We"
+        ],
+        "ans": 0,
+        "why": "歷屆卷風格（D 部代名詞填充）：Miss Lee 是女老師，用 She。",
+        "hint": "💡 女士用哪一個代名詞？",
+        "label": "卷風格：She",
+        "wrongWhy": "Miss Lee 是女士，要用 She。",
+        "qid": "eng_u4_te_03",
+        "skill_id": "eng.grammar"
+      },
+      {
+        "type": "mc",
+        "skill": "所有格形容詞",
+        "tag": "MC・歷屆卷 D 部",
+        "q": "Tom is my brother. ___ bag is blue.",
+        "opts": [
+          "His",
+          "Her",
+          "Its",
+          "My"
+        ],
+        "ans": 0,
+        "why": "歷屆卷風格：Tom 是男仔，「他的」書包用 His。",
+        "hint": "💡 男仔的東西，用 His 定 Her？",
+        "label": "卷風格：His",
+        "wrongWhy": "Tom 是男孩子，他的書包用 His。",
+        "qid": "eng_u4_te_04",
+        "skill_id": "eng.grammar"
+      },
+      {
+        "type": "mc",
+        "skill": "一般現在式",
+        "tag": "MC・歷屆卷 B 部",
+        "q": "Jenny ___ a piano lesson every Friday.",
+        "opts": [
+          "has",
+          "have",
+          "having",
+          "is have"
+        ],
+        "ans": 0,
+        "why": "歷屆卷風格（B 部動詞形式）：Jenny 一個人 + every Friday（習慣），用 has。",
+        "hint": "💡 一個人，have 要變身做 has。",
+        "label": "卷風格：has",
+        "wrongWhy": "Jenny 一個人，have 要變 has。",
+        "qid": "eng_u4_te_05",
+        "skill_id": "eng.tense"
+      },
+      {
+        "type": "order",
+        "skill": "U4 所有格",
+        "tag": "Order",
+        "q": "排好句子：按詞語放入框。",
+        "parts": [
+          "This ",
+          "is ",
+          "Ann's bag",
+          "."
+        ],
+        "shuffled": [
+          "Ann's bag",
+          "This ",
+          ".",
+          "is "
+        ],
+        "ans": "This is Ann's bag.",
+        "why": "Ann's bag = Ann 的書包，'s 表示擁有。",
+        "wrongWhy": "名字後面加 's 表示擁有。",
+        "label": "Ann's",
+        "qid": "eng_u4_te_06",
+        "skill_id": "eng.grammar"
+      },
+      {
+        "type": "mc",
+        "skill": "代名詞",
+        "tag": "MC・歷屆卷 D 部",
+        "q": "Ann and I are friends. ___ play together.",
+        "opts": [
+          "We",
+          "They",
+          "You",
+          "She"
+        ],
+        "ans": 0,
+        "why": "歷屆卷風格：Ann and I（包括自己）用 We。",
+        "label": "卷風格：We",
+        "wrongWhy": "Ann and I 包括自己，要用 We。",
+        "qid": "eng_u4_te_07",
+        "skill_id": "eng.grammar"
+      },
+      {
+        "type": "mc",
+        "skill": "所有格形容詞",
+        "tag": "MC・歷屆卷 D 部",
+        "q": "The cat is cute. ___ name is Mimi.",
+        "opts": [
+          "Its",
+          "It",
+          "He",
+          "She"
+        ],
+        "ans": 0,
+        "why": "歷屆卷風格：動物的名字，「他的」用 Its。",
+        "label": "卷風格：Its",
+        "wrongWhy": "小貓的名字，「牠的」用 Its。",
+        "qid": "eng_u4_te_08",
+        "skill_id": "eng.grammar"
+      },
+      {
+        "type": "mc",
+        "skill": "一般現在式",
+        "tag": "MC・歷屆卷 B 部",
+        "q": "Ben ___ to Cub Scouts every Monday.",
+        "opts": [
+          "goes",
+          "go",
+          "going",
+          "is go"
+        ],
+        "ans": 0,
+        "why": "歷屆卷風格：Ben 一個人，go 要變 goes。",
+        "label": "卷風格：goes",
+        "wrongWhy": "Ben 一個人，go 要變 goes。",
+        "qid": "eng_u4_te_09",
+        "skill_id": "eng.tense"
+      },
+      {
+        "type": "mc",
+        "skill": "改錯",
+        "tag": "MC・歷屆卷 C 部",
+        "q": "哪一句才對？",
+        "opts": [
+          "Macy do not live in Tai Po.",
+          "Macy does not live in Tai Po.",
+          "Macy does not lives in Tai Po.",
+          "Macy do not lives in Tai Po."
+        ],
+        "ans": 1,
+        "why": "歷屆卷風格（改錯）：一個人（Macy）要用 does not，後面 live 不加 s。",
+        "label": "卷風格：改錯 does not",
+        "wrongWhy": "Macy 用 does not，後面 live 不加 s。",
+        "qid": "eng_u4_te_10",
+        "skill_id": "eng.grammar"
+      },
+      {
+        "type": "reveal",
+        "skill": "運用",
+        "tag": "Think・歷屆卷風格",
+        "q": "用英文答：What do you do on Sundays?",
+        "answer": "Example: I play football with my friends on Sundays.（用 I + 活動 + on Sundays 回答就得。）",
+        "label": "卷風格：答句",
+        "wrongWhy": "用英文說出星期天你做甚麼。",
+        "qid": "eng_u4_te_11",
+        "skill_id": "eng.grammar"
+      },
+      {
+        "type": "order",
+        "skill": "動詞填形",
+        "tag": "Order・歷屆卷 B 部",
+        "q": "排好句子：按詞語放入框。",
+        "parts": [
+          "She ",
+          "goes ",
+          "to school by bus",
+          "."
+        ],
+        "shuffled": [
+          "to school by bus",
+          "She ",
+          ".",
+          "goes "
+        ],
+        "ans": "She goes to school by bus.",
+        "why": "She 一個人，go 要變 goes。",
+        "wrongWhy": "一個人做習慣的事，動詞要加 s。",
+        "label": "卷風格：goes重組",
+        "qid": "eng_u4_te_12",
+        "skill_id": "eng.tense"
+      }
+    ]
+  }
+}

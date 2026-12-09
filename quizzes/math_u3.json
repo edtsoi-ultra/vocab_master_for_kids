@@ -1,0 +1,127 @@
+{
+  "id": "math_u3",
+  "schema_version": 2,
+  "subject": "數學",
+  "title": "單元三 角和垂直線",
+  "apply": {
+    "label": "應用題一",
+    "items": [
+      {
+        "type": "mc",
+        "skill": "角",
+        "tag": "點選題 MC",
+        "q": "哪一個是銳角？",
+        "opts": [
+          "比直角小的角。",
+          "和直角一樣大的角。",
+          "比直角大的角。",
+          "圓圓的角。"
+        ],
+        "ans": 0,
+        "why": "銳角比直角小。",
+        "wrongWhy": "銳角比直角小，不是同直角一樣大。",
+        "label": "應用：銳角",
+        "qid": "math_u3_ap_01",
+        "skill_id": "math.geometry"
+      },
+      {
+        "type": "mc",
+        "skill": "角",
+        "tag": "點選題 MC",
+        "q": "直角是怎樣的？",
+        "opts": [
+          "尖尖小小那一種",
+          "好像書角那樣方正",
+          "比方角大的那一種",
+          "圓圓的、沒有角的那種"
+        ],
+        "ans": 1,
+        "why": "直角好似書本、方枱的角這樣方正。",
+        "label": "直角",
+        "wrongWhy": "直角像書角那樣方正。",
+        "qid": "math_u3_ap_02",
+        "skill_id": "math.geometry"
+      }
+    ]
+  },
+  "challenge": {
+    "label": "應用題二",
+    "items": [
+      {
+        "type": "mc",
+        "skill": "角",
+        "tag": "點選題 MC",
+        "q": "哪個角最大？",
+        "opts": [
+          "比直角小的角。",
+          "和直角一樣大的角。",
+          "比直角大的角。",
+          "沒有角。"
+        ],
+        "ans": 2,
+        "why": "鈍角比直角大，是三種角中最大的。",
+        "wrongWhy": "鈍角比直角大，銳角比直角小。",
+        "label": "挑戰：哪個角最大",
+        "qid": "math_u3_ch_01",
+        "skill_id": "math.geometry"
+      },
+      {
+        "type": "order",
+        "skill": "角",
+        "tag": "句子重組 Order",
+        "q": "由小到大排好這些角：按詞語放入框。",
+        "parts": [
+          "銳角",
+          "直角",
+          "鈍角"
+        ],
+        "shuffled": [
+          "鈍角",
+          "銳角",
+          "直角"
+        ],
+        "ans": "銳角直角鈍角",
+        "why": "銳角比直角小，直角比鈍角小。",
+        "wrongWhy": "銳角最小，鈍角最大，不要排錯。",
+        "label": "角由小到大",
+        "qid": "math_u3_ch_02",
+        "skill_id": "math.geometry"
+      }
+    ]
+  },
+  "textbook": {
+    "label": "課文題",
+    "items": [
+      {
+        "type": "mc",
+        "skill": "角",
+        "tag": "點選題 MC",
+        "q": "哪種角比直角細？",
+        "opts": [
+          "鈍角",
+          "直角",
+          "平角",
+          "銳角"
+        ],
+        "ans": 3,
+        "why": "銳角比直角細，鈍角比直角大。",
+        "hint": "💡 細過直角那種，個名有個「銳」字。",
+        "label": "銳角",
+        "wrongWhy": "比直角小的角是銳角。",
+        "qid": "math_u3_te_01",
+        "skill_id": "math.geometry"
+      },
+      {
+        "type": "reveal",
+        "skill": "角",
+        "tag": "思考題",
+        "q": "怎樣分銳角和鈍角？",
+        "answer": "用直角做標準去比：比直角細的是銳角，比直角大的是鈍角。可以用一本書的角來量一量。",
+        "label": "分銳角鈍角",
+        "wrongWhy": "銳角比直角小，鈍角比直角大。",
+        "qid": "math_u3_te_02",
+        "skill_id": "math.geometry"
+      }
+    ]
+  }
+}

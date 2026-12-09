@@ -1,0 +1,148 @@
+{
+  "id": "eng_u3",
+  "schema_version": 2,
+  "subject": "英文",
+  "title": "Unit 3 · My school",
+  "apply": {
+    "label": "應用題一",
+    "items": [
+      {
+        "type": "order",
+        "skill": "U3 問句",
+        "tag": "Order",
+        "q": "排好句子：按詞語放入框。",
+        "parts": [
+          "Where ",
+          "is ",
+          "the art room",
+          "?"
+        ],
+        "shuffled": [
+          "the art room",
+          "Where ",
+          "?",
+          "is "
+        ],
+        "ans": "Where is the art room?",
+        "why": "Where is the art room? 問美術室在哪裏。",
+        "wrongWhy": "Where 放在句首問地方。",
+        "label": "應用：Where is the art room",
+        "qid": "eng_u3_ap_01",
+        "skill_id": "eng.grammar"
+      },
+      {
+        "type": "mc",
+        "skill": "U3 位置",
+        "tag": "MC",
+        "q": "___ is the library?",
+        "opts": [
+          "What",
+          "Where",
+          "Who",
+          "When"
+        ],
+        "ans": 1,
+        "why": "We ask about places with Where.",
+        "label": "Where",
+        "wrongWhy": "問地方要用 Where，不要用 What。",
+        "qid": "eng_u3_ap_02",
+        "skill_id": "eng.grammar"
+      }
+    ]
+  },
+  "challenge": {
+    "label": "應用題二",
+    "items": [
+      {
+        "type": "reveal",
+        "skill": "U3 運用",
+        "tag": "Think",
+        "q": "說一句英文：你在學校哪裡上課？",
+        "answer": "Example: I have lessons in the classroom.（我在課室上堂。）也可以用其他課室詞彙，例如 music room, art room。",
+        "label": "my classroom",
+        "wrongWhy": "說出你在學校哪裏上課的英文句子。",
+        "qid": "eng_u3_ch_01",
+        "skill_id": "eng.grammar"
+      },
+      {
+        "type": "mc",
+        "skill": "U3 序數詞",
+        "tag": "MC",
+        "q": "哪個是序數詞（表示第幾）？",
+        "opts": [
+          "five",
+          "fiveth",
+          "fifth",
+          "fives"
+        ],
+        "ans": 2,
+        "why": "fifth = 第五。Dict 3 範圍有 fourth, fifth, sixth。",
+        "label": "fifth",
+        "wrongWhy": "序數詞第五是 fifth，不是 fiveth。",
+        "qid": "eng_u3_ch_02",
+        "skill_id": "eng.vocab"
+      },
+      {
+        "type": "mc",
+        "skill": "U4 序數",
+        "tag": "MC",
+        "q": "Today is Monday. What day is the fifth day of the week?",
+        "opts": [
+          "Friday",
+          "Thursday",
+          "Saturday",
+          "Sunday"
+        ],
+        "ans": 0,
+        "why": "Monday 是第一天，數到第五天是 Friday。",
+        "wrongWhy": "由 Monday 開始數，第五天是 Friday。",
+        "label": "挑戰：fifth day",
+        "qid": "eng_u3_ch_03",
+        "skill_id": "eng.vocab"
+      }
+    ]
+  },
+  "textbook": {
+    "label": "課文題",
+    "items": [
+      {
+        "type": "mc",
+        "skill": "U3 詞彙",
+        "tag": "MC",
+        "q": "Where can we sing songs?",
+        "opts": [
+          "In the music room.",
+          "In the art room.",
+          "In the tuck shop.",
+          "In the sick room."
+        ],
+        "ans": 0,
+        "why": "We sing songs in the music room.（音樂室）",
+        "hint": "💡 Music = 音樂。",
+        "label": "music room",
+        "wrongWhy": "Sing songs in the music room, not the art room.",
+        "qid": "eng_u3_te_01",
+        "skill_id": "eng.vocab"
+      },
+      {
+        "type": "mc",
+        "skill": "U3 詞彙",
+        "tag": "MC",
+        "q": "Where can we draw pictures?",
+        "opts": [
+          "In the music room.",
+          "In the art room.",
+          "In the office.",
+          "In the corridor."
+        ],
+        "ans": 1,
+        "why": "We draw pictures in the art room.（美術室）",
+        "hint": "💡 Art = 美術。",
+        "label": "art room",
+        "wrongWhy": "Draw pictures in the art room, not the music room.",
+        "qid": "eng_u3_te_02",
+        "skill_id": "eng.vocab"
+      }
+    ]
+  }
+}

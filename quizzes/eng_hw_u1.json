@@ -1,0 +1,279 @@
+{
+  "id": "eng_hw_u1",
+  "schema_version": 2,
+  "subject": "英文",
+  "title": "Unit 1 功課練習",
+  "apply": {
+    "label": "文法練習",
+    "items": [
+      {
+        "ans": 0,
+        "hint": "💡 A question starts with Is there.",
+        "label": "Is there a park?",
+        "opts": [
+          "Is there a park?",
+          "There is a park.",
+          "Is the park?",
+          "Park there is?"
+        ],
+        "q": "Ask about a park:",
+        "skill": "U1 Grammar",
+        "tag": "MC・Grammar",
+        "type": "mc",
+        "why": "We ask with Is there a park?",
+        "wrongWhy": "Is there comes first in the question.",
+        "qid": "eng_hw_u1_ap_01",
+        "skill_id": "eng.grammar"
+      },
+      {
+        "ans": 2,
+        "hint": "💡 Is there pairs with there is.",
+        "label": "Yes, there is.",
+        "opts": [
+          "there are",
+          "it is",
+          "there is",
+          "there not"
+        ],
+        "q": "Answer: Yes, ( ).",
+        "skill": "U1 Grammar",
+        "tag": "MC・Grammar",
+        "type": "mc",
+        "why": "The short answer is Yes, there is.",
+        "wrongWhy": "There is matches Is there.",
+        "qid": "eng_hw_u1_ap_02",
+        "skill_id": "eng.grammar"
+      },
+      {
+        "ans": 0,
+        "hint": "💡 The map shows the fire station beside the supermarket.",
+        "label": "next to the supermarket",
+        "opts": [
+          "next to the supermarket",
+          "behind the fire station",
+          "in front of the bank",
+          "in the library"
+        ],
+        "q": "Where is the fire station?",
+        "skill": "U1 Grammar",
+        "tag": "MC・Grammar",
+        "type": "mc",
+        "why": "The fire station is next to the supermarket.",
+        "wrongWhy": "The map shows the fire station beside the supermarket.",
+        "qid": "eng_hw_u1_ap_03",
+        "skill_id": "eng.grammar"
+      },
+      {
+        "ans": "The fire station is next to the supermarket.",
+        "hint": "💡 Start with the place, then is, then where.",
+        "label": "fire station sentence",
+        "parts": [
+          "The fire station ",
+          "is ",
+          "next to the supermarket",
+          "."
+        ],
+        "q": "Put the words in order.",
+        "shuffled": [
+          "next to the supermarket",
+          "The fire station ",
+          ".",
+          "is "
+        ],
+        "skill": "U1 Grammar",
+        "tag": "Order・Sentence",
+        "type": "order",
+        "why": "The fire station is next to the supermarket.",
+        "wrongWhy": "The place comes first, then is, then the position.",
+        "qid": "eng_hw_u1_ap_04",
+        "skill_id": "eng.grammar"
+      }
+    ]
+  },
+  "challenge": {
+    "label": "閱讀理解",
+    "items": [
+      {
+        "ans": 2,
+        "hint": "💡 The talk names the park Joyful Park.",
+        "label": "Joyful Park",
+        "opts": [
+          "Happy Park",
+          "Sunshine Park",
+          "Joyful Park",
+          "Rainbow Park"
+        ],
+        "q": "What is the name of the park?",
+        "skill": "U1 Reading",
+        "tag": "MC・Reading",
+        "type": "mc",
+        "why": "Daniel says: Joyful Park is big!",
+        "wrongWhy": "The talk names the park Joyful Park.",
+        "qid": "eng_hw_u1_ch_01",
+        "skill_id": "eng.reading"
+      },
+      {
+        "ans": 3,
+        "hint": "💡 Daniel says Andy is playing on the swing.",
+        "label": "Andy on the swings",
+        "opts": [
+          "reading a book",
+          "riding a scooter",
+          "playing on a slide",
+          "playing on the swings"
+        ],
+        "q": "What is Andy doing?",
+        "skill": "U1 Reading",
+        "tag": "MC・Reading",
+        "type": "mc",
+        "why": "Andy is playing on the swing.",
+        "wrongWhy": "The talk says Andy is playing on the swing, not reading a book.",
+        "qid": "eng_hw_u1_ch_02",
+        "skill_id": "eng.reading"
+      },
+      {
+        "ans": 0,
+        "hint": "💡 The lady says the hospital is behind the church.",
+        "label": "behind the church",
+        "opts": [
+          "behind",
+          "in front of",
+          "next to",
+          "far away from"
+        ],
+        "q": "Hospital is ( ) the church.",
+        "skill": "U1 Reading",
+        "tag": "MC・Reading",
+        "type": "mc",
+        "why": "The hospital is behind the church.",
+        "wrongWhy": "The lady says the hospital is behind the church.",
+        "qid": "eng_hw_u1_ch_03",
+        "skill_id": "eng.reading"
+      },
+      {
+        "ans": 2,
+        "hint": "💡 Ryan names Sha Tin at the end.",
+        "label": "Sha Tin",
+        "opts": [
+          "Tai Po",
+          "Sai Kung",
+          "Sha Tin",
+          "Ma On Shan"
+        ],
+        "q": "Where does Ryan want to go?",
+        "skill": "U1 Reading",
+        "tag": "MC・Reading",
+        "type": "mc",
+        "why": "Ryan says: I want to go to Sha Tin.",
+        "wrongWhy": "Ryan wants to go to Sha Tin.",
+        "qid": "eng_hw_u1_ch_04",
+        "skill_id": "eng.reading"
+      }
+    ]
+  },
+  "textbook": {
+    "label": "詞語練習",
+    "items": [
+      {
+        "ans": [
+          "cake shop"
+        ],
+        "bank": [
+          "bank",
+          "cake shop",
+          "park",
+          "cinema"
+        ],
+        "hint": "💡 A cake shop sells cakes.",
+        "label": "cake shop",
+        "q": "Fill in the blank: cake.",
+        "segs": [
+          "I buy a birthday cake for my friend Ken in a ",
+          "."
+        ],
+        "skill": "U1 Vocabulary",
+        "tag": "Fill",
+        "type": "fill",
+        "why": "We buy a birthday cake in a cake shop.",
+        "wrongWhy": "A bank keeps money. A cake shop sells cakes.",
+        "qid": "eng_hw_u1_te_01",
+        "skill_id": "eng.vocab"
+      },
+      {
+        "ans": [
+          "fire station"
+        ],
+        "bank": [
+          "cinema",
+          "bank",
+          "fire station",
+          "post office"
+        ],
+        "hint": "💡 Firefighters put out fires.",
+        "label": "fire station",
+        "q": "Fill in the blank: fire.",
+        "segs": [
+          "Firefighters work in a ",
+          "."
+        ],
+        "skill": "U1 Vocabulary",
+        "tag": "Fill",
+        "type": "fill",
+        "why": "Firefighters work in a fire station.",
+        "wrongWhy": "Firefighters help put out fires from a fire station.",
+        "qid": "eng_hw_u1_te_02",
+        "skill_id": "eng.vocab"
+      },
+      {
+        "ans": [
+          "cinema"
+        ],
+        "bank": [
+          "clinic",
+          "bank",
+          "restaurant",
+          "cinema"
+        ],
+        "hint": "💡 A cinema shows movies.",
+        "label": "cinema",
+        "q": "Fill in the blank: film.",
+        "segs": [
+          "We watch a movie in a ",
+          " this Saturday."
+        ],
+        "skill": "U1 Vocabulary",
+        "tag": "Fill",
+        "type": "fill",
+        "why": "We watch a movie in a cinema.",
+        "wrongWhy": "A clinic is for doctors. A cinema shows movies.",
+        "qid": "eng_hw_u1_te_03",
+        "skill_id": "eng.vocab"
+      },
+      {
+        "ans": [
+          "post office"
+        ],
+        "bank": [
+          "park",
+          "cinema",
+          "post office",
+          "bank"
+        ],
+        "hint": "💡 A post office sells stamps.",
+        "label": "post office",
+        "q": "Fill in the blank: stamps.",
+        "segs": [
+          "People buy stamps in a ",
+          "."
+        ],
+        "skill": "U1 Vocabulary",
+        "tag": "Fill",
+        "type": "fill",
+        "why": "People buy stamps in a post office.",
+        "wrongWhy": "A bank keeps money. A post office sells stamps.",
+        "qid": "eng_hw_u1_te_04",
+        "skill_id": "eng.vocab"
+      }
+    ]
+  }
+}

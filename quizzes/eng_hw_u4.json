@@ -1,0 +1,236 @@
+{
+  "id": "eng_hw_u4",
+  "schema_version": 2,
+  "subject": "英文",
+  "title": "Unit 4 功課練習",
+  "apply": {
+    "label": "文法練習：Do / Does",
+    "items": [
+      {
+        "ans": 0,
+        "hint": "💡 She takes has.",
+        "label": "has",
+        "opts": [
+          "has",
+          "have",
+          "is",
+          "does"
+        ],
+        "q": "She ( ) a new bag.",
+        "skill": "U4 Grammar",
+        "tag": "MC・Grammar",
+        "type": "mc",
+        "why": "She has a new bag.",
+        "wrongWhy": "She takes has.",
+        "qid": "eng_hw_u4_ap_01",
+        "skill_id": "eng.grammar"
+      },
+      {
+        "ans": 1,
+        "hint": "💡 You pairs with Do.",
+        "label": "Do you",
+        "opts": [
+          "Does",
+          "Do",
+          "Are",
+          "Is"
+        ],
+        "q": "( ) you have a ruler?",
+        "skill": "U4 Grammar",
+        "tag": "MC・Grammar",
+        "type": "mc",
+        "why": "Do you have a ruler? Yes, I do.",
+        "wrongWhy": "You pairs with Do.",
+        "qid": "eng_hw_u4_ap_02",
+        "skill_id": "eng.grammar"
+      },
+      {
+        "ans": 2,
+        "hint": "💡 One person pairs with Does.",
+        "label": "Does Jayden",
+        "opts": [
+          "Do",
+          "Is",
+          "Does",
+          "Are"
+        ],
+        "q": "( ) Jayden have pencils?",
+        "skill": "U4 Grammar",
+        "tag": "MC・Grammar",
+        "type": "mc",
+        "why": "Does Jayden have pencils? No, he does not.",
+        "wrongWhy": "Jayden is one person, so use Does.",
+        "qid": "eng_hw_u4_ap_03",
+        "skill_id": "eng.grammar"
+      },
+      {
+        "ans": 3,
+        "hint": "💡 One person pairs with Does.",
+        "label": "Does Brandon",
+        "opts": [
+          "Do",
+          "Is",
+          "Are",
+          "Does"
+        ],
+        "q": "( ) Brandon go to the library?",
+        "skill": "U4 Grammar",
+        "tag": "MC・Grammar",
+        "type": "mc",
+        "why": "Does Brandon go to the library? No, he does not.",
+        "wrongWhy": "Brandon is one person, so use Does.",
+        "qid": "eng_hw_u4_ap_04",
+        "skill_id": "eng.grammar"
+      }
+    ]
+  },
+  "challenge": {
+    "label": "閱讀理解",
+    "items": [
+      {
+        "ans": 2,
+        "hint": "💡 Angus asks everyone about his umbrella.",
+        "label": "Angus",
+        "opts": [
+          "Moses",
+          "Mr Elsa",
+          "Angus",
+          "Miss Tiu"
+        ],
+        "q": "Who cannot find his umbrella?",
+        "skill": "U4 Reading",
+        "tag": "MC・Reading",
+        "type": "mc",
+        "why": "Angus cannot find his umbrella.",
+        "wrongWhy": "Angus says he cannot find his umbrella.",
+        "qid": "eng_hw_u4_ch_01",
+        "skill_id": "eng.reading"
+      },
+      {
+        "ans": 1,
+        "hint": "💡 The notice is about Judy's hairbands.",
+        "label": "hairbands",
+        "opts": [
+          "a wallet",
+          "hairbands",
+          "an umbrella",
+          "hair clips"
+        ],
+        "q": "What does Judy lose?",
+        "skill": "U4 Reading",
+        "tag": "MC・Reading",
+        "type": "mc",
+        "why": "Judy loses her hairbands.",
+        "wrongWhy": "The notice says: These are Judy's hairbands.",
+        "qid": "eng_hw_u4_ch_02",
+        "skill_id": "eng.reading"
+      },
+      {
+        "ans": 3,
+        "hint": "💡 Check the colours in the notice.",
+        "label": "NOT right",
+        "opts": [
+          "Brandon's wallet is orange.",
+          "The wallet has a lion on it.",
+          "Finders pass it to Miss Chan.",
+          "Judy's hairbands are black."
+        ],
+        "q": "Which sentence is NOT right?",
+        "skill": "U4 Reading",
+        "tag": "MC・Reading",
+        "type": "mc",
+        "why": "Judy's hairbands are pink and purple, not black.",
+        "wrongWhy": "The notice says the hairbands are pink and purple.",
+        "qid": "eng_hw_u4_ch_03",
+        "skill_id": "eng.reading"
+      }
+    ]
+  },
+  "textbook": {
+    "label": "文法練習：物主詞",
+    "items": [
+      {
+        "ans": 0,
+        "hint": "💡 He takes his.",
+        "label": "his",
+        "opts": [
+          "his",
+          "her",
+          "its",
+          "their"
+        ],
+        "q": "He has a pen. It is ( ) pen.",
+        "skill": "U4 Grammar",
+        "tag": "MC・Grammar",
+        "type": "mc",
+        "why": "He has a pen. This is his pen.",
+        "wrongWhy": "He takes his.",
+        "qid": "eng_hw_u4_te_01",
+        "skill_id": "eng.grammar"
+      },
+      {
+        "ans": 1,
+        "hint": "💡 An animal takes its.",
+        "label": "its",
+        "opts": [
+          "his",
+          "its",
+          "her",
+          "their"
+        ],
+        "q": "The dog has a bone. ( ) bone.",
+        "skill": "U4 Grammar",
+        "tag": "MC・Grammar",
+        "type": "mc",
+        "why": "The dog has a bone. This is its bone.",
+        "wrongWhy": "An animal takes its.",
+        "qid": "eng_hw_u4_te_02",
+        "skill_id": "eng.grammar"
+      },
+      {
+        "ans": 2,
+        "hint": "💡 Two people take their.",
+        "label": "their",
+        "opts": [
+          "his",
+          "her",
+          "their",
+          "its"
+        ],
+        "q": "Peter and Angus: ( ) toys.",
+        "skill": "U4 Grammar",
+        "tag": "MC・Grammar",
+        "type": "mc",
+        "why": "Peter and Angus have two toys. These are their toys.",
+        "wrongWhy": "Two people take their.",
+        "qid": "eng_hw_u4_te_03",
+        "skill_id": "eng.grammar"
+      },
+      {
+        "ans": [
+          "Angus's"
+        ],
+        "bank": [
+          "Mary's",
+          "Ken's",
+          "Angus's",
+          "Tom's"
+        ],
+        "hint": "💡 Use 's after a name to show it is theirs.",
+        "label": "Angus's",
+        "q": "Fill in the blank: Angus.",
+        "segs": [
+          "This is ",
+          " wallet."
+        ],
+        "skill": "U4 Grammar",
+        "tag": "Fill",
+        "type": "fill",
+        "why": "This is Angus's wallet.",
+        "wrongWhy": "Mary's, Ken's and Tom's are other people's names, not Angus's.",
+        "qid": "eng_hw_u4_te_04",
+        "skill_id": "eng.grammar"
+      }
+    ]
+  }
+}

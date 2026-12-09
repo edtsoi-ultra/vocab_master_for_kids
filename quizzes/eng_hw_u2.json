@@ -1,0 +1,254 @@
+{
+  "id": "eng_hw_u2",
+  "schema_version": 2,
+  "subject": "英文",
+  "title": "Unit 2 功課練習",
+  "apply": {
+    "label": "文法練習",
+    "items": [
+      {
+        "ans": 0,
+        "hint": "💡 Grandpa is one person, so use is.",
+        "label": "is reading",
+        "opts": [
+          "is reading",
+          "are reading",
+          "am reading",
+          "reads"
+        ],
+        "q": "Grandpa ( ) in the library.",
+        "skill": "U2 Grammar",
+        "tag": "MC・Grammar",
+        "type": "mc",
+        "why": "Grandpa is reading in the library.",
+        "wrongWhy": "One person takes is, not are.",
+        "qid": "eng_hw_u2_ap_01",
+        "skill_id": "eng.grammar"
+      },
+      {
+        "ans": 2,
+        "hint": "💡 Two people take are.",
+        "label": "are chatting",
+        "opts": [
+          "is chatting",
+          "am chatting",
+          "are chatting",
+          "chatting"
+        ],
+        "q": "Mum and Tom ( ) on the bench.",
+        "skill": "U2 Grammar",
+        "tag": "MC・Grammar",
+        "type": "mc",
+        "why": "Mum and Tom are chatting on the bench.",
+        "wrongWhy": "Mum and Tom are two people, so use are.",
+        "qid": "eng_hw_u2_ap_02",
+        "skill_id": "eng.grammar"
+      },
+      {
+        "ans": 1,
+        "hint": "💡 A red light means stop.",
+        "label": "must not cross",
+        "opts": [
+          "must",
+          "must not",
+          "must be",
+          "not must"
+        ],
+        "q": "You ( ) cross on red.",
+        "skill": "U2 Grammar",
+        "tag": "MC・Grammar",
+        "type": "mc",
+        "why": "You must not cross the road when the red light is on.",
+        "wrongWhy": "On a red light, you must not cross.",
+        "qid": "eng_hw_u2_ap_03",
+        "skill_id": "eng.grammar"
+      },
+      {
+        "ans": [
+          "doing"
+        ],
+        "bank": [
+          "do",
+          "did",
+          "doing",
+          "does"
+        ],
+        "hint": "💡 After are, use doing.",
+        "label": "doing",
+        "q": "Fill in the blank: doing.",
+        "segs": [
+          "What are you ",
+          "?"
+        ],
+        "skill": "U2 Grammar",
+        "tag": "Fill",
+        "type": "fill",
+        "why": "What are you doing? is the correct question.",
+        "wrongWhy": "Are pairs with doing, not do.",
+        "qid": "eng_hw_u2_ap_04",
+        "skill_id": "eng.grammar"
+      }
+    ]
+  },
+  "challenge": {
+    "label": "閱讀理解",
+    "items": [
+      {
+        "ans": 0,
+        "hint": "💡 Brian tells Julia he is in the countryside.",
+        "label": "in the countryside",
+        "opts": [
+          "in the countryside",
+          "in the park",
+          "at school",
+          "in the supermarket"
+        ],
+        "q": "Where is Brian?",
+        "skill": "U2 Reading",
+        "tag": "MC・Reading",
+        "type": "mc",
+        "why": "Brian is in the countryside with his family.",
+        "wrongWhy": "Brian says he is in the countryside, not the park.",
+        "qid": "eng_hw_u2_ch_01",
+        "skill_id": "eng.reading"
+      },
+      {
+        "ans": 2,
+        "hint": "💡 Brian says his mum and aunt are dancing.",
+        "label": "dancing",
+        "opts": [
+          "cooking",
+          "eating",
+          "dancing",
+          "lying down"
+        ],
+        "q": "Brian's mum is ( ).",
+        "skill": "U2 Reading",
+        "tag": "MC・Reading",
+        "type": "mc",
+        "why": "Brian's mum and aunt are dancing.",
+        "wrongWhy": "Brian says his mum and aunt are dancing.",
+        "qid": "eng_hw_u2_ch_02",
+        "skill_id": "eng.reading"
+      },
+      {
+        "ans": 1,
+        "hint": "💡 Leo tells Jason he is drawing.",
+        "label": "drawing a picture",
+        "opts": [
+          "reading a book",
+          "drawing a picture",
+          "playing basketball",
+          "making puppets"
+        ],
+        "q": "What is Leo doing?",
+        "skill": "U2 Reading",
+        "tag": "MC・Reading",
+        "type": "mc",
+        "why": "Leo says: I am drawing a picture.",
+        "wrongWhy": "Leo is drawing a picture.",
+        "qid": "eng_hw_u2_ch_03",
+        "skill_id": "eng.reading"
+      },
+      {
+        "ans": 3,
+        "hint": "💡 Leo says: He is my brother.",
+        "label": "Leo's brother",
+        "opts": [
+          "Jason's brother",
+          "Leo's father",
+          "Jason's father",
+          "Leo's brother"
+        ],
+        "q": "Who is Joe?",
+        "skill": "U2 Reading",
+        "tag": "MC・Reading",
+        "type": "mc",
+        "why": "Joe is Leo's brother.",
+        "wrongWhy": "Leo says Joe is his brother.",
+        "qid": "eng_hw_u2_ch_04",
+        "skill_id": "eng.reading"
+      }
+    ]
+  },
+  "textbook": {
+    "label": "詞語練習",
+    "items": [
+      {
+        "ans": [
+          "chat"
+        ],
+        "bank": [
+          "run",
+          "chat",
+          "skip",
+          "swim"
+        ],
+        "hint": "💡 Chat means talk with family.",
+        "label": "chat",
+        "q": "Fill in the blank: chat.",
+        "segs": [
+          "We ",
+          " and dance at the picnic."
+        ],
+        "skill": "U2 Vocabulary",
+        "tag": "Fill",
+        "type": "fill",
+        "why": "We chat and dance at the picnic.",
+        "wrongWhy": "At the picnic, the family chats and dances.",
+        "qid": "eng_hw_u2_te_01",
+        "skill_id": "eng.vocab"
+      },
+      {
+        "ans": [
+          "take photos"
+        ],
+        "bank": [
+          "run",
+          "swim",
+          "take photos",
+          "ride a scooter"
+        ],
+        "hint": "💡 A camera is for taking photos.",
+        "label": "take photos",
+        "q": "Fill in the blank: photos.",
+        "segs": [
+          "My sisters ",
+          "."
+        ],
+        "skill": "U2 Vocabulary",
+        "tag": "Fill",
+        "type": "fill",
+        "why": "My sisters take photos.",
+        "wrongWhy": "The sisters have a camera, so they take photos.",
+        "qid": "eng_hw_u2_te_02",
+        "skill_id": "eng.vocab"
+      },
+      {
+        "ans": [
+          "ride a bicycle"
+        ],
+        "bank": [
+          "skip",
+          "chat",
+          "swim",
+          "ride a bicycle"
+        ],
+        "hint": "💡 A bicycle is for riding.",
+        "label": "ride a bicycle",
+        "q": "Fill in the blank: bicycle.",
+        "segs": [
+          "I ",
+          " at the park."
+        ],
+        "skill": "U2 Vocabulary",
+        "tag": "Fill",
+        "type": "fill",
+        "why": "I ride a bicycle at the park.",
+        "wrongWhy": "Ben rides a bicycle at the park.",
+        "qid": "eng_hw_u2_te_03",
+        "skill_id": "eng.vocab"
+      }
+    ]
+  }
+}

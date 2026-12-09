@@ -1,0 +1,473 @@
+{
+  "id": "eng_u1",
+  "schema_version": 2,
+  "subject": "英文",
+  "title": "Unit 1 · Shop around",
+  "apply": {
+    "label": "應用題一",
+    "items": [
+      {
+        "type": "mc",
+        "skill": "U1 介詞",
+        "tag": "MC",
+        "q": "The ball is ___ the box.（在盒子裡面）",
+        "opts": [
+          "in",
+          "on",
+          "under",
+          "behind"
+        ],
+        "ans": 0,
+        "why": "In the box = 在盒子裡面。",
+        "wrongWhy": "在裡面用 in，不要用 on。",
+        "label": "應用：in the box",
+        "qid": "eng_u1_ap_01",
+        "skill_id": "eng.prep"
+      },
+      {
+        "type": "match",
+        "skill": "U1 介詞",
+        "tag": "Matching",
+        "q": "介詞配意思：先按左邊的介詞，再按右邊的意思。",
+        "pairs": [
+          [
+            "behind",
+            "後面"
+          ],
+          [
+            "in front of",
+            "前面"
+          ],
+          [
+            "next to",
+            "旁邊"
+          ],
+          [
+            "on the left",
+            "左邊"
+          ]
+        ],
+        "right": [
+          "前面",
+          "左邊",
+          "後面",
+          "旁邊"
+        ],
+        "why": "Behind 是後面，in front of 是前面。",
+        "wrongWhy": "Behind 同 in front of 意思相反，不要弄混。",
+        "label": "應用配對：介詞",
+        "qid": "eng_u1_ap_02",
+        "skill_id": "eng.prep"
+      },
+      {
+        "type": "mc",
+        "skill": "疑問詞",
+        "tag": "MC・歷屆卷 A 部",
+        "q": "___ do you live? In Tai Po.",
+        "opts": [
+          "Where",
+          "What",
+          "Who",
+          "When"
+        ],
+        "ans": 0,
+        "why": "答 In Tai Po 是講地方，問地方用 Where。",
+        "wrongWhy": "答句講地方，不是講時間。",
+        "label": "應用：Where do you live",
+        "qid": "eng_u1_ap_03",
+        "skill_id": "eng.grammar"
+      },
+      {
+        "type": "mc",
+        "skill": "時間介詞",
+        "tag": "MC・歷屆卷 E 部",
+        "q": "We play games ___ Sunday morning.",
+        "opts": [
+          "on",
+          "in",
+          "at",
+          "by"
+        ],
+        "ans": 0,
+        "why": "Sunday morning 前面用 on。",
+        "wrongWhy": "星期天早上用 on，不要用 in。",
+        "label": "應用：on Sunday morning",
+        "qid": "eng_u1_ap_04",
+        "skill_id": "eng.prep"
+      },
+      {
+        "type": "order",
+        "skill": "疑問詞",
+        "tag": "Order・歷屆卷 A 部",
+        "q": "排好句子：按詞語放入框。",
+        "parts": [
+          "When ",
+          "do you ",
+          "go home",
+          "?"
+        ],
+        "shuffled": [
+          "go home",
+          "When ",
+          "?",
+          "do you "
+        ],
+        "ans": "When do you go home?",
+        "why": "When do you go home? 問你甚麼時候回家。",
+        "wrongWhy": "When 放在句首問時間。",
+        "label": "應用：When do you go home",
+        "qid": "eng_u1_ap_05",
+        "skill_id": "eng.grammar"
+      },
+      {
+        "type": "order",
+        "skill": "時間介詞",
+        "tag": "Order・歷屆卷 E 部",
+        "q": "排好句子：按詞語放入框。",
+        "parts": [
+          "I ",
+          "have breakfast ",
+          "at seven",
+          "."
+        ],
+        "shuffled": [
+          "at seven",
+          "I ",
+          ".",
+          "have breakfast "
+        ],
+        "ans": "I have breakfast at seven.",
+        "why": "I have breakfast at seven. 七點吃早餐。",
+        "wrongWhy": "幾點前面用 at。",
+        "label": "應用：at seven",
+        "qid": "eng_u1_ap_06",
+        "skill_id": "eng.prep"
+      }
+    ]
+  },
+  "challenge": {
+    "label": "應用題二",
+    "items": [
+      {
+        "type": "mc",
+        "skill": "U1 問句",
+        "tag": "MC",
+        "q": "___ is the tuck shop? It is next to the office.",
+        "opts": [
+          "What",
+          "Where",
+          "Who",
+          "When"
+        ],
+        "ans": 1,
+        "why": "答句講地方，問地方用 Where。",
+        "wrongWhy": "答句講地方，不是講時間。",
+        "label": "挑戰：Where",
+        "qid": "eng_u1_ch_01",
+        "skill_id": "eng.grammar"
+      },
+      {
+        "type": "mc",
+        "skill": "疑問詞",
+        "tag": "MC・歷屆卷 A 部",
+        "q": "It is 7:00 now. School starts at 8:00. ___ time do you go to school?",
+        "opts": [
+          "What",
+          "Where",
+          "Who",
+          "Why"
+        ],
+        "ans": 0,
+        "why": "問幾點，What 要配 time。",
+        "wrongWhy": "問時間用 What time，不要用 Where。",
+        "label": "挑戰：What time",
+        "qid": "eng_u1_ch_02",
+        "skill_id": "eng.grammar"
+      },
+      {
+        "type": "mc",
+        "skill": "時間介詞",
+        "tag": "MC・歷屆卷 E 部",
+        "q": "They go swimming ___ Saturday afternoon.",
+        "opts": [
+          "in",
+          "on",
+          "at",
+          "by"
+        ],
+        "ans": 1,
+        "why": "Saturday afternoon 前面用 on。",
+        "wrongWhy": "星期六下午用 on，不要用 in。",
+        "label": "挑戰：on Saturday afternoon",
+        "qid": "eng_u1_ch_03",
+        "skill_id": "eng.prep"
+      },
+      {
+        "type": "order",
+        "skill": "疑問詞",
+        "tag": "Order・歷屆卷 A 部",
+        "q": "排好句子：按詞語放入框。",
+        "parts": [
+          "How ",
+          "many ",
+          "books are there",
+          "?"
+        ],
+        "shuffled": [
+          "books are there",
+          "How ",
+          "?",
+          "many "
+        ],
+        "ans": "How many books are there?",
+        "why": "How many books are there? 問有幾多本書。",
+        "wrongWhy": "問數量用 How many。",
+        "label": "挑戰：How many books",
+        "qid": "eng_u1_ch_04",
+        "skill_id": "eng.grammar"
+      }
+    ]
+  },
+  "textbook": {
+    "label": "課文題",
+    "items": [
+      {
+        "type": "mc",
+        "skill": "U1 介詞",
+        "tag": "MC",
+        "q": "It is ___ the cinema.（在戲院後面）",
+        "opts": [
+          "next to",
+          "in front of",
+          "behind",
+          "on the left"
+        ],
+        "ans": 2,
+        "why": "behind = 後面。It is behind the cinema.",
+        "hint": "💡 後面 = behind。",
+        "label": "behind",
+        "wrongWhy": "Behind means 後面。不要選 in front of。",
+        "qid": "eng_u1_te_01",
+        "skill_id": "eng.prep"
+      },
+      {
+        "type": "order",
+        "skill": "U1 問句",
+        "tag": "Order",
+        "q": "排好句子：把詞語放入框中。",
+        "parts": [
+          "Is ",
+          "there ",
+          "a post office",
+          "?"
+        ],
+        "shuffled": [
+          "a post office",
+          "Is ",
+          "?",
+          "there "
+        ],
+        "label": "Is there",
+        "wrongWhy": "Is there 放在句首，次序不要錯。",
+        "qid": "eng_u1_te_02",
+        "skill_id": "eng.grammar"
+      },
+      {
+        "type": "order",
+        "skill": "U1 介詞",
+        "tag": "Order",
+        "q": "排好句子：按詞語放入框。",
+        "parts": [
+          "The book ",
+          "is ",
+          "next to the bag",
+          "."
+        ],
+        "shuffled": [
+          "next to the bag",
+          "The book ",
+          ".",
+          "is "
+        ],
+        "ans": "The book is next to the bag.",
+        "why": "The book is next to the bag. 書在書包旁邊。",
+        "wrongWhy": "主語放在最前面，介詞短語放在最後。",
+        "label": "next to",
+        "hint": "先說書，再說在哪裡。",
+        "qid": "eng_u1_te_03",
+        "skill_id": "eng.prep"
+      },
+      {
+        "type": "mc",
+        "skill": "疑問詞",
+        "tag": "MC・歷屆卷 A 部",
+        "q": "___ time do you get up?",
+        "opts": [
+          "What",
+          "Where",
+          "Who",
+          "Why"
+        ],
+        "ans": 0,
+        "why": "歷屆卷風格：What time 問時間。",
+        "hint": "💡 問幾點，要配 time。",
+        "label": "卷風格：What time",
+        "wrongWhy": "問幾點，What 要配 time。",
+        "qid": "eng_u1_te_04",
+        "skill_id": "eng.grammar"
+      },
+      {
+        "type": "mc",
+        "skill": "時間介詞",
+        "tag": "MC・歷屆卷 E 部",
+        "q": "I do my homework ___ the afternoon.",
+        "opts": [
+          "in",
+          "on",
+          "at",
+          "by"
+        ],
+        "ans": 0,
+        "why": "歷屆卷風格（E 部介詞填充）：in the afternoon（在下午）。",
+        "hint": "💡 morning / afternoon 前面用 in。",
+        "label": "卷風格：in the afternoon",
+        "wrongWhy": "in the afternoon，在下午用 in。",
+        "qid": "eng_u1_te_05",
+        "skill_id": "eng.prep"
+      },
+      {
+        "type": "order",
+        "skill": "疑問詞",
+        "tag": "Order・歷屆卷 A 部",
+        "q": "排好句子：把詞語放入框中。",
+        "parts": [
+          "What ",
+          "time ",
+          "do you ",
+          "get up",
+          "?"
+        ],
+        "shuffled": [
+          "do you ",
+          "What ",
+          "get up",
+          "?",
+          "time "
+        ],
+        "label": "卷風格：What time 句",
+        "wrongWhy": "What time 放在句首，次序不要錯。",
+        "qid": "eng_u1_te_06",
+        "skill_id": "eng.grammar"
+      },
+      {
+        "type": "order",
+        "skill": "時間介詞",
+        "tag": "Order・歷屆卷 E 部",
+        "q": "排好句子：按詞語放入框。",
+        "parts": [
+          "They ",
+          "play football ",
+          "on Sundays",
+          "."
+        ],
+        "shuffled": [
+          "on Sundays",
+          "They ",
+          ".",
+          "play football "
+        ],
+        "ans": "They play football on Sundays.",
+        "why": "They play football on Sundays. 星期天前面用 on。",
+        "wrongWhy": "星期幾前面用 on，不要用 in。",
+        "label": "卷風格：on Sundays",
+        "hint": "先說他們，再說做什麼，最後說時間。",
+        "qid": "eng_u1_te_07",
+        "skill_id": "eng.prep"
+      },
+      {
+        "type": "order",
+        "skill": "U1 問句",
+        "tag": "Order",
+        "q": "排好句子：按詞語放入框。",
+        "parts": [
+          "Is ",
+          "there ",
+          "a library",
+          "?"
+        ],
+        "shuffled": [
+          "a library",
+          "Is ",
+          "?",
+          "there "
+        ],
+        "ans": "Is there a library?",
+        "why": "Is there a library? 問那度有沒有圖書館。",
+        "wrongWhy": "Is there 放在句首問有沒有。",
+        "label": "Is there a library",
+        "qid": "eng_u1_te_08",
+        "skill_id": "eng.grammar"
+      },
+      {
+        "type": "mc",
+        "skill": "疑問詞",
+        "tag": "MC・歷屆卷 A 部",
+        "q": "___ many stars are there? Five.",
+        "opts": [
+          "How",
+          "What",
+          "Which",
+          "Who"
+        ],
+        "ans": 0,
+        "why": "歷屆卷風格：How many 問數量。",
+        "label": "卷風格：How many",
+        "wrongWhy": "問數量要用 How many。",
+        "qid": "eng_u1_te_09",
+        "skill_id": "eng.grammar"
+      },
+      {
+        "type": "mc",
+        "skill": "時間介詞",
+        "tag": "MC・歷屆卷 E 部",
+        "q": "We have football lessons ___ Saturdays.",
+        "opts": [
+          "on",
+          "in",
+          "at",
+          "by"
+        ],
+        "ans": 0,
+        "why": "歷屆卷風格：星期幾前面用 on（on Saturdays）。",
+        "label": "卷風格：on Saturdays",
+        "wrongWhy": "星期幾前面用 on。",
+        "qid": "eng_u1_te_10",
+        "skill_id": "eng.prep"
+      },
+      {
+        "type": "order",
+        "skill": "疑問詞",
+        "tag": "Order・歷屆卷 A 部",
+        "q": "排好句子：按詞語放入框。",
+        "parts": [
+          "How ",
+          "many ",
+          "apples are there",
+          "?"
+        ],
+        "shuffled": [
+          "apples are there",
+          "How ",
+          "?",
+          "many "
+        ],
+        "ans": "How many apples are there?",
+        "why": "How many 問數量，後面加可數名詞。",
+        "wrongWhy": "問數量用 How many，不要用 How。",
+        "label": "卷風格：How many apples",
+        "qid": "eng_u1_te_11",
+        "skill_id": "eng.grammar"
+      }
+    ]
+  }
+}

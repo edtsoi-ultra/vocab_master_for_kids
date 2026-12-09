@@ -1,0 +1,285 @@
+{
+  "id": "eng_u2",
+  "schema_version": 2,
+  "subject": "英文",
+  "title": "Unit 2 · Weekend fun",
+  "apply": {
+    "label": "應用題一",
+    "items": [
+      {
+        "type": "mc",
+        "skill": "U2 現在進行式",
+        "tag": "MC",
+        "q": "Look! He ___ a book now.",
+        "opts": [
+          "is reading",
+          "reads",
+          "read",
+          "is read"
+        ],
+        "ans": 0,
+        "why": "Now 正在做的事，要用 is reading。",
+        "wrongWhy": "Now 表示正在做，要用 is + -ing。",
+        "label": "應用：is reading",
+        "qid": "eng_u2_ap_01",
+        "skill_id": "eng.tense"
+      },
+      {
+        "type": "order",
+        "skill": "U2 現在進行式",
+        "tag": "Order",
+        "q": "排好句子：按詞語放入框。",
+        "parts": [
+          "They ",
+          "are ",
+          "playing football",
+          "."
+        ],
+        "shuffled": [
+          "playing football",
+          "They ",
+          ".",
+          "are "
+        ],
+        "ans": "They are playing football.",
+        "why": "They are playing football. 他們正在踢足球。",
+        "wrongWhy": "They 是多數，要用 are。",
+        "label": "應用：They are playing",
+        "qid": "eng_u2_ap_02",
+        "skill_id": "eng.tense"
+      },
+      {
+        "type": "mc",
+        "skill": "U2 現在進行式",
+        "tag": "MC",
+        "q": "She is ___ a song now.",
+        "opts": [
+          "singing",
+          "sing a song",
+          "sings songs",
+          "sang a song"
+        ],
+        "ans": 0,
+        "why": "She is singing a song.（正在唱歌）",
+        "label": "is singing",
+        "wrongWhy": "She is 現在進行式，要用 singing。",
+        "qid": "eng_u2_ap_03",
+        "skill_id": "eng.tense"
+      },
+      {
+        "type": "mc",
+        "skill": "U3 規則",
+        "tag": "MC",
+        "q": "We ___ talk loudly in the library.",
+        "opts": [
+          "must not",
+          "must",
+          "can",
+          "may"
+        ],
+        "ans": 0,
+        "why": "圖書館要安靜，不可以大聲說話。",
+        "wrongWhy": "圖書館要安靜，要用 must not。",
+        "label": "應用：must not",
+        "qid": "eng_u2_ap_04",
+        "skill_id": "eng.grammar"
+      }
+    ]
+  },
+  "challenge": {
+    "label": "應用題二",
+    "items": [
+      {
+        "type": "mc",
+        "skill": "U2 現在進行式",
+        "tag": "MC",
+        "q": "Amy is in the music room. She ___ songs now.",
+        "opts": [
+          "sings",
+          "is singing",
+          "sang",
+          "sing"
+        ],
+        "ans": 1,
+        "why": "Now 正在做的事，要用 is singing。",
+        "wrongWhy": "Now 表示正在做，不要用 sings。",
+        "label": "挑戰：is singing",
+        "qid": "eng_u2_ch_01",
+        "skill_id": "eng.tense"
+      },
+      {
+        "type": "order",
+        "skill": "U2 現在進行式",
+        "tag": "Order",
+        "q": "排好句子：按詞語放入框。",
+        "parts": [
+          "She ",
+          "is ",
+          "not singing",
+          "."
+        ],
+        "shuffled": [
+          "not singing",
+          "She ",
+          ".",
+          "is "
+        ],
+        "ans": "She is not singing.",
+        "why": "She is not singing. 他現在沒有唱歌。",
+        "wrongWhy": "Not 放在 is 後面。",
+        "label": "挑戰：is not singing",
+        "qid": "eng_u2_ch_02",
+        "skill_id": "eng.tense"
+      },
+      {
+        "type": "drag",
+        "skill": "U2 主語",
+        "tag": "Drag",
+        "q": "把主語放入正確的籃子：先按主語，再按籃子。",
+        "chips": [
+          {
+            "ch": "I",
+            "cat": "am"
+          },
+          {
+            "ch": "He",
+            "cat": "is"
+          },
+          {
+            "ch": "She",
+            "cat": "is"
+          },
+          {
+            "ch": "It",
+            "cat": "is"
+          },
+          {
+            "ch": "They",
+            "cat": "are"
+          },
+          {
+            "ch": "We",
+            "cat": "are"
+          }
+        ],
+        "cats": [
+          [
+            "am",
+            "am"
+          ],
+          [
+            "is",
+            "is"
+          ],
+          [
+            "are",
+            "are"
+          ]
+        ],
+        "why": "I 配 am，He、She、It 配 is，They、We 配 are。",
+        "wrongWhy": "He、She 配 is，不要配 are。",
+        "label": "挑戰拖放：be 動詞",
+        "qid": "eng_u2_ch_03",
+        "skill_id": "eng.grammar"
+      },
+      {
+        "type": "mc",
+        "skill": "U2 規則",
+        "tag": "MC",
+        "q": "We ___ keep the classroom clean.",
+        "opts": [
+          "must not",
+          "never must",
+          "not must",
+          "must"
+        ],
+        "ans": 3,
+        "why": "We must keep clean.（要保持清潔）",
+        "label": "must keep",
+        "wrongWhy": "要保持清潔，用 must，不是 must not。",
+        "qid": "eng_u2_ch_04",
+        "skill_id": "eng.grammar"
+      },
+      {
+        "type": "mc",
+        "skill": "U3 規則",
+        "tag": "MC",
+        "q": "Which sentence is NOT correct?",
+        "opts": [
+          "We must keep quiet in the library.",
+          "We must not run in the corridor.",
+          "We must pick the flowers in the park.",
+          "We must be kind to our friends."
+        ],
+        "ans": 2,
+        "why": "不可以摘公園的花，must pick 是錯的。",
+        "wrongWhy": "摘花是不可以的，要用 must not。",
+        "label": "挑戰：NOT correct",
+        "qid": "eng_u2_ch_05",
+        "skill_id": "eng.grammar"
+      }
+    ]
+  },
+  "textbook": {
+    "label": "課文題",
+    "items": [
+      {
+        "type": "mc",
+        "skill": "U2 現在進行式",
+        "tag": "MC",
+        "q": "Look! The girls ___ in the pool.",
+        "opts": [
+          "swims",
+          "are swimming",
+          "swim yesterday",
+          "is swimming"
+        ],
+        "ans": 1,
+        "why": "The girls are plural, and it is happening now: are swimming.",
+        "hint": "💡 Girls 是多過一個，要用 are。",
+        "label": "are swimming",
+        "wrongWhy": "Girls 是多數，要用 are swimming。",
+        "qid": "eng_u2_te_01",
+        "skill_id": "eng.tense"
+      },
+      {
+        "type": "mc",
+        "skill": "U2 規則",
+        "tag": "MC",
+        "q": "We ___ pick the flowers in the park.",
+        "opts": [
+          "must",
+          "can always",
+          "must not",
+          "are"
+        ],
+        "ans": 2,
+        "why": "We must not pick the flowers.（不可以摘花）",
+        "hint": "💡 摘花是不對的，要用 must not。",
+        "label": "must not",
+        "wrongWhy": "摘花是不可以的，要用 must not。",
+        "qid": "eng_u2_te_02",
+        "skill_id": "eng.grammar"
+      },
+      {
+        "type": "mc",
+        "skill": "改錯",
+        "tag": "MC・歷屆卷 C 部",
+        "q": "哪一句才對？",
+        "opts": [
+          "Gary is watch TV just now.",
+          "Gary is watching TV now.",
+          "Gary watching TV now.",
+          "Gary is watches TV now."
+        ],
+        "ans": 1,
+        "why": "歷屆卷風格（C 部改錯）：now 正在做的東西，要用 is + watching。",
+        "hint": "💡 is 後面要加 -ing。",
+        "label": "卷風格：改錯 watching",
+        "wrongWhy": "now 正在做的事，要用 is watching。",
+        "qid": "eng_u2_te_03",
+        "skill_id": "eng.grammar"
+      }
+    ]
+  }
+}
