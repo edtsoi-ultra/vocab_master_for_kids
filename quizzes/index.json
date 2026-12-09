@@ -1,0 +1,263 @@
+{
+  "updated": "2026-12-09T21:05:48.003917+08:00",
+  "lessons": {
+    "chi_dict_20261210": {
+      "file": "quizzes/chi_dict_20261210.json",
+      "subject": "中文",
+      "title": "第四次默書：二上二冊第十一、十二課",
+      "counts": {
+        "textbook": 10,
+        "apply": 10,
+        "challenge": 8
+      }
+    },
+    "chi_l1": {
+      "file": "quizzes/chi_l1.json",
+      "subject": "中文",
+      "title": "第1課《到海邊去》",
+      "counts": {
+        "apply": 10,
+        "challenge": 10
+      }
+    },
+    "chi_l2": {
+      "file": "quizzes/chi_l2.json",
+      "subject": "中文",
+      "title": "第2課《植樹》",
+      "counts": {
+        "apply": 10,
+        "challenge": 10
+      }
+    },
+    "chi_l3": {
+      "file": "quizzes/chi_l3.json",
+      "subject": "中文",
+      "title": "第3課《心中的鈴鐺》",
+      "counts": {
+        "textbook": 11,
+        "apply": 10,
+        "challenge": 10
+      }
+    },
+    "chi_l4": {
+      "file": "quizzes/chi_l4.json",
+      "subject": "中文",
+      "title": "第4課《小老虎的成長紀錄》",
+      "counts": {
+        "textbook": 17,
+        "apply": 7,
+        "challenge": 7
+      }
+    },
+    "chi_l5": {
+      "file": "quizzes/chi_l5.json",
+      "subject": "中文",
+      "title": "第5課《很大很大的爸爸》",
+      "counts": {
+        "textbook": 18,
+        "apply": 7,
+        "challenge": 7
+      }
+    },
+    "chi_l6": {
+      "file": "quizzes/chi_l6.json",
+      "subject": "中文",
+      "title": "第6課《鞋》",
+      "counts": {
+        "textbook": 18,
+        "apply": 7,
+        "challenge": 7
+      }
+    },
+    "chi_l7": {
+      "file": "quizzes/chi_l7.json",
+      "subject": "中文",
+      "title": "第7課（小花貓）",
+      "counts": {
+        "textbook": 12,
+        "apply": 10,
+        "challenge": 10
+      }
+    },
+    "eng_fa2_u3": {
+      "file": "quizzes/eng_fa2_u3.json",
+      "subject": "英文",
+      "title": "Unit 3 · My school (FA2)",
+      "counts": {
+        "textbook": 10,
+        "apply": 10,
+        "challenge": 10
+      }
+    },
+    "eng_fa2_u4": {
+      "file": "quizzes/eng_fa2_u4.json",
+      "subject": "英文",
+      "title": "Unit 4 · Who's the thief? (FA2)",
+      "counts": {
+        "textbook": 10,
+        "apply": 5,
+        "challenge": 5
+      }
+    },
+    "eng_hw_u1": {
+      "file": "quizzes/eng_hw_u1.json",
+      "subject": "英文",
+      "title": "Unit 1 功課練習",
+      "counts": {
+        "textbook": 4,
+        "apply": 4,
+        "challenge": 4
+      }
+    },
+    "eng_hw_u2": {
+      "file": "quizzes/eng_hw_u2.json",
+      "subject": "英文",
+      "title": "Unit 2 功課練習",
+      "counts": {
+        "textbook": 3,
+        "apply": 4,
+        "challenge": 4
+      }
+    },
+    "eng_hw_u3": {
+      "file": "quizzes/eng_hw_u3.json",
+      "subject": "英文",
+      "title": "Unit 3 功課練習",
+      "counts": {
+        "textbook": 2,
+        "apply": 5,
+        "challenge": 3
+      }
+    },
+    "eng_hw_u4": {
+      "file": "quizzes/eng_hw_u4.json",
+      "subject": "英文",
+      "title": "Unit 4 功課練習",
+      "counts": {
+        "textbook": 4,
+        "apply": 4,
+        "challenge": 3
+      }
+    },
+    "eng_u1": {
+      "file": "quizzes/eng_u1.json",
+      "subject": "英文",
+      "title": "Unit 1 · Shop around",
+      "counts": {
+        "textbook": 11,
+        "apply": 6,
+        "challenge": 4
+      }
+    },
+    "eng_u2": {
+      "file": "quizzes/eng_u2.json",
+      "subject": "英文",
+      "title": "Unit 2 · Weekend fun",
+      "counts": {
+        "textbook": 3,
+        "apply": 4,
+        "challenge": 5
+      }
+    },
+    "eng_u3": {
+      "file": "quizzes/eng_u3.json",
+      "subject": "英文",
+      "title": "Unit 3 · My school",
+      "counts": {
+        "textbook": 2,
+        "apply": 2,
+        "challenge": 3
+      }
+    },
+    "eng_u4": {
+      "file": "quizzes/eng_u4.json",
+      "subject": "英文",
+      "title": "Unit 4 · Who's the thief?",
+      "counts": {
+        "textbook": 12,
+        "apply": 5,
+        "challenge": 4
+      }
+    },
+    "hum_hw": {
+      "file": "quizzes/hum_hw.json",
+      "subject": "人文",
+      "title": "人文（功課練習）",
+      "counts": {
+        "textbook": 3,
+        "apply": 4,
+        "challenge": 4
+      }
+    },
+    "math_u1": {
+      "file": "quizzes/math_u1.json",
+      "subject": "數學",
+      "title": "單元一 三位數",
+      "counts": {
+        "textbook": 5,
+        "apply": 2,
+        "challenge": 2
+      }
+    },
+    "math_u2": {
+      "file": "quizzes/math_u2.json",
+      "subject": "數學",
+      "title": "單元二 加法和減法",
+      "counts": {
+        "textbook": 2,
+        "apply": 4,
+        "challenge": 3
+      }
+    },
+    "math_u3": {
+      "file": "quizzes/math_u3.json",
+      "subject": "數學",
+      "title": "單元三 角和垂直線",
+      "counts": {
+        "textbook": 2,
+        "apply": 2,
+        "challenge": 2
+      }
+    },
+    "math_u4": {
+      "file": "quizzes/math_u4.json",
+      "subject": "數學",
+      "title": "單元四 米",
+      "counts": {
+        "textbook": 1,
+        "apply": 2,
+        "challenge": 3
+      }
+    },
+    "sci_l1": {
+      "file": "quizzes/sci_l1.json",
+      "subject": "科學",
+      "title": "第1課 生物和非生物",
+      "counts": {
+        "textbook": 5,
+        "apply": 2,
+        "challenge": 1
+      }
+    },
+    "sci_l2": {
+      "file": "quizzes/sci_l2.json",
+      "subject": "科學",
+      "title": "第2課 觀察動物",
+      "counts": {
+        "textbook": 3,
+        "apply": 1,
+        "challenge": 1
+      }
+    },
+    "sci_l3": {
+      "file": "quizzes/sci_l3.json",
+      "subject": "科學",
+      "title": "第3課 動手種植物",
+      "counts": {
+        "textbook": 6,
+        "apply": 4,
+        "challenge": 5
+      }
+    }
+  }
+}
