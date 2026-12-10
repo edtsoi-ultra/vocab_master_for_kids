@@ -2,7 +2,7 @@
   "service": "school-2a-widget",
   "student": "2A",
   "edition": "school",
-  "updated": "2026-12-10T20:29:23.580025+08:00",
+  "updated": "2026-12-11T06:29:35.110397+08:00",
   "homework": [],
   "upcoming": [
     {
@@ -16,7 +16,7 @@
       "subject_en": "Chinese",
       "title_en": "Chinese Dictation 4",
       "date_display": "12月10日 (四)",
-      "days_left": 0
+      "days_left": -1
     }
   ],
   "notices": {
@@ -32,7 +32,7 @@
         "deadline": "2026-12-11",
         "audience": "school",
         "deadline_display": "12月11日 (五)",
-        "days_left": 1
+        "days_left": 0
       },
       {
         "key": "2627-228",
@@ -42,7 +42,7 @@
         "deadline": "2026-12-14",
         "audience": "school",
         "deadline_display": "12月14日 (一)",
-        "days_left": 4
+        "days_left": 3
       },
       {
         "key": "2627-222",
@@ -52,7 +52,7 @@
         "deadline": "2026-12-21",
         "audience": "school",
         "deadline_display": "12月21日 (一)",
-        "days_left": 11
+        "days_left": 10
       }
     ]
   }
