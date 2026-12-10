@@ -2,7 +2,7 @@
   "service": "daughter-school",
   "student": "2A",
   "edition": "home",
-  "updated": "2026-12-10T10:04:38.314286+00:00",
+  "updated": "2026-12-10T20:29:23.580025+08:00",
   "homework": [],
   "upcoming": [
     {
@@ -20,10 +20,20 @@
     }
   ],
   "notices": {
-    "new_count": 3,
-    "latest_title": "有關「主題學習周」活動安排通告",
-    "latest_date": "2026-12-14",
+    "new_count": 4,
+    "latest_title": "溫馨提示：家長日（12月11日）下午學生不用回校",
+    "latest_date": "2026-12-11",
     "items": [
+      {
+        "key": "NOTICE_PARENTS_DAY_20261210",
+        "code": "溫馨提示",
+        "title": "溫馨提示：家長日（12月11日）下午學生不用回校",
+        "brief": "家長日：12月11日（五）下午學生不用回校，課外活動取消或延後",
+        "deadline": "2026-12-11",
+        "audience": "school",
+        "deadline_display": "12月11日 (五)",
+        "days_left": 1
+      },
       {
         "key": "2627-228",
         "code": "2627-228",
@@ -43,16 +53,6 @@
         "audience": "school",
         "deadline_display": "12月21日 (一)",
         "days_left": 11
-      },
-      {
-        "key": "NOTICE_WINTER_UNIFORM_20261202",
-        "code": "學校宣布",
-        "title": "有關彈性更換冬季校服安排",
-        "brief": "12月3日至1月2日彈性換冬季校服（須成套更換）",
-        "deadline": "2027-01-02",
-        "audience": "school",
-        "deadline_display": "1月2日 (六)",
-        "days_left": 23
       }
     ]
   }
