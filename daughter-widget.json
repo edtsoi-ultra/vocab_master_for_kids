@@ -2,38 +2,14 @@
   "service": "daughter-school",
   "student": "2A",
   "edition": "home",
-  "updated": "2026-12-11T06:29:35.110397+08:00",
+  "updated": "2026-12-12T06:07:39.901276+08:00",
   "homework": [],
-  "upcoming": [
-    {
-      "key": "CHI_DICT_20261210",
-      "type": "默書",
-      "subject": "中文",
-      "title": "中文默書（第四次）",
-      "date": "2026-12-10",
-      "scope": "二上二冊第十一、十二課",
-      "type_en": "Dictation",
-      "subject_en": "Chinese",
-      "title_en": "Chinese Dictation 4",
-      "date_display": "12月10日 (四)",
-      "days_left": -1
-    }
-  ],
+  "upcoming": [],
   "notices": {
-    "new_count": 4,
-    "latest_title": "溫馨提示：家長日（12月11日）下午學生不用回校",
-    "latest_date": "2026-12-11",
+    "new_count": 3,
+    "latest_title": "有關「主題學習周」活動安排通告",
+    "latest_date": "2026-12-14",
     "items": [
-      {
-        "key": "NOTICE_PARENTS_DAY_20261210",
-        "code": "溫馨提示",
-        "title": "溫馨提示：家長日（12月11日）下午學生不用回校",
-        "brief": "家長日：12月11日（五）下午學生不用回校，課外活動取消或延後",
-        "deadline": "2026-12-11",
-        "audience": "school",
-        "deadline_display": "12月11日 (五)",
-        "days_left": 0
-      },
       {
         "key": "2627-228",
         "code": "2627-228",
@@ -42,7 +18,7 @@
         "deadline": "2026-12-14",
         "audience": "school",
         "deadline_display": "12月14日 (一)",
-        "days_left": 3
+        "days_left": 2
       },
       {
         "key": "2627-222",
@@ -52,7 +28,17 @@
         "deadline": "2026-12-21",
         "audience": "school",
         "deadline_display": "12月21日 (一)",
-        "days_left": 10
+        "days_left": 9
+      },
+      {
+        "key": "NOTICE_WINTER_UNIFORM_20261202",
+        "code": "學校宣布",
+        "title": "有關彈性更換冬季校服安排",
+        "brief": "12月3日至1月2日彈性換冬季校服（須成套更換）",
+        "deadline": "2027-01-02",
+        "audience": "school",
+        "deadline_display": "1月2日 (六)",
+        "days_left": 21
       }
     ]
   }
