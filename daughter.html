@@ -80,6 +80,15 @@ h1 { font-size: 21px; font-weight: 900; letter-spacing: .3px; }
   display: none; background: #0C2B3B; border: 2.5px solid var(--oi-sky);
   border-radius: 14px; padding: 13px 14px; margin-bottom: 12px;
 }
+#gameCard {
+  display: flex; align-items: center; gap: 12px; text-decoration: none;
+  background: #2B1A03; border: 2.5px solid var(--oi-amber);
+  color: #FFF7ED; border-radius: 14px; padding: 13px 14px; margin-bottom: 12px;
+}
+#gameCard .gc-emoji { font-size: 34px; line-height: 1; }
+#gameCard .gc-title { display: block; font-size: 17px; font-weight: 900; }
+#gameCard .gc-sub { display: block; font-size: 12.5px; color: #FDE68A; font-weight: 700; margin-top: 2px; line-height: 1.45; }
+#gameCard .gc-go { margin-left: auto; font-size: 22px; font-weight: 900; color: var(--oi-amber-hi); }
 .srs-head { display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; }
 .srs-title { font-size: 16px; font-weight: 900; color: #E0F2FE; }
 .srs-sub { font-size: 13px; color: #BAE6FD; margin-top: 4px; line-height: 1.5; }
@@ -320,7 +329,7 @@ footer { color: var(--muted); font-size: 12px; margin-top: 24px; text-align: cen
 @media (max-width: 480px) { header h1 { flex: 1 1 100%; } .modesw { margin-left: 0; } .qz-opts { grid-template-columns: 1fr; } }
 @media print {
   body { background: #fff !important; padding: 0; }
-  header, #topnav, #actionBanner, #srsBanner, #helperTopBar, #app, footer, #quizModal, #wsPick, #backupModal, .ws-bar { display: none !important; }
+  header, #topnav, #actionBanner, #srsBanner, #gameCard, #helperTopBar, #app, footer, #quizModal, #wsPick, #backupModal, .ws-bar { display: none !important; }
   #wsModal { position: static !important; background: #fff; padding: 0; overflow: visible !important; }
   #wsSheet { max-width: none; padding: 6mm 4mm; }
 }
@@ -351,6 +360,11 @@ footer { color: var(--muted); font-size: 12px; margin-top: 24px; text-align: cen
 
 <div id="actionBanner"></div>
 <div id="srsBanner"></div>
+<a id="gameCard" href="shop-game.html?v=1&back=daughter.html">
+  <span class="gc-emoji">🏪</span>
+  <span><span class="gc-title">小店主大計 · 數學遊戲</span><span class="gc-sub">Shopkeeper Maths Game — 練連加、直式加減同埋數銀仔，一局約 5–8 分鐘</span></span>
+  <span class="gc-go">▶</span>
+</a>
 <details id="helperTopBar"></details>
 <div id="app"></div>
 
