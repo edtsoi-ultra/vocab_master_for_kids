@@ -2,9 +2,25 @@
   "service": "school-2a-detail",
   "student": "2A",
   "edition": "school",
-  "updated": "2026-12-13T06:29:37.475154+08:00",
+  "updated": "2026-12-13T19:02:05.868258+08:00",
   "homework": [],
-  "upcoming": [],
+  "upcoming": [
+    {
+      "key": "ENG_DICT_4",
+      "type": "默書",
+      "subject": "英文",
+      "title": "英文默書（第四次）",
+      "date": "2026-12-15",
+      "type_en": "Dictation",
+      "subject_en": "English",
+      "title_en": "English Dictation 4",
+      "date_display": "12月15日 (二)",
+      "days_left": 2,
+      "detail": "英文默書（第四次）— 12月15日（星期二）。範圍待補。",
+      "source_tier": "verified_capture",
+      "source": "Eddie 口述確認 2026-12-13（日期確認；範圍紙未搵返，詞語表未有）"
+    }
+  ],
   "notices": {
     "new_count": 3,
     "items": [
