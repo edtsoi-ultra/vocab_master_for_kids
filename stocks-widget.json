@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T06:13:46.672839+08:00",
+ "updated": "2026-12-13T21:28:41.746768+08:00",
  "technical": {
   "status": "ok",
   "data_date": "2026-12-11",
@@ -835,8 +835,8 @@
   }
  },
  "sentiment": {
-  "as_of": "2026-12-06",
-  "note": "2026-12-06 週報採集：SNDK 市場組 中性→偏淡（neg 0.48→0.65，+17pp）：NAND 現貨價裂口（128Gb MLC 11月合約價 -8%、23個月首跌）+ TrendForce 2027 合約價 -20~25% 預測主導，CEO 長約論+3x P/E+週四 +12.27% 反彈撐住部分氣氛。翻轉但上週 pending 係中性（非新狀態偏淡），gate (a) 不成立；+17pp 未達 +20pp，gate (b) 不成立——未達 gate，記 pending 偏淡。SPCX 市場組 偏好→中性（neg 0.17→0.35，+18pp）：樣本被 12-08 解禁主導（教育式解說為主、夾週期圖偏淡解讀），Starmind FCC 批准+Tesla 合併傳聞屬正面；上週無 pending，(a) 不成立；+18pp 未達門檻，(b) 不成立——記 pending 中性。兩隻顧客組及員工組本週 N=0 樣本不足；舊 pending（SNDK 顧客 中性、SPCX 顧客 偏淡）保留。",
+  "as_of": "2026-12-13",
+  "note": "2026-12-13 週報：SNDK 市場組維持偏淡（neg 0.65→0.68，+3pp），無翻轉、未達 gate；上週 pending 偏淡今週同狀態延續，視為確認並清除 pending。SPCX 市場組維持中性（neg 0.35→0.32），無翻轉；pending 中性同樣確認清除。員工組兩隻 N=0 樣本不足。顧客組：SNDK N=0 樣本不足（pending 中性保留）；SPCX Starlink 動態定價投訴有新報道但可數獨立樣本 N=4<5，只描述主題、不出狀態（pending 偏淡保留）。",
   "states": {
    "AAPL": {
     "market": {
@@ -889,8 +889,8 @@
    "SNDK": {
     "market": {
      "conf": "低信心",
-     "driver": "N=30（IG/Threads/FB 熱帖，按互動量取，關鍵詞抽取），neg 0.65：NAND 現貨價裂口（11月 128Gb MLC 合約價 -8%，23個月首跌；512Gb wafer 現貨 -20%）+ TrendForce 2027 合約價 -20~25% 預測 + 高峰盈利見頂論主導；好友靠 CEO 長約論（FY27 約半數產量已鎖）、3x 前瞻 P/E、週四 Goldman 升 MU 帶動 +12.27% 反彈。上週 中性→偏淡，neg +17pp，未達異動 gate，記 pending 偏淡",
-     "neg_rate": 0.65,
+     "driver": "N=30（IG/Threads/FB 熱帖，按互動量取，關鍵詞抽取），neg 0.68：Bernstein 指 NAND/DRAM 價 6–12 個月見頂（12-07 借 MU 降級觸發 SNDK 單日 -11.35%）、512Gb TLC wafer 現貨週跌 20.46%、YMTC 武漢四廠傳聞、CEO 承認消費需求偏弱；好友靠長約地板價（FY27 約半數、FY28 約 2/3 產量已鎖、約 80% GM 地板）、約 3x 前瞻 P/E、Barclays 12-11 重申 Overweight $288。上週偏淡今週維持，pending 偏淡確認",
+     "neg_rate": 0.68,
      "state": "偏淡"
     },
     "employee": {
@@ -901,7 +901,7 @@
     },
     "customer": {
      "conf": "樣本不足",
-     "driver": "本週無新獨立評測樣本（N=0）；上週 pending 中性未確認保留；主題不變：Extreme Pro 可靠性口碑兩極（故障投訴 vs 保固好評）、持續寫入表現一般",
+     "driver": "本週無新獨立評測樣本（N=0）；pending 中性未確認保留；主題不變：Extreme Pro 可靠性口碑兩極、持續寫入表現一般",
      "neg_rate": null,
      "state": "樣本不足"
     }
@@ -909,19 +909,19 @@
    "SPCX": {
     "market": {
      "conf": "低信心",
-     "driver": "N=30（IG/Threads/FB 熱帖，按互動量取，關鍵詞抽取），neg 0.35：樣本被 12-08 解禁（7.976億股）主導，多為教育式解說，夾市場週期圖偏淡解讀（較高位 -38%）；正面有 FCC 批准 Starmind 百萬衛星 + WSJ Tesla 合併傳聞。上週 偏好→中性，neg +18pp，未達異動 gate，記 pending 中性",
-     "neg_rate": 0.35,
+     "driver": "N=30（IG/Threads/FB 熱帖，按互動量取，關鍵詞抽取），neg 0.32：12-08 解禁 7.976 億股被市場吸納（12-09 +2.11%）、Tesla 合併告吹 SPCX 幾乎無跌；負面有 BNP Paribas Exane 12-09 首次覆蓋 Underperform $100、估值約 53x TTM 銷售。上週中性今週維持，pending 中性確認",
+     "neg_rate": 0.32,
      "state": "中性"
     },
     "employee": {
      "conf": "樣本不足",
-     "driver": "本週 Blind 無新評論（N=0）；背景不變：Blind 3.5★、WLB 2.2★；最新 11-03：學習機會多、WLB 是禁忌詞",
+     "driver": "本週 Blind 無新評論（N=0）；背景不變：Blind 3.5★、WLB 2.2★",
      "neg_rate": null,
      "state": "樣本不足"
     },
     "customer": {
      "conf": "樣本不足",
-     "driver": "本週無新增 Starlink 投訴樣本（N=0）；上週 pending 偏淡未確認保留；動態定價（Residential Max $130→$156）仍是未解決主題",
+     "driver": "可數獨立投訴樣本 N=4（<5，不出狀態）：Starlink 動態定價鄉郊加價成今週主題——Residential Max $130→$156（Rolla, MO）、$50→$60.50 等 Reddit/FB 投訴經 PCMag/Business Insider 報道；pending 偏淡保留",
      "neg_rate": null,
      "state": "樣本不足"
     }
