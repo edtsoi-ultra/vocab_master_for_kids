@@ -2,7 +2,7 @@
   "service": "daughter-school",
   "student": "2A",
   "edition": "home",
-  "updated": "2026-12-13T19:02:05.868258+08:00",
+  "updated": "2026-12-14T06:29:43.551537+08:00",
   "homework": [],
   "upcoming": [
     {
@@ -15,7 +15,7 @@
       "subject_en": "English",
       "title_en": "English Dictation 4",
       "date_display": "12月15日 (二)",
-      "days_left": 2
+      "days_left": 1
     }
   ],
   "notices": {
@@ -31,7 +31,7 @@
         "deadline": "2026-12-14",
         "audience": "school",
         "deadline_display": "12月14日 (一)",
-        "days_left": 1
+        "days_left": 0
       },
       {
         "key": "2627-222",
@@ -41,7 +41,7 @@
         "deadline": "2026-12-21",
         "audience": "school",
         "deadline_display": "12月21日 (一)",
-        "days_left": 8
+        "days_left": 7
       },
       {
         "key": "NOTICE_WINTER_UNIFORM_20261202",
@@ -51,7 +51,7 @@
         "deadline": "2027-01-02",
         "audience": "school",
         "deadline_display": "1月2日 (六)",
-        "days_left": 20
+        "days_left": 19
       }
     ]
   }
