@@ -2,9 +2,22 @@
   "service": "daughter-school",
   "student": "2A",
   "edition": "home",
-  "updated": "2026-12-13T06:29:37.475154+08:00",
+  "updated": "2026-12-13T19:02:05.868258+08:00",
   "homework": [],
-  "upcoming": [],
+  "upcoming": [
+    {
+      "key": "ENG_DICT_4",
+      "type": "默書",
+      "subject": "英文",
+      "title": "英文默書（第四次）",
+      "date": "2026-12-15",
+      "type_en": "Dictation",
+      "subject_en": "English",
+      "title_en": "English Dictation 4",
+      "date_display": "12月15日 (二)",
+      "days_left": 2
+    }
+  ],
   "notices": {
     "new_count": 3,
     "latest_title": "有關「主題學習周」活動安排通告",
