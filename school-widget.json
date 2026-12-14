@@ -2,7 +2,7 @@
   "service": "school-2a-widget",
   "student": "2A",
   "edition": "school",
-  "updated": "2026-12-14T10:09:59.153410+00:00",
+  "updated": "2026-12-15T06:29:36.671731+08:00",
   "homework": [
     {
       "key": "CHI_VIDEO_2",
@@ -13,7 +13,7 @@
       "subject_en": "Chinese",
       "title_en": "Chinese Video Task 2",
       "due_display": "1月2日 (六)",
-      "days_left": 19
+      "days_left": 18
     }
   ],
   "upcoming": [
@@ -27,24 +27,14 @@
       "subject_en": "English",
       "title_en": "English Dictation 4",
       "date_display": "12月15日 (二)",
-      "days_left": 1
+      "days_left": 0
     }
   ],
   "notices": {
-    "new_count": 3,
-    "latest_title": "有關「主題學習周」活動安排通告",
-    "latest_date": "2026-12-14",
+    "new_count": 2,
+    "latest_title": "學校旅行事項（大棠郊野公園）",
+    "latest_date": "2026-12-21",
     "items": [
-      {
-        "key": "2627-228",
-        "code": "2627-228",
-        "title": "有關「主題學習周」活動安排通告",
-        "brief": "主題學習周「航天創未來」（12月16–18日）",
-        "deadline": "2026-12-14",
-        "audience": "school",
-        "deadline_display": "12月14日 (一)",
-        "days_left": 0
-      },
       {
         "key": "2627-222",
         "code": "2627-222",
@@ -53,7 +43,7 @@
         "deadline": "2026-12-21",
         "audience": "school",
         "deadline_display": "12月21日 (一)",
-        "days_left": 7
+        "days_left": 6
       },
       {
         "key": "NOTICE_WINTER_UNIFORM_20261202",
@@ -63,7 +53,7 @@
         "deadline": "2027-01-02",
         "audience": "school",
         "deadline_display": "1月2日 (六)",
-        "days_left": 19
+        "days_left": 18
       }
     ]
   }
