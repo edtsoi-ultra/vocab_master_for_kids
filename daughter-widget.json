@@ -2,8 +2,20 @@
   "service": "daughter-school",
   "student": "2A",
   "edition": "home",
-  "updated": "2026-12-14T06:29:43.551537+08:00",
-  "homework": [],
+  "updated": "2026-12-14T10:09:59.153410+00:00",
+  "homework": [
+    {
+      "key": "CHI_VIDEO_2",
+      "subject": "中文",
+      "title": "中文視訊二",
+      "due": "2027-01-02",
+      "status": "pending",
+      "subject_en": "Chinese",
+      "title_en": "Chinese Video Task 2",
+      "due_display": "1月2日 (六)",
+      "days_left": 19
+    }
+  ],
   "upcoming": [
     {
       "key": "ENG_DICT_4",
