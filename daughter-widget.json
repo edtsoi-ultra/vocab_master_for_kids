@@ -2,7 +2,7 @@
   "service": "daughter-school",
   "student": "2A",
   "edition": "home",
-  "updated": "2026-12-17T06:29:39.780560+08:00",
+  "updated": "2026-12-17T10:12:14.355264+00:00",
   "homework": [
     {
       "key": "CHI_VIDEO_2",
@@ -14,6 +14,17 @@
       "title_en": "Chinese Video Task 2",
       "due_display": "1月2日 (六)",
       "days_left": 16
+    },
+    {
+      "key": "ENG_VIDEO_2",
+      "subject": "英文",
+      "title": "英文科 Video Homework(2) My family",
+      "due": "2027-01-05",
+      "status": "pending",
+      "subject_en": "English",
+      "title_en": "English Video Homework (2) My family",
+      "due_display": "1月5日 (二)",
+      "days_left": 19
     }
   ],
   "upcoming": [],
