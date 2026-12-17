@@ -2,7 +2,7 @@
   "service": "daughter-school-detail",
   "student": "2A",
   "edition": "home",
-  "updated": "2026-12-17T06:29:39.780560+08:00",
+  "updated": "2026-12-17T10:12:14.355264+00:00",
   "homework": [
     {
       "key": "CHI_VIDEO_2",
@@ -20,6 +20,25 @@
         "講述要覆蓋五個元素：時間順序、人物、地點、事情和感受；圖3要講清意外經過、身邊人的反應和自己的感受，圖4要帶出最後明白的道理。",
         "練習時計時：全長約1分鐘，不可超過1分15秒。先逐圖練習，再連貫講一次；超時就精簡內容，不要加快語速。",
         "拍攝與上載：須一次過拍攝完成，不可加入剪接效果；望向鏡頭、咬字清晰，配合表情和手勢；可以準備一件輔助工具（例如把四幅圖印出來）幫助講述。截止日期為2027年1月2日（星期六），拍好後盡早上載到 Google Classroom，不要等到最後一天。"
+      ],
+      "source": "Google Classroom 功課指示"
+    },
+    {
+      "key": "ENG_VIDEO_2",
+      "subject": "英文",
+      "title": "英文科 Video Homework(2) My family",
+      "due": "2027-01-05",
+      "status": "pending",
+      "subject_en": "English",
+      "title_en": "English Video Homework (2) My family",
+      "due_display": "1月5日 (二)",
+      "days_left": 19,
+      "detail": "「英文科 Video Homework(2) My family」（羅欣怡老師發佈，Classroom 頁只顯示發佈時間上午10:39，未顯示日期；沒有顯示分數）｜截止日期：2027年1月5日（星期二）（以 Classroom 頁首「截止日期：2027年1月5日」為準）。\n\n老師指示（原文）：「Due date: 5 January, 2026 (Tuesday)\n*Teachers will evaluate and provide feedback based on students' video performances. Relevant grades and comments will be released at a later date, at which time parents are kindly requested to review and sign them.」\n（注意：指示文字寫「5 January, 2026」，但 2026年1月5日是星期一，與括號內的星期二不符；2027年1月5日才是星期二，與頁首截止日期一致，故年份應為 2027。）\n\n附件工作紙「2627 P2 Video Homework 2.pdf」（2頁，Sam Shui Natives Association Huen King Wing School，2026-27 2nd term，P2 English Video Homework (2) My family）：第1頁有姓名／班別／日期欄及詞彙庫，涵蓋四組詞彙：家庭成員、香港地點、職業名稱、交通工具，以及喜歡家人的原因（例如準備膳食、努力工作養家、悉心照顧、教導許多事情）。第2頁為「My family」講述結構：(1) 問候及自我介紹（姓名和班別）；(2) 介紹主題；(3) 家人居住的地方；(4)–(6) 介紹兩位家人，每位包括其職業、工作地點及上班的交通方式；(7) 結尾感受：說出喜歡家人的原因，最後致謝。\n\n繳交方式：功課頁「你的作業」顯示「已指派」，須以「新增或建立」附加短片，再按「標示為完成」；頁面沒有「繳交／Turn in」按鈕。功課頁及工作紙均沒有註明短片長度、檔案格式或大小限制。",
+      "hints": [
+        "先按工作紙的七個部分列出講述大綱：問候及自我介紹、介紹主題、家人居住的地方、兩位家人的職業／工作地點／上班交通方式，最後以喜歡家人的原因作結並致謝；只列要點，不要先寫完整句子。",
+        "先熟讀詞彙庫四組詞彙：家庭成員、香港地點、職業名稱、交通工具；不熟悉的詞語逐個讀熟，再按大綱逐部分練習講述。",
+        "拍攝前先完整綵排數次：望向鏡頭、咬字清晰、聲量適中，逐部分講完才接下一部分；如中途出錯，重新拍攝完整一段，不要拼湊。",
+        "截止日期為2027年1月5日（星期二）：指示文字的年份寫了「2026」，與頁首日期不符，應以頁首的2027年為準。拍好後經 Classroom「新增或建立」附加短片，再按「標示為完成」，不要等到最後一天。"
       ],
       "source": "Google Classroom 功課指示"
     }
