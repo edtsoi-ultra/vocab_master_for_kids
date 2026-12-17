@@ -2,7 +2,7 @@
   "service": "school-2a-widget",
   "student": "2A",
   "edition": "school",
-  "updated": "2026-12-17T10:12:14.355264+00:00",
+  "updated": "2026-12-17T12:54:57.986158+00:00",
   "homework": [
     {
       "key": "CHI_VIDEO_2",
@@ -27,7 +27,21 @@
       "days_left": 19
     }
   ],
-  "upcoming": [],
+  "upcoming": [
+    {
+      "key": "CHI_DICT_20270107",
+      "type": "默書",
+      "subject": "中文",
+      "title": "中文默書（第五次）",
+      "date": "2027-01-07",
+      "scope": "二上一冊第五、六課",
+      "type_en": "Dictation",
+      "subject_en": "Chinese",
+      "title_en": "Chinese Dictation 5",
+      "date_display": "1月7日 (四)",
+      "days_left": 21
+    }
+  ],
   "notices": {
     "new_count": 2,
     "latest_title": "學校旅行事項（大棠郊野公園）",
