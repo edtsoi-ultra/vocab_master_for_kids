@@ -2,7 +2,7 @@
   "service": "daughter-school-detail",
   "student": "2A",
   "edition": "home",
-  "updated": "2026-12-19T06:29:35.903030+08:00",
+  "updated": "2026-12-19T19:54:31.383464+08:00",
   "homework": [
     {
       "key": "CHI_VIDEO_2",
@@ -21,7 +21,7 @@
         "練習時計時：全長約1分鐘，不可超過1分15秒。先逐圖練習，再連貫講一次；超時就精簡內容，不要加快語速。",
         "拍攝與上載：須一次過拍攝完成，不可加入剪接效果；望向鏡頭、咬字清晰，配合表情和手勢；可以準備一件輔助工具（例如把四幅圖印出來）幫助講述。截止日期為2027年1月2日（星期六），拍好後盡早上載到 Google Classroom，不要等到最後一天。"
       ],
-      "source": "Google Classroom 功課指示"
+      "source": "Google Classroom 功課指示｜2026-12-19 經 Classroom 上載短片並繳交，頁面核實為「已繳交」（Eddie 指示直接繳交）"
     },
     {
       "key": "ENG_VIDEO_2",
@@ -173,6 +173,23 @@
       ],
       "source_tier": "verified_capture",
       "source": "學校默書範圍紙（二年級 第二學習階段 第五次默書範圍）— 2026-12-17 核實"
+    },
+    {
+      "key": "CHI_PROGRESS_2",
+      "type": "進評",
+      "subject": "中文",
+      "title": "中文進評二",
+      "date": "2027-01-14",
+      "scope": "單元三、七",
+      "type_en": "Formative Assessment",
+      "subject_en": "Chinese",
+      "title_en": "Chinese Formative Assessment 2",
+      "date_display": "1月14日 (四)",
+      "days_left": 26,
+      "public_detail": "中文進評二 — 1月14日（星期四），範圍：單元三、七。",
+      "detail": "中文進評二 — 1月14日（星期四），範圍：單元三、七。日期同範圍由 Eddie 於 2026-12-19 口述確認；學校通告／手冊到手後再核實補充。",
+      "source_tier": "verified_capture",
+      "source": "Eddie 口述 2026-12-19（中文進評二：1月14日，範圍單元三、七）"
     }
   ],
   "notices": {
