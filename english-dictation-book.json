@@ -1,0 +1,236 @@
+{
+ "source": "English dictation book — 2A Unit 5-6, 2B Unit 1/3/4/5 (no 2B Unit 2). Given by Eddie 2026-10-24 as a full-book PDF; OCR-extracted and verified (qta_pdf1). Fun Dictation parts are blank in the book and are not included.",
+ "units": [
+  {
+   "id": "2A-U5",
+   "title": "2A Unit 5 Getting Around",
+   "words": [
+    "by Light Rail",
+    "by minibus",
+    "on foot",
+    "by taxi",
+    "by school bus",
+    "by bicycle",
+    "by cable car",
+    "by plane",
+    "Mong Kok",
+    "Sha Tin",
+    "Chai Wan",
+    "Tuen Mun",
+    "Cheung Chau",
+    "in Kowloon",
+    "convenient",
+    "clean"
+   ],
+   "sentences": [
+    "Where do you live?",
+    "I live in Tai Po.",
+    "It is in the New Territories.",
+    "How do you go to school?",
+    "We go to the library by bus or by car.",
+    "I like travelling around by MTR.",
+    "I love going around by tram because it is cheap.",
+    "We can see trams in Central.",
+    "I cycle to school because I want to save pocket money.",
+    "Why do you like going around by car?",
+    "Going around by MTR is fun and cheap."
+   ],
+   "recite": [
+    "Disneyland is on Lantau Island. You may go there by MTR or by bus. It is convenient."
+   ]
+  },
+  {
+   "id": "2A-U6",
+   "title": "2A Unit 6 What do they do?",
+   "words": [
+    "a nurse",
+    "a waiter",
+    "parcels",
+    "a firefighter",
+    "a postman",
+    "help sick people",
+    "serve people",
+    "uniform",
+    "a shopkeeper",
+    "a driver",
+    "a chef",
+    "a dentist",
+    "a pilot",
+    "smart",
+    "ice cream",
+    "hospital"
+   ],
+   "sentences": [
+    "A waitress works at a restaurant.",
+    "A postman takes letters to people.",
+    "A doctor works at a hospital.",
+    "I want to be a singer when I grow up!",
+    "A police officer catches thieves.",
+    "He is a minibus driver.",
+    "A vet helps sick animals.",
+    "My father goes on a patrol with his police dog.",
+    "He helps keep the area safe.",
+    "She always gives us candies.",
+    "What are your parents' job?（原文如此）"
+   ],
+   "recite": [
+    "My father is an English teacher. He teaches children at school. He loves playing games with students."
+   ]
+  },
+  {
+   "id": "2B-U1",
+   "title": "2B Unit 1 Enjoy the Weather",
+   "words": [
+    "cool",
+    "warm",
+    "wet",
+    "hot",
+    "sunny",
+    "windy",
+    "a raincoat",
+    "a jacket",
+    "sunglasses",
+    "boots",
+    "trainers",
+    "a vest",
+    "a coat",
+    "a scarf",
+    "thirsty",
+    "clouds"
+   ],
+   "sentences": [
+    "What is the weather like today?",
+    "It is cold and dry in Hong Kong.",
+    "She has gloves and scarves.",
+    "His sunglasses are black.",
+    "It is always wet and warm in spring.",
+    "Please ask the rain to come back!",
+    "Ben looks out of the window.",
+    "The dark clouds feel sad and leave the sky.",
+    "Ben wants to go to the park with his dad.",
+    "There are many trees and flowers.",
+    "They can't go to the park because it is raining."
+   ],
+   "recite": [
+    "It is cloudy and wet. Dad buys an umbrella for Ben. He likes it very much. What a memorable day!"
+   ]
+  },
+  {
+   "id": "2B-U3",
+   "title": "2B Unit 3 Time to Sleep",
+   "words": [
+    "go to bed",
+    "do my homework",
+    "go home",
+    "go to school",
+    "have dinner",
+    "have lunch",
+    "have breakfast",
+    "wash my face",
+    "have a shower",
+    "brush my teeth",
+    "get up",
+    "get dressed",
+    "do exercise",
+    "snacks",
+    "take a nap",
+    "at noon"
+   ],
+   "sentences": [
+    "What time is it?",
+    "It is seven thirty in the morning.",
+    "I have lunch at twelve o'clock.",
+    "Tina has dinner at six fifteen in the evening.",
+    "We go to bed at eleven forty-five at night.",
+    "What time do you go to school?",
+    "School starts at eight ten in the morning.",
+    "Our friends are coming soon.",
+    "Owen does his homework from three o'clock to four fifty.",
+    "Do you want to come and play on Saturday?",
+    "Rose and Oliver look tired.",
+    "Owl sleeps during the day."
+   ],
+   "recite": [
+    "First, I have some bread with jam at seven o'clock. It tastes good. Then, I get dressed at eight twenty."
+   ]
+  },
+  {
+   "id": "2B-U4",
+   "title": "2B Unit 4 Happy Together",
+   "words": [
+    "have painting lessons",
+    "visit my grandparents",
+    "have dancing lessons",
+    "have computer lessons",
+    "study with my tutor",
+    "Wednesday",
+    "Thursday",
+    "Saturday",
+    "Sunday",
+    "holiday",
+    "busy",
+    "free",
+    "calendar",
+    "evening",
+    "letter",
+    "usually"
+   ],
+   "sentences": [
+    "What do you usually do on Tuesday?",
+    "She wants to meet her friends on Monday.",
+    "Ryan usually goes to the library on Friday.",
+    "He does not play the piano.",
+    "They have swimming classes at the weekend.",
+    "I play football every Wednesday.",
+    "Maggie hopes to see us in Hong Kong.",
+    "School life in UK is fine.（原文如此）",
+    "Lucas has a bun for breakfast on a sunny morning.",
+    "What does your aunt usually do at the weekend?",
+    "Do you have any after-school activities on these two days?",
+    "Easter is a public holiday."
+   ],
+   "recite": [
+    "I play basketball at eleven o'clock in the morning. Then, I study with my tutor at one o'clock. What a great day!"
+   ]
+  },
+  {
+   "id": "2B-U5",
+   "title": "2B Unit 5 Home sweet Home",
+   "words": [
+    "a mat",
+    "a mirror",
+    "a bathroom",
+    "a bedroom",
+    "a wardrobe",
+    "a dining room",
+    "a dining table",
+    "a kitchen",
+    "a stove",
+    "an air conditioner",
+    "a sofa",
+    "a sitting room",
+    "messy",
+    "clothes",
+    "boxes",
+    "a balcony"
+   ],
+   "sentences": [
+    "Welcome to our new home.",
+    "It is very messy here.",
+    "Let's tidy up the flat first.",
+    "Please help me pick up the rubbish near the sofa.",
+    "Please clean the dining table.",
+    "May I go to the balcony?",
+    "I have many toys in my bedroom.",
+    "It is late. I must go home now.",
+    "Please come and play again.",
+    "May I go next door to play with our neighbour?",
+    "No, you may not.",
+    "Mum, may I watch TV?"
+   ],
+   "recite": [
+    "First, please pick up the toys near the wardrobe. Then, you may go to the sitting room and watch TV. What a busy day!"
+   ]
+  }
+ ]
+}
