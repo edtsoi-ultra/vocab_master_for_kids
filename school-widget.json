@@ -2,7 +2,7 @@
   "service": "school-2a-widget",
   "student": "2A",
   "edition": "school",
-  "updated": "2026-12-19T06:29:35.903030+08:00",
+  "updated": "2026-12-19T19:54:31.383464+08:00",
   "homework": [
     {
       "key": "CHI_VIDEO_2",
@@ -40,6 +40,19 @@
       "title_en": "Chinese Dictation 5",
       "date_display": "1月7日 (四)",
       "days_left": 19
+    },
+    {
+      "key": "CHI_PROGRESS_2",
+      "type": "進評",
+      "subject": "中文",
+      "title": "中文進評二",
+      "date": "2027-01-14",
+      "scope": "單元三、七",
+      "type_en": "Formative Assessment",
+      "subject_en": "Chinese",
+      "title_en": "Chinese Formative Assessment 2",
+      "date_display": "1月14日 (四)",
+      "days_left": 26
     }
   ],
   "notices": {
