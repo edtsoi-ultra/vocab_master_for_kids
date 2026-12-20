@@ -2,19 +2,8 @@
   "service": "school-2a-widget",
   "student": "2A",
   "edition": "school",
-  "updated": "2026-12-20T06:29:42.889090+08:00",
+  "updated": "2026-12-20T12:01:06.681426+00:00",
   "homework": [
-    {
-      "key": "CHI_VIDEO_2",
-      "subject": "中文",
-      "title": "中文視訊二",
-      "due": "2027-01-02",
-      "status": "pending",
-      "subject_en": "Chinese",
-      "title_en": "Chinese Video Task 2",
-      "due_display": "1月2日 (六)",
-      "days_left": 13
-    },
     {
       "key": "ENG_VIDEO_2",
       "subject": "英文",
