@@ -2,7 +2,7 @@
   "service": "school-2a-widget",
   "student": "2A",
   "edition": "school",
-  "updated": "2026-12-21T06:29:38.771908+08:00",
+  "updated": "2026-12-22T06:29:38.514837+08:00",
   "homework": [
     {
       "key": "ENG_VIDEO_2",
@@ -13,7 +13,7 @@
       "subject_en": "English",
       "title_en": "English Video Homework (2) My family",
       "due_display": "1月5日 (二)",
-      "days_left": 15
+      "days_left": 14
     }
   ],
   "upcoming": [
@@ -28,7 +28,7 @@
       "subject_en": "Chinese",
       "title_en": "Chinese Dictation 5",
       "date_display": "1月7日 (四)",
-      "days_left": 17
+      "days_left": 16
     },
     {
       "key": "CHI_PROGRESS_2",
@@ -41,24 +41,14 @@
       "subject_en": "Chinese",
       "title_en": "Chinese Formative Assessment 2",
       "date_display": "1月14日 (四)",
-      "days_left": 24
+      "days_left": 23
     }
   ],
   "notices": {
-    "new_count": 2,
-    "latest_title": "學校旅行事項（大棠郊野公園）",
-    "latest_date": "2026-12-21",
+    "new_count": 1,
+    "latest_title": "有關彈性更換冬季校服安排",
+    "latest_date": "2027-01-02",
     "items": [
-      {
-        "key": "2627-222",
-        "code": "2627-222",
-        "title": "學校旅行事項（大棠郊野公園）",
-        "brief": "學校旅行：12月21日（一）大棠郊野公園",
-        "deadline": "2026-12-21",
-        "audience": "school",
-        "deadline_display": "12月21日 (一)",
-        "days_left": 0
-      },
       {
         "key": "NOTICE_WINTER_UNIFORM_20261202",
         "code": "學校宣布",
@@ -67,7 +57,7 @@
         "deadline": "2027-01-02",
         "audience": "school",
         "deadline_display": "1月2日 (六)",
-        "days_left": 12
+        "days_left": 11
       }
     ]
   }
