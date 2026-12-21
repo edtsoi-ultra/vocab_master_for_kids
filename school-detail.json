@@ -2,7 +2,7 @@
   "service": "school-2a-detail",
   "student": "2A",
   "edition": "school",
-  "updated": "2026-12-21T06:29:38.771908+08:00",
+  "updated": "2026-12-22T06:29:38.514837+08:00",
   "homework": [
     {
       "key": "ENG_VIDEO_2",
@@ -13,7 +13,7 @@
       "subject_en": "English",
       "title_en": "English Video Homework (2) My family",
       "due_display": "1月5日 (二)",
-      "days_left": 15,
+      "days_left": 14,
       "detail": "「英文科 Video Homework(2) My family」（羅欣怡老師發佈，Classroom 頁只顯示發佈時間上午10:39，未顯示日期；沒有顯示分數）｜截止日期：2027年1月5日（星期二）（以 Classroom 頁首「截止日期：2027年1月5日」為準）。\n\n老師指示（原文）：「Due date: 5 January, 2026 (Tuesday)\n*Teachers will evaluate and provide feedback based on students' video performances. Relevant grades and comments will be released at a later date, at which time parents are kindly requested to review and sign them.」\n（注意：指示文字寫「5 January, 2026」，但 2026年1月5日是星期一，與括號內的星期二不符；2027年1月5日才是星期二，與頁首截止日期一致，故年份應為 2027。）\n\n附件工作紙「2627 P2 Video Homework 2.pdf」（2頁，Sam Shui Natives Association Huen King Wing School，2026-27 2nd term，P2 English Video Homework (2) My family）：第1頁有姓名／班別／日期欄及詞彙庫，涵蓋四組詞彙：家庭成員、香港地點、職業名稱、交通工具，以及喜歡家人的原因（例如準備膳食、努力工作養家、悉心照顧、教導許多事情）。第2頁為「My family」講述結構：(1) 問候及自我介紹（姓名和班別）；(2) 介紹主題；(3) 家人居住的地方；(4)–(6) 介紹兩位家人，每位包括其職業、工作地點及上班的交通方式；(7) 結尾感受：說出喜歡家人的原因，最後致謝。\n\n繳交方式：功課頁「你的作業」顯示「已指派」，須以「新增或建立」附加短片，再按「標示為完成」；頁面沒有「繳交／Turn in」按鈕。功課頁及工作紙均沒有註明短片長度、檔案格式或大小限制。",
       "hints": [
         "先按工作紙的七個部分列出講述大綱：問候及自我介紹、介紹主題、家人居住的地方、兩位家人的職業／工作地點／上班交通方式，最後以喜歡家人的原因作結並致謝；只列要點，不要先寫完整句子。",
@@ -36,7 +36,7 @@
       "subject_en": "Chinese",
       "title_en": "Chinese Dictation 5",
       "date_display": "1月7日 (四)",
-      "days_left": 17,
+      "days_left": 16,
       "detail": "第五次默書（1月7日，星期四）範圍 — 詞語：二上一冊第五、六課（12 個）；讀默課文：第六課（P.56 第二段及 P.63 第二、三節）；背默課文：第五課（P.57 第三段）；趣味默書：寫出五個「A一A」式詞語（不可重複丙部）。",
       "practice": [
         {
@@ -154,36 +154,15 @@
       "subject_en": "Chinese",
       "title_en": "Chinese Formative Assessment 2",
       "date_display": "1月14日 (四)",
-      "days_left": 24,
+      "days_left": 23,
       "detail": "中文進評二 — 1月14日（星期四），範圍：單元三、七。",
       "source_tier": "verified_capture",
       "source": "Eddie 口述 2026-12-19（中文進評二：1月14日，範圍單元三、七）"
     }
   ],
   "notices": {
-    "new_count": 2,
+    "new_count": 1,
     "items": [
-      {
-        "key": "2627-222",
-        "code": "2627-222",
-        "title": "學校旅行事項（大棠郊野公園）",
-        "brief": "學校旅行：12月21日（一）大棠郊野公園",
-        "deadline": "2026-12-21",
-        "audience": "school",
-        "deadline_display": "12月21日 (一)",
-        "days_left": 0,
-        "source_tier": "verified_capture",
-        "source": "eClass 通告原文",
-        "detail": "學校旅行於2026年12月21日（星期一）舉行，地點為大棠郊野公園。學生須穿著學校運動服及運動鞋，08:10到校集合、08:25出發，切勿遲到。當日沒有校車服務，家長須自行安排交通。學校提供免費午膳；學生須自備水壺（至少500毫升）、紙巾、毛巾、帽、雨具及膠袋。燒烤場地：如欲燒烤須自備食物，炭由學校提供。一至二年級約15:00返抵學校，三至六年級約15:30。活動費用為$40（經Alipay繳付）。如紅／黑雨、八號或以上颱風信號或教育局停課宣布生效，旅行取消並改為正常上課日。",
-        "points": [
-          "旅行日期：2026年12月21日（星期一），地點大棠郊野公園",
-          "穿學校運動服＋運動鞋；08:10到校集合、08:25出發，切勿遲到",
-          "當日無校車服務，須自行安排交通；P1–P2 約 15:00 返校",
-          "學校提供免費午膳；自備水壺（≥500ml）、紙巾、毛巾、帽、雨具、膠袋；燒烤須自備食物",
-          "費用 $40（經 Alipay 繳付）；回條截止 2026-12-11",
-          "惡劣天氣（紅／黑雨、八號風球或停課）則取消旅行，改為正常上課"
-        ]
-      },
       {
         "key": "NOTICE_WINTER_UNIFORM_20261202",
         "code": "學校宣布",
@@ -192,7 +171,7 @@
         "deadline": "2027-01-02",
         "audience": "school",
         "deadline_display": "1月2日 (六)",
-        "days_left": 12,
+        "days_left": 11,
         "source_tier": "verified_capture",
         "source": "eClass 通告原文",
         "detail": "學校宣布（2026-12-02 發出）：「有關彈性更換冬季校服安排」。因應近日天氣轉涼，由2026年12月3日（星期四）至2027年1月2日（星期六）為彈性更換冬季校服期。期間家長可按當天之天氣及子女之體質，決定子女穿著夏季或冬季校服回校；惟須穿著整套夏季或整套冬季校服，不可混合穿著。",
