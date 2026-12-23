@@ -1,39 +1,39 @@
 {
- "updated": "2026-12-23T06:13:48.959191+08:00",
+ "updated": "2026-12-24T06:13:48.167546+08:00",
  "technical": {
   "status": "ok",
-  "data_date": "2026-12-22",
+  "data_date": "2026-12-23",
   "tickers": {
    "AAPL": {
     "symbol": "AAPL",
     "tier": "mag7",
-    "score": 53.2,
+    "score": 54.4,
     "band": "中性",
-    "close": 341.54,
-    "sma50": 345.61,
+    "close": 342.43,
+    "sma50": 345.63,
     "subs": {
      "trend": 0.4,
-     "mom": -0.41,
-     "str": -0.21,
-     "vol": -0.09,
-     "pos": 0.7,
-     "vola": 0.44
+     "mom": -0.4,
+     "str": -0.22,
+     "vol": 0.04,
+     "pos": 0.71,
+     "vola": 0.52
     },
     "trend_formula": "standard",
     "divergence_detail": {
      "warn_items": [],
      "death_cross": null
     },
-    "rsi": 49.0,
+    "rsi": 50.0,
     "adx": 18.0,
-    "pct52": 85.0,
-    "range_pos": 85.0,
-    "history_days": 501,
+    "pct52": 86.0,
+    "range_pos": 86.0,
+    "history_days": 500,
     "degraded": [],
     "data_quality": [],
     "flags": [],
     "divergence": false,
-    "subs_row": "趨+0.4 動-0.4 強-0.2 量-0.1 位+0.7 波+0.4",
+    "subs_row": "趨+0.4 動-0.4 強-0.2 量+0.0 位+0.7 波+0.5",
     "sample_ok": true,
     "warnings": [],
     "severe": false
@@ -41,35 +41,39 @@
    "MSFT": {
     "symbol": "MSFT",
     "tier": "mag7",
-    "score": 56.2,
+    "score": 56.3,
     "band": "偏強",
-    "close": 458.91,
-    "sma50": 498.66,
+    "close": 460.21,
+    "sma50": 498.69,
     "subs": {
      "trend": 0.4,
-     "mom": 0.35,
+     "mom": 0.36,
      "str": -0.51,
-     "vol": 0.13,
-     "pos": 0.05,
-     "vola": -0.66
+     "vol": 0.12,
+     "pos": 0.06,
+     "vola": -0.63
     },
     "trend_formula": "standard",
     "divergence_detail": {
      "warn_items": [],
      "death_cross": null
     },
-    "rsi": 46.0,
+    "rsi": 47.0,
     "adx": 26.0,
-    "pct52": 56.0,
-    "range_pos": 52.0,
-    "history_days": 501,
+    "pct52": 57.0,
+    "range_pos": 53.0,
+    "history_days": 500,
     "degraded": [],
-    "data_quality": [],
+    "data_quality": [
+     "低流動性"
+    ],
     "flags": [],
     "divergence": false,
-    "subs_row": "趨+0.4 動+0.3 強-0.5 量+0.1 位+0.1 波-0.7",
+    "subs_row": "趨+0.4 動+0.4 強-0.5 量+0.1 位+0.1 波-0.6",
     "sample_ok": true,
-    "warnings": [],
+    "warnings": [
+     "低流動性"
+    ],
     "severe": false
    },
    "GOOGL": {
@@ -77,14 +81,14 @@
     "tier": "mag7",
     "score": 36.6,
     "band": "偏弱",
-    "close": 289.92,
-    "sma50": 295.01,
+    "close": 289.42,
+    "sma50": 295.0,
     "subs": {
      "trend": -1.0,
-     "mom": 0.45,
+     "mom": 0.44,
      "str": 0.15,
-     "vol": -0.08,
-     "pos": -0.61,
+     "vol": -0.07,
+     "pos": -0.62,
      "vola": -0.58
     },
     "trend_formula": "standard",
@@ -95,30 +99,34 @@
     "rsi": 54.0,
     "adx": 16.0,
     "pct52": 13.0,
-    "range_pos": 20.0,
-    "history_days": 501,
+    "range_pos": 19.0,
+    "history_days": 500,
     "degraded": [],
-    "data_quality": [],
+    "data_quality": [
+     "低流動性"
+    ],
     "flags": [],
     "divergence": false,
-    "subs_row": "趨-1.0 動+0.5 強+0.1 量-0.1 位-0.6 波-0.6",
+    "subs_row": "趨-1.0 動+0.4 強+0.1 量-0.1 位-0.6 波-0.6",
     "sample_ok": true,
-    "warnings": [],
+    "warnings": [
+     "低流動性"
+    ],
     "severe": false
    },
    "AMZN": {
     "symbol": "AMZN",
     "tier": "mag7",
-    "score": 77.9,
+    "score": 77.7,
     "band": "強勢",
-    "close": 272.83,
-    "sma50": 257.0,
+    "close": 273.24,
+    "sma50": 257.01,
     "subs": {
      "trend": 1.0,
-     "mom": 0.55,
+     "mom": 0.56,
      "str": 0,
-     "vol": 0.33,
-     "pos": 0.74,
+     "vol": 0.3,
+     "pos": 0.75,
      "vola": -0.08
     },
     "trend_formula": "standard",
@@ -132,14 +140,14 @@
     "adx": 10.0,
     "pct52": 97.0,
     "range_pos": 87.0,
-    "history_days": 501,
+    "history_days": 500,
     "degraded": [],
     "data_quality": [],
     "flags": [
      "布林上破"
     ],
     "divergence": false,
-    "subs_row": "趨+1.0 動+0.6 強+0.0 量+0.3 位+0.7 波-0.1",
+    "subs_row": "趨+1.0 動+0.6 強+0.0 量+0.3 位+0.8 波-0.1",
     "sample_ok": true,
     "warnings": [
      "布林上破",
@@ -150,17 +158,17 @@
    "META": {
     "symbol": "META",
     "tier": "mag7",
-    "score": 80.7,
+    "score": 80.4,
     "band": "強勢",
-    "close": 732.04,
-    "sma50": 649.56,
+    "close": 730.22,
+    "sma50": 649.52,
     "subs": {
      "trend": 1.0,
-     "mom": 0.62,
+     "mom": 0.61,
      "str": 0.35,
-     "vol": 0.29,
-     "pos": 0.64,
-     "vola": 0.02
+     "vol": 0.26,
+     "pos": 0.62,
+     "vola": -0.02
     },
     "trend_formula": "standard",
     "divergence_detail": {
@@ -172,18 +180,15 @@
     "rsi": 68.0,
     "adx": 22.0,
     "pct52": 95.0,
-    "range_pos": 82.0,
-    "history_days": 501,
+    "range_pos": 81.0,
+    "history_days": 500,
     "degraded": [],
     "data_quality": [],
-    "flags": [
-     "布林上破"
-    ],
+    "flags": [],
     "divergence": false,
-    "subs_row": "趨+1.0 動+0.6 強+0.3 量+0.3 位+0.6 波+0.0",
+    "subs_row": "趨+1.0 動+0.6 強+0.3 量+0.3 位+0.6 波-0.0",
     "sample_ok": true,
     "warnings": [
-     "布林上破",
      "高位"
     ],
     "severe": false
@@ -191,33 +196,33 @@
    "NVDA": {
     "symbol": "NVDA",
     "tier": "mag7",
-    "score": 28.6,
+    "score": 29.6,
     "band": "弱勢",
-    "close": 134.93,
-    "sma50": 170.55,
+    "close": 140.81,
+    "sma50": 170.67,
     "subs": {
      "trend": -1.0,
-     "mom": 0.31,
+     "mom": 0.35,
      "str": -0.91,
      "vol": 0.31,
-     "pos": -0.74,
-     "vola": -0.84
+     "pos": -0.64,
+     "vola": -0.83
     },
     "trend_formula": "standard",
     "divergence_detail": {
      "warn_items": [],
      "death_cross": null
     },
-    "rsi": 43.0,
+    "rsi": 46.0,
     "adx": 37.0,
-    "pct52": 4.0,
-    "range_pos": 13.0,
-    "history_days": 501,
+    "pct52": 5.0,
+    "range_pos": 18.0,
+    "history_days": 500,
     "degraded": [],
     "data_quality": [],
     "flags": [],
     "divergence": false,
-    "subs_row": "趨-1.0 動+0.3 強-0.9 量+0.3 位-0.7 波-0.8",
+    "subs_row": "趨-1.0 動+0.3 強-0.9 量+0.3 位-0.6 波-0.8",
     "sample_ok": true,
     "warnings": [],
     "severe": false
@@ -225,17 +230,17 @@
    "TSLA": {
     "symbol": "TSLA",
     "tier": "mag7",
-    "score": 71.1,
+    "score": 71.4,
     "band": "強勢",
-    "close": 392.16,
-    "sma50": 382.07,
+    "close": 394.02,
+    "sma50": 382.1,
     "subs": {
      "trend": 1.0,
-     "mom": 0.46,
+     "mom": 0.47,
      "str": 0.04,
      "vol": 0.24,
-     "pos": -0.01,
-     "vola": -0.64
+     "pos": 0.01,
+     "vola": -0.61
     },
     "trend_formula": "standard",
     "divergence_detail": {
@@ -244,14 +249,14 @@
     },
     "rsi": 55.0,
     "adx": 13.0,
-    "pct52": 54.0,
-    "range_pos": 49.0,
-    "history_days": 501,
+    "pct52": 56.0,
+    "range_pos": 50.0,
+    "history_days": 500,
     "degraded": [],
     "data_quality": [],
     "flags": [],
     "divergence": false,
-    "subs_row": "趨+1.0 動+0.5 強+0.0 量+0.2 位-0.0 波-0.6",
+    "subs_row": "趨+1.0 動+0.5 強+0.0 量+0.2 位+0.0 波-0.6",
     "sample_ok": true,
     "warnings": [],
     "severe": false
@@ -259,16 +264,16 @@
    "SPCX": {
     "symbol": "SPCX",
     "tier": "wishlist",
-    "score": 64.8,
+    "score": 67.6,
     "band": "偏強",
-    "close": 150.35,
-    "sma50": 141.55,
+    "close": 154.91,
+    "sma50": 141.64,
     "subs": {
      "trend": 0.1,
-     "mom": 0.5,
-     "str": 0.01,
-     "vol": 0.73,
-     "pos": -0.18,
+     "mom": 0.55,
+     "str": 0.05,
+     "vol": 0.89,
+     "pos": -0.1,
      "vola": 0.68
     },
     "trend_formula": "degraded",
@@ -276,10 +281,10 @@
      "warn_items": [],
      "death_cross": null
     },
-    "rsi": 58.0,
-    "adx": 12.0,
-    "pct52": 72.0,
-    "range_pos": 41.0,
+    "rsi": 62.0,
+    "adx": 13.0,
+    "pct52": 85.0,
+    "range_pos": 45.0,
     "history_days": 134,
     "degraded": [
      "歷史得 134 日，無 200 日線"
@@ -287,7 +292,7 @@
     "data_quality": [],
     "flags": [],
     "divergence": false,
-    "subs_row": "趨+0.1 動+0.5 強+0.0 量+0.7 位-0.2 波+0.7",
+    "subs_row": "趨+0.1 動+0.6 強+0.1 量+0.9 位-0.1 波+0.7",
     "sample_ok": false,
     "warnings": [],
     "severe": false
@@ -295,16 +300,16 @@
    "SNDK": {
     "symbol": "SNDK",
     "tier": "wishlist",
-    "score": 34.2,
+    "score": 34.5,
     "band": "偏弱",
-    "close": 86.34,
-    "sma50": 117.08,
+    "close": 87.32,
+    "sma50": 117.1,
     "subs": {
      "trend": -1.0,
-     "mom": 0.3,
+     "mom": 0.31,
      "str": -0.34,
-     "vol": 0.02,
-     "pos": -0.57,
+     "vol": 0.03,
+     "pos": -0.56,
      "vola": -0.56
     },
     "trend_formula": "standard",
@@ -314,7 +319,7 @@
     },
     "rsi": 42.0,
     "adx": 22.0,
-    "pct52": 27.0,
+    "pct52": 28.0,
     "range_pos": 22.0,
     "history_days": 467,
     "degraded": [],
@@ -331,12 +336,12 @@
     "tier": "holdings",
     "score": 40.4,
     "band": "偏弱",
-    "close": 8.45,
+    "close": 8.49,
     "sma50": 9.49,
     "subs": {
      "trend": 0.4,
      "mom": -0.47,
-     "str": -0.25,
+     "str": -0.26,
      "vol": -0.4,
      "pos": 0.26,
      "vola": -0.96
@@ -346,18 +351,18 @@
      "warn_items": [],
      "death_cross": null
     },
-    "rsi": 44.0,
+    "rsi": 45.0,
     "adx": 19.0,
     "pct52": 62.0,
     "range_pos": 63.0,
-    "history_days": 501,
+    "history_days": 500,
     "degraded": [],
     "data_quality": [
      "低流動性"
     ],
     "flags": [],
     "divergence": false,
-    "subs_row": "趨+0.4 動-0.5 強-0.2 量-0.4 位+0.3 波-1.0",
+    "subs_row": "趨+0.4 動-0.5 強-0.3 量-0.4 位+0.3 波-1.0",
     "sample_ok": true,
     "warnings": [
      "低流動性"
@@ -393,16 +398,16 @@
    "BUG": {
     "symbol": "BUG",
     "tier": "holdings",
-    "score": 74.4,
+    "score": 76.0,
     "band": "強勢",
-    "close": 60.09,
-    "sma50": 49.85,
+    "close": 60.64,
+    "sma50": 49.86,
     "subs": {
      "trend": 1.0,
-     "mom": 0.61,
+     "mom": 0.63,
      "str": 0.25,
-     "vol": 0.16,
-     "pos": 0.98,
+     "vol": 0.33,
+     "pos": 1.0,
      "vola": -0.72
     },
     "trend_formula": "standard",
@@ -412,18 +417,21 @@
      ],
      "death_cross": null
     },
-    "rsi": 67.0,
+    "rsi": 69.0,
     "adx": 19.0,
     "pct52": 100.0,
-    "range_pos": 99.0,
-    "history_days": 501,
+    "range_pos": 100.0,
+    "history_days": 500,
     "degraded": [],
     "data_quality": [],
-    "flags": [],
+    "flags": [
+     "52週新高"
+    ],
     "divergence": false,
-    "subs_row": "趨+1.0 動+0.6 強+0.2 量+0.2 位+1.0 波-0.7",
+    "subs_row": "趨+1.0 動+0.6 強+0.2 量+0.3 位+1.0 波-0.7",
     "sample_ok": true,
     "warnings": [
+     "52週新高",
      "高位"
     ],
     "severe": false
@@ -431,50 +439,54 @@
    "BYND": {
     "symbol": "BYND",
     "tier": "holdings",
-    "score": 34.5,
-    "band": "偏弱",
-    "close": 6.87,
-    "sma50": 6.5,
+    "score": 27.8,
+    "band": "弱勢",
+    "close": 6.43,
+    "sma50": 6.49,
     "subs": {
-     "trend": -0.4,
-     "mom": -0.41,
-     "str": 0.88,
-     "vol": -0.29,
-     "pos": -0.8,
-     "vola": -0.96
+     "trend": -1.0,
+     "mom": -0.44,
+     "str": 0.86,
+     "vol": -0.28,
+     "pos": -0.82,
+     "vola": -1.0
     },
     "trend_formula": "standard",
     "divergence_detail": {
      "warn_items": [],
      "death_cross": null
     },
-    "rsi": 49.0,
-    "adx": 37.0,
-    "pct52": 11.0,
-    "range_pos": 10.0,
-    "history_days": 501,
+    "rsi": 47.0,
+    "adx": 36.0,
+    "pct52": 8.0,
+    "range_pos": 9.0,
+    "history_days": 500,
     "degraded": [],
-    "data_quality": [],
+    "data_quality": [
+     "低流動性"
+    ],
     "flags": [],
     "divergence": false,
-    "subs_row": "趨-0.4 動-0.4 強+0.9 量-0.3 位-0.8 波-1.0",
+    "subs_row": "趨-1.0 動-0.4 強+0.9 量-0.3 位-0.8 波-1.0",
     "sample_ok": true,
-    "warnings": [],
+    "warnings": [
+     "低流動性"
+    ],
     "severe": false
    },
    "CIBR": {
     "symbol": "CIBR",
     "tier": "holdings",
-    "score": 74.9,
+    "score": 76.9,
     "band": "強勢",
-    "close": 116.94,
-    "sma50": 102.22,
+    "close": 118.21,
+    "sma50": 102.25,
     "subs": {
      "trend": 1.0,
-     "mom": 0.61,
-     "str": 0.3,
-     "vol": 0.19,
-     "pos": 0.96,
+     "mom": 0.63,
+     "str": 0.31,
+     "vol": 0.37,
+     "pos": 1.0,
      "vola": -0.72
     },
     "trend_formula": "standard",
@@ -484,18 +496,21 @@
      ],
      "death_cross": null
     },
-    "rsi": 67.0,
+    "rsi": 70.0,
     "adx": 21.0,
     "pct52": 100.0,
-    "range_pos": 98.0,
-    "history_days": 501,
+    "range_pos": 100.0,
+    "history_days": 500,
     "degraded": [],
     "data_quality": [],
-    "flags": [],
+    "flags": [
+     "52週新高"
+    ],
     "divergence": false,
-    "subs_row": "趨+1.0 動+0.6 強+0.3 量+0.2 位+1.0 波-0.7",
+    "subs_row": "趨+1.0 動+0.6 強+0.3 量+0.4 位+1.0 波-0.7",
     "sample_ok": true,
     "warnings": [
+     "52週新高",
      "高位"
     ],
     "severe": false
@@ -503,28 +518,28 @@
    "ISRG": {
     "symbol": "ISRG",
     "tier": "holdings",
-    "score": 68.4,
+    "score": 69.4,
     "band": "偏強",
-    "close": 431.72,
-    "sma50": 430.23,
+    "close": 436.0,
+    "sma50": 430.32,
     "subs": {
      "trend": 1.0,
-     "mom": 0.47,
+     "mom": 0.49,
      "str": 0.12,
-     "vol": 0.61,
-     "pos": -0.24,
-     "vola": -0.24
+     "vol": 0.62,
+     "pos": -0.2,
+     "vola": -0.16
     },
     "trend_formula": "standard",
     "divergence_detail": {
      "warn_items": [],
      "death_cross": null
     },
-    "rsi": 56.0,
+    "rsi": 58.0,
     "adx": 15.0,
-    "pct52": 50.0,
-    "range_pos": 38.0,
-    "history_days": 501,
+    "pct52": 53.0,
+    "range_pos": 40.0,
+    "history_days": 500,
     "degraded": [],
     "data_quality": [],
     "flags": [],
@@ -537,50 +552,54 @@
    "KO": {
     "symbol": "KO",
     "tier": "holdings",
-    "score": 46.4,
+    "score": 47.2,
     "band": "中性",
-    "close": 93.28,
+    "close": 93.59,
     "sma50": 94.94,
     "subs": {
      "trend": 0.4,
-     "mom": -0.48,
+     "mom": -0.46,
      "str": -0.33,
-     "vol": -0.42,
-     "pos": 0.61,
-     "vola": -0.1
+     "vol": -0.46,
+     "pos": 0.63,
+     "vola": 0.03
     },
     "trend_formula": "standard",
     "divergence_detail": {
      "warn_items": [],
      "death_cross": null
     },
-    "rsi": 43.0,
+    "rsi": 45.0,
     "adx": 21.0,
-    "pct52": 85.0,
-    "range_pos": 81.0,
-    "history_days": 501,
+    "pct52": 87.0,
+    "range_pos": 82.0,
+    "history_days": 500,
     "degraded": [],
-    "data_quality": [],
+    "data_quality": [
+     "低流動性"
+    ],
     "flags": [],
     "divergence": false,
-    "subs_row": "趨+0.4 動-0.5 強-0.3 量-0.4 位+0.6 波-0.1",
+    "subs_row": "趨+0.4 動-0.5 強-0.3 量-0.5 位+0.6 波+0.0",
     "sample_ok": true,
-    "warnings": [],
+    "warnings": [
+     "低流動性"
+    ],
     "severe": false
    },
    "LEN": {
     "symbol": "LEN",
     "tier": "holdings",
-    "score": 7.9,
+    "score": 9.6,
     "band": "弱勢",
-    "close": 62.76,
-    "sma50": 80.33,
+    "close": 63.32,
+    "sma50": 80.34,
     "subs": {
      "trend": -1.0,
-     "mom": -0.72,
+     "mom": -0.7,
      "str": -0.42,
-     "vol": -1.0,
-     "pos": -1.0,
+     "vol": -0.82,
+     "pos": -0.99,
      "vola": -0.98
     },
     "trend_formula": "standard",
@@ -588,22 +607,20 @@
      "warn_items": [],
      "death_cross": null
     },
-    "rsi": 23.0,
+    "rsi": 25.0,
     "adx": 24.0,
-    "pct52": 0.0,
-    "range_pos": 0.0,
-    "history_days": 501,
+    "pct52": 1.0,
+    "range_pos": 1.0,
+    "history_days": 500,
     "degraded": [],
     "data_quality": [],
     "flags": [
-     "52週新低",
      "RSI超賣"
     ],
     "divergence": false,
-    "subs_row": "趨-1.0 動-0.7 強-0.4 量-1.0 位-1.0 波-1.0",
+    "subs_row": "趨-1.0 動-0.7 強-0.4 量-0.8 位-1.0 波-1.0",
     "sample_ok": true,
     "warnings": [
-     "52週新低",
      "RSI超賣"
     ],
     "severe": false
@@ -611,35 +628,35 @@
    "NFLX": {
     "symbol": "NFLX",
     "tier": "holdings",
-    "score": 53.9,
-    "band": "中性",
-    "close": 63.2,
-    "sma50": 62.61,
+    "score": 55.2,
+    "band": "偏強",
+    "close": 64.75,
+    "sma50": 62.64,
     "subs": {
      "trend": -0.4,
-     "mom": 0.49,
-     "str": 0.27,
+     "mom": 0.54,
+     "str": 0.28,
      "vol": 0.72,
-     "pos": -0.75,
-     "vola": -0.01
+     "pos": -0.69,
+     "vola": 0.02
     },
     "trend_formula": "standard",
     "divergence_detail": {
      "warn_items": [],
      "death_cross": null
     },
-    "rsi": 58.0,
+    "rsi": 62.0,
     "adx": 20.0,
-    "pct52": 13.0,
-    "range_pos": 13.0,
-    "history_days": 501,
+    "pct52": 15.0,
+    "range_pos": 16.0,
+    "history_days": 500,
     "degraded": [],
     "data_quality": [],
     "flags": [
      "布林上破"
     ],
     "divergence": false,
-    "subs_row": "趨-0.4 動+0.5 強+0.3 量+0.7 位-0.8 波-0.0",
+    "subs_row": "趨-0.4 動+0.5 強+0.3 量+0.7 位-0.7 波+0.0",
     "sample_ok": true,
     "warnings": [
      "布林上破"
@@ -649,16 +666,16 @@
    "SYM": {
     "symbol": "SYM",
     "tier": "holdings",
-    "score": 21.7,
+    "score": 21.5,
     "band": "弱勢",
-    "close": 34.03,
+    "close": 33.62,
     "sma50": 36.71,
     "subs": {
      "trend": -1.0,
-     "mom": -0.45,
+     "mom": -0.46,
      "str": -0.36,
-     "vol": -0.3,
-     "pos": -0.84,
+     "vol": -0.29,
+     "pos": -0.86,
      "vola": -0.29
     },
     "trend_formula": "standard",
@@ -666,16 +683,16 @@
      "warn_items": [],
      "death_cross": null
     },
-    "rsi": 46.0,
+    "rsi": 45.0,
     "adx": 22.0,
     "pct52": 4.0,
-    "range_pos": 8.0,
-    "history_days": 501,
+    "range_pos": 7.0,
+    "history_days": 500,
     "degraded": [],
     "data_quality": [],
     "flags": [],
     "divergence": false,
-    "subs_row": "趨-1.0 動-0.5 強-0.4 量-0.3 位-0.8 波-0.3",
+    "subs_row": "趨-1.0 動-0.5 強-0.4 量-0.3 位-0.9 波-0.3",
     "sample_ok": true,
     "warnings": [],
     "severe": false
@@ -683,33 +700,33 @@
    "TQQQ": {
     "symbol": "TQQQ",
     "tier": "holdings",
-    "score": 41.8,
+    "score": 43.1,
     "band": "偏弱",
-    "close": 52.08,
-    "sma50": 56.72,
+    "close": 53.72,
+    "sma50": 56.75,
     "subs": {
      "trend": -1.0,
-     "mom": 0.41,
-     "str": 0.38,
-     "vol": 0.11,
-     "pos": -0.42,
-     "vola": -0.76
+     "mom": 0.44,
+     "str": 0.39,
+     "vol": 0.12,
+     "pos": -0.36,
+     "vola": -0.71
     },
     "trend_formula": "standard",
     "divergence_detail": {
      "warn_items": [],
      "death_cross": null
     },
-    "rsi": 51.0,
+    "rsi": 53.0,
     "adx": 23.0,
-    "pct52": 27.0,
-    "range_pos": 29.0,
-    "history_days": 501,
+    "pct52": 32.0,
+    "range_pos": 32.0,
+    "history_days": 500,
     "degraded": [],
     "data_quality": [],
     "flags": [],
     "divergence": false,
-    "subs_row": "趨-1.0 動+0.4 強+0.4 量+0.1 位-0.4 波-0.8",
+    "subs_row": "趨-1.0 動+0.4 強+0.4 量+0.1 位-0.4 波-0.7",
     "sample_ok": true,
     "warnings": [],
     "severe": false
@@ -717,28 +734,28 @@
    "TXG": {
     "symbol": "TXG",
     "tier": "holdings",
-    "score": 70.6,
+    "score": 71.3,
     "band": "強勢",
-    "close": 69.07,
-    "sma50": 64.67,
+    "close": 70.37,
+    "sma50": 64.7,
     "subs": {
      "trend": 1.0,
-     "mom": 0.48,
+     "mom": 0.51,
      "str": 0.25,
-     "vol": 0.45,
-     "pos": 0.3,
-     "vola": -0.59
+     "vol": 0.47,
+     "pos": 0.33,
+     "vola": -0.57
     },
     "trend_formula": "standard",
     "divergence_detail": {
      "warn_items": [],
      "death_cross": null
     },
-    "rsi": 57.0,
+    "rsi": 59.0,
     "adx": 19.0,
-    "pct52": 85.0,
-    "range_pos": 65.0,
-    "history_days": 501,
+    "pct52": 87.0,
+    "range_pos": 66.0,
+    "history_days": 500,
     "degraded": [],
     "data_quality": [],
     "flags": [],
@@ -751,16 +768,16 @@
    "VOO": {
     "symbol": "VOO",
     "tier": "holdings",
-    "score": 47.0,
+    "score": 49.7,
     "band": "中性",
-    "close": 669.94,
-    "sma50": 680.36,
+    "close": 675.39,
+    "sma50": 680.47,
     "subs": {
      "trend": -0.4,
-     "mom": 0.42,
-     "str": -0.63,
-     "vol": 0.31,
-     "pos": 0.32,
+     "mom": 0.45,
+     "str": -0.62,
+     "vol": 0.53,
+     "pos": 0.4,
      "vola": -0.85
     },
     "trend_formula": "standard",
@@ -768,16 +785,16 @@
      "warn_items": [],
      "death_cross": null
     },
-    "rsi": 52.0,
-    "adx": 30.0,
-    "pct52": 44.0,
-    "range_pos": 66.0,
-    "history_days": 501,
+    "rsi": 54.0,
+    "adx": 29.0,
+    "pct52": 48.0,
+    "range_pos": 70.0,
+    "history_days": 500,
     "degraded": [],
     "data_quality": [],
     "flags": [],
     "divergence": false,
-    "subs_row": "趨-0.4 動+0.4 強-0.6 量+0.3 位+0.3 波-0.8",
+    "subs_row": "趨-0.4 動+0.5 強-0.6 量+0.5 位+0.4 波-0.8",
     "sample_ok": true,
     "warnings": [],
     "severe": false
@@ -785,17 +802,17 @@
    "VT": {
     "symbol": "VT",
     "tier": "holdings",
-    "score": 40.4,
+    "score": 43.0,
     "band": "偏弱",
-    "close": 148.8,
-    "sma50": 152.34,
+    "close": 149.89,
+    "sma50": 152.37,
     "subs": {
      "trend": -1.0,
-     "mom": 0.38,
-     "str": -0.52,
-     "vol": 0.37,
-     "pos": 0.04,
-     "vola": -0.7
+     "mom": 0.41,
+     "str": -0.5,
+     "vol": 0.54,
+     "pos": 0.11,
+     "vola": -0.67
     },
     "trend_formula": "standard",
     "divergence_detail": {
@@ -807,18 +824,18 @@
       "days_remaining": 0
      }
     },
-    "rsi": 49.0,
+    "rsi": 51.0,
     "adx": 26.0,
-    "pct52": 37.0,
-    "range_pos": 52.0,
-    "history_days": 501,
+    "pct52": 39.0,
+    "range_pos": 56.0,
+    "history_days": 500,
     "degraded": [],
     "data_quality": [],
     "flags": [
      "死叉（5日內）"
     ],
     "divergence": false,
-    "subs_row": "趨-1.0 動+0.4 強-0.5 量+0.4 位+0.0 波-0.7",
+    "subs_row": "趨-1.0 動+0.4 強-0.5 量+0.5 位+0.1 波-0.7",
     "sample_ok": true,
     "warnings": [
      "死叉（5日內）"
@@ -828,33 +845,33 @@
    "XLV": {
     "symbol": "XLV",
     "tier": "holdings",
-    "score": 46.9,
+    "score": 47.8,
     "band": "中性",
-    "close": 178.54,
-    "sma50": 181.67,
+    "close": 179.76,
+    "sma50": 181.7,
     "subs": {
      "trend": 0.4,
-     "mom": -0.47,
-     "str": -0.28,
-     "vol": 0.01,
-     "pos": 0.52,
-     "vola": -0.63
+     "mom": -0.43,
+     "str": -0.29,
+     "vol": -0.01,
+     "pos": 0.58,
+     "vola": -0.58
     },
     "trend_formula": "standard",
     "divergence_detail": {
      "warn_items": [],
      "death_cross": null
     },
-    "rsi": 45.0,
+    "rsi": 48.0,
     "adx": 20.0,
-    "pct52": 86.0,
-    "range_pos": 76.0,
-    "history_days": 501,
+    "pct52": 89.0,
+    "range_pos": 79.0,
+    "history_days": 500,
     "degraded": [],
     "data_quality": [],
     "flags": [],
     "divergence": false,
-    "subs_row": "趨+0.4 動-0.5 強-0.3 量+0.0 位+0.5 波-0.6",
+    "subs_row": "趨+0.4 動-0.4 強-0.3 量-0.0 位+0.6 波-0.6",
     "sample_ok": true,
     "warnings": [],
     "severe": false
