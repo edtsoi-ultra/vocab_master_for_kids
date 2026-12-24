@@ -2,7 +2,7 @@
   "service": "daughter-school",
   "student": "2A",
   "edition": "home",
-  "updated": "2026-12-24T06:29:39.566701+08:00",
+  "updated": "2026-12-25T06:29:37.281696+08:00",
   "homework": [
     {
       "key": "ENG_VIDEO_2",
@@ -13,7 +13,7 @@
       "subject_en": "English",
       "title_en": "English Video Homework (2) My family",
       "due_display": "1月5日 (二)",
-      "days_left": 12
+      "days_left": 11
     }
   ],
   "upcoming": [
@@ -28,7 +28,7 @@
       "subject_en": "Chinese",
       "title_en": "Chinese Dictation 5",
       "date_display": "1月7日 (四)",
-      "days_left": 14
+      "days_left": 13
     },
     {
       "key": "CHI_PROGRESS_2",
@@ -41,7 +41,7 @@
       "subject_en": "Chinese",
       "title_en": "Chinese Formative Assessment 2",
       "date_display": "1月14日 (四)",
-      "days_left": 21
+      "days_left": 20
     }
   ],
   "notices": {
@@ -57,7 +57,7 @@
         "deadline": "2027-01-02",
         "audience": "school",
         "deadline_display": "1月2日 (六)",
-        "days_left": 9
+        "days_left": 8
       }
     ]
   }
