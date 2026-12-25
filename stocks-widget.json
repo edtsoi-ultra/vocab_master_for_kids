@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T06:13:55.142636+08:00",
+ "updated": "2026-12-26T06:13:50.583120+08:00",
  "technical": {
   "status": "ok",
   "data_date": "2026-12-24",
@@ -851,14 +851,14 @@
    "VT": {
     "symbol": "VT",
     "tier": "holdings",
-    "score": 44.8,
-    "band": "偏弱",
+    "score": 50.8,
+    "band": "中性",
     "close": 150.92,
     "sma50": 152.01,
     "subs": {
      "trend": -1.0,
      "mom": 0.45,
-     "str": -0.4,
+     "str": 0.4,
      "vol": 0.49,
      "pos": 0.19,
      "vola": -0.56
@@ -879,7 +879,7 @@
     ],
     "flags": [],
     "divergence": false,
-    "subs_row": "趨-1.0 動+0.5 強-0.4 量+0.5 位+0.2 波-0.6",
+    "subs_row": "趨-1.0 動+0.5 強+0.4 量+0.5 位+0.2 波-0.6",
     "sample_ok": true,
     "warnings": [
      "低流動性"
