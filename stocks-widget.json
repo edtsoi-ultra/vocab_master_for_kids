@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T06:13:50.583120+08:00",
+ "updated": "2026-12-27T21:27:16.158056+08:00",
  "technical": {
   "status": "ok",
   "data_date": "2026-12-24",
@@ -958,8 +958,8 @@
   }
  },
  "sentiment": {
-  "as_of": "2026-12-20",
-  "note": "2026-12-20 週報：SNDK 市場組維持偏淡（neg 0.68→0.72，+4pp），無翻轉、未達 gate（<20pp 跳升且無 pending 新狀態待確認）。SPCX 市場組維持中性（neg 0.32→0.30），無翻轉。員工組兩隻本週 N=0 樣本不足。顧客組：SNDK N=0（pending 中性保留）；SPCX Starlink 動態定價投訴仍為主題但本週無新可數獨立樣本 N=2<5，只描述主題（pending 偏淡保留）。",
+  "as_of": "2026-12-27",
+  "note": "2026-12-27 週報：SNDK 市場組維持偏淡（neg 0.72→0.72，+0pp），無翻轉、未達 gate。SPCX 市場組維持中性（neg 0.30→0.24，-6pp），無翻轉。員工組兩隻本週 N=0 樣本不足。顧客組：SNDK N=0（pending 中性保留）；SPCX/Starlink N=3<5 只描述主題（Trustpilot 本週新評：客服只有 AI、漫遊速度慢、服務不穩；pending 偏淡保留）。",
   "states": {
    "AAPL": {
     "market": {
@@ -1012,7 +1012,7 @@
    "SNDK": {
     "market": {
      "conf": "低信心",
-     "driver": "N=30（IG/Threads/FB 熱帖，按互動量取，關鍵詞抽取），neg 0.72：Micron 12-17 業績警告近端 NAND 需求（出口管制、數據中心規則、消費需求弱）觸發板塊下跌，Wells Fargo 12-17 目標價 $163→$100（Equal Weight）、Bernstein $375→$160、Cantor $200→$170、Susquehanna $340→$275（維持 Positive）；好友靠 $88.9B 合約積壓、約 80% GM 地板價、約 3x 前瞻 P/E、Barclays Overweight $288。上週偏淡今週維持，無翻轉",
+     "driver": "N=25（IG/Threads/FB 熱帖，按互動量取上限，關鍵詞/情緒詞抽取），neg 0.72：12-22 因國會通過 AI 晶片出口管制法案（眾議院 331-0 送總統）+ NAND 現貨價急跌，SNDK 跌 6.0% 至 $86.34；Wedbush 指 NAND 係晶片組中最受中國需求放緩影響一環，SNDK 純 NAND 無 DRAM 分散；Wells Fargo 12-17 目標價 $163→$100、Cramer 12-22 指 Micron 優於 SNDK；好友靠 $88.9B 合約積壓（地板價 GM 約 80%）、共識平均目標 $220.45（25 位分析師）。上週偏淡今週維持，無翻轉",
      "neg_rate": 0.72,
      "state": "偏淡"
     },
@@ -1032,19 +1032,19 @@
    "SPCX": {
     "market": {
      "conf": "低信心",
-     "driver": "N=30（IG/Threads/FB 熱帖，按互動量取，關鍵詞抽取），neg 0.30：12-08 解禁 7.976 億股被吸納、其後連升至 12-18 $154、Starship Flight 16 預定 12-20；負面有估值約 53x TTM 銷售、Starlink 11 月新增用戶放慢（BofA tracker 約 28 萬 vs 10 月 42 萬+）、議員沽出報道。上週中性今週維持，無翻轉",
-     "neg_rate": 0.3,
+     "driver": "N=25（IG/Threads/FB 熱帖，按互動量取，關鍵詞抽取），neg 0.24：Starship Flight 16 首次雙回收（12-21 booster、12-22 ship 同塔接回，部署 24 顆 Starlink V3），12-23 股價 +3.03% 至 $154.91；Stifel 目標價 $190→$225（Buy）、Erste 升 Buy；負面主要係估值（Fool 指 Starlink+發射合計僅約 $36/股、現價已 price-in base/bull 之間）同後續解禁時間表。上週中性今週維持，無翻轉",
+     "neg_rate": 0.24,
      "state": "中性"
     },
     "employee": {
      "conf": "樣本不足",
-     "driver": "本週 Blind 無新評論（N=0）；背景不變：Blind 3.5★、WLB 2.2★",
+     "driver": "本週 Blind／Glassdoor 無可數新帖（N=0）；背景不變：Glassdoor WLB 2.6/5、71%推薦；近期評論主題仍係長工時／burnout 同領導文化",
      "neg_rate": null,
      "state": "樣本不足"
     },
     "customer": {
      "conf": "樣本不足",
-     "driver": "可數新獨立樣本 N=2（<5，不出狀態）：Starlink 動態定價鄉郊加價仍為主題（Residential Max $130→$156、$50→$60.50 等，PCMag/Business Insider/Benton 研究：非促銷價對約 3,560 萬地點上升）；本週無新一輪投訴爆發，pending 偏淡保留",
+     "driver": "可數新獨立樣本 N=3（<5，不出狀態）：Trustpilot 12-22/12-23 新評主題——客服只有 AI、無真人；Starlink Roam 速度 <7Mbps 但月費高；連線不穩。pending 偏淡保留",
      "neg_rate": null,
      "state": "樣本不足"
     }
