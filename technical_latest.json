@@ -2,27 +2,27 @@
  "AAPL": {
   "symbol": "AAPL",
   "tier": "mag7",
-  "score": 69.6,
+  "score": 67.9,
   "band": "偏強",
-  "close": 343.4,
-  "sma50": 345.72,
+  "close": 339.98,
+  "sma50": 345.66,
   "subs": {
    "trend": 0.4,
-   "mom": 0.41,
-   "str": 0.09,
-   "vol": 0.28,
-   "pos": 0.73,
-   "vola": 0.84
+   "mom": 0.36,
+   "str": -0.06,
+   "vol": 0.31,
+   "pos": 0.67,
+   "vola": 0.85
   },
   "trend_formula": "standard",
   "divergence_detail": {
    "warn_items": [],
    "death_cross": null
   },
-  "rsi": 51.0,
+  "rsi": 47.0,
   "adx": 14.0,
-  "pct52": 87.0,
-  "range_pos": 86.0,
+  "pct52": 81.0,
+  "range_pos": 83.0,
   "history_days": 501,
   "degraded": [],
   "data_quality": [],
@@ -32,17 +32,47 @@
  "MSFT": {
   "symbol": "MSFT",
   "tier": "mag7",
-  "score": 62.8,
+  "score": 64.9,
   "band": "偏強",
-  "close": 461.84,
-  "sma50": 492.8,
+  "close": 462.17,
+  "sma50": 491.37,
   "subs": {
    "trend": 0.4,
    "mom": 0.37,
-   "str": -0.3,
-   "vol": 0.56,
-   "pos": 0.07,
-   "vola": -0.07
+   "str": -0.25,
+   "vol": 0.76,
+   "pos": 0.08,
+   "vola": -0.01
+  },
+  "trend_formula": "standard",
+  "divergence_detail": {
+   "warn_items": [],
+   "death_cross": null
+  },
+  "rsi": 48.0,
+  "adx": 19.0,
+  "pct52": 58.0,
+  "range_pos": 54.0,
+  "history_days": 501,
+  "degraded": [],
+  "data_quality": [],
+  "flags": [],
+  "divergence": false
+ },
+ "GOOGL": {
+  "symbol": "GOOGL",
+  "tier": "mag7",
+  "score": 37.0,
+  "band": "偏弱",
+  "close": 282.05,
+  "sma50": 289.1,
+  "subs": {
+   "trend": -1.0,
+   "mom": 0.37,
+   "str": -0.04,
+   "vol": 0.26,
+   "pos": -0.72,
+   "vola": -0.25
   },
   "trend_formula": "standard",
   "divergence_detail": {
@@ -50,41 +80,9 @@
    "death_cross": null
   },
   "rsi": 47.0,
-  "adx": 20.0,
-  "pct52": 58.0,
-  "range_pos": 54.0,
-  "history_days": 501,
-  "degraded": [],
-  "data_quality": [
-   "低流動性"
-  ],
-  "flags": [],
-  "divergence": false
- },
- "GOOGL": {
-  "symbol": "GOOGL",
-  "tier": "mag7",
-  "score": 38.1,
-  "band": "偏弱",
-  "close": 285.55,
-  "sma50": 290.34,
-  "subs": {
-   "trend": -1.0,
-   "mom": 0.4,
-   "str": 0.07,
-   "vol": 0.22,
-   "pos": -0.67,
-   "vola": -0.29
-  },
-  "trend_formula": "standard",
-  "divergence_detail": {
-   "warn_items": [],
-   "death_cross": null
-  },
-  "rsi": 50.0,
-  "adx": 14.0,
-  "pct52": 12.0,
-  "range_pos": 16.0,
+  "adx": 13.0,
+  "pct52": 8.0,
+  "range_pos": 14.0,
   "history_days": 501,
   "degraded": [],
   "data_quality": [],
@@ -94,17 +92,17 @@
  "AMZN": {
   "symbol": "AMZN",
   "tier": "mag7",
-  "score": 80.2,
+  "score": 79.9,
   "band": "強勢",
-  "close": 273.99,
-  "sma50": 258.56,
+  "close": 271.84,
+  "sma50": 258.75,
   "subs": {
    "trend": 1.0,
-   "mom": 0.56,
-   "str": 0.03,
-   "vol": 0.34,
-   "pos": 0.76,
-   "vola": 0.64
+   "mom": 0.52,
+   "str": 0.04,
+   "vol": 0.39,
+   "pos": 0.71,
+   "vola": 0.66
   },
   "trend_formula": "standard",
   "divergence_detail": {
@@ -113,44 +111,40 @@
    ],
    "death_cross": null
   },
-  "rsi": 63.0,
+  "rsi": 60.0,
   "adx": 13.0,
-  "pct52": 97.0,
-  "range_pos": 88.0,
+  "pct52": 93.0,
+  "range_pos": 86.0,
   "history_days": 501,
   "degraded": [],
-  "data_quality": [
-   "低流動性"
-  ],
+  "data_quality": [],
   "flags": [],
   "divergence": false
  },
  "META": {
   "symbol": "META",
   "tier": "mag7",
-  "score": 82.3,
+  "score": 80.3,
   "band": "強勢",
-  "close": 722.07,
+  "close": 705.19,
   "sma50": 649.0,
   "subs": {
    "trend": 1.0,
-   "mom": 0.56,
-   "str": 0.49,
-   "vol": 0.34,
-   "pos": 0.56,
-   "vola": 0.52
+   "mom": 0.48,
+   "str": 0.46,
+   "vol": 0.35,
+   "pos": 0.43,
+   "vola": 0.42
   },
   "trend_formula": "standard",
   "divergence_detail": {
-   "warn_items": [
-    "pct52>=90"
-   ],
+   "warn_items": [],
    "death_cross": null
   },
-  "rsi": 63.0,
-  "adx": 26.0,
-  "pct52": 92.0,
-  "range_pos": 78.0,
+  "rsi": 57.0,
+  "adx": 25.0,
+  "pct52": 88.0,
+  "range_pos": 71.0,
   "history_days": 501,
   "degraded": [],
   "data_quality": [],
@@ -160,16 +154,16 @@
  "NVDA": {
   "symbol": "NVDA",
   "tier": "mag7",
-  "score": 32.9,
+  "score": 33.1,
   "band": "偏弱",
-  "close": 140.11,
-  "sma50": 164.22,
+  "close": 136.67,
+  "sma50": 162.61,
   "subs": {
    "trend": -1.0,
-   "mom": 0.35,
-   "str": -0.64,
-   "vol": 0.45,
-   "pos": -0.65,
+   "mom": 0.33,
+   "str": -0.59,
+   "vol": 0.51,
+   "pos": -0.71,
    "vola": -0.75
   },
   "trend_formula": "standard",
@@ -177,10 +171,10 @@
    "warn_items": [],
    "death_cross": null
   },
-  "rsi": 46.0,
-  "adx": 30.0,
-  "pct52": 5.0,
-  "range_pos": 17.0,
+  "rsi": 44.0,
+  "adx": 29.0,
+  "pct52": 4.0,
+  "range_pos": 15.0,
   "history_days": 501,
   "degraded": [],
   "data_quality": [],
@@ -190,62 +184,60 @@
  "TSLA": {
   "symbol": "TSLA",
   "tier": "mag7",
-  "score": 71.1,
+  "score": 72.0,
   "band": "強勢",
-  "close": 384.24,
-  "sma50": 384.03,
+  "close": 387.54,
+  "sma50": 384.42,
   "subs": {
    "trend": 1.0,
-   "mom": 0.41,
+   "mom": 0.43,
    "str": 0,
-   "vol": 0.15,
-   "pos": 0.07,
-   "vola": -0.19
+   "vol": 0.12,
+   "pos": 0.14,
+   "vola": 0.01
   },
   "trend_formula": "standard",
   "divergence_detail": {
    "warn_items": [],
    "death_cross": null
   },
-  "rsi": 51.0,
-  "adx": 11.0,
-  "pct52": 46.0,
-  "range_pos": 53.0,
+  "rsi": 52.0,
+  "adx": 10.0,
+  "pct52": 50.0,
+  "range_pos": 57.0,
   "history_days": 501,
   "degraded": [],
-  "data_quality": [
-   "低流動性"
-  ],
+  "data_quality": [],
   "flags": [],
   "divergence": false
  },
  "SPCX": {
   "symbol": "SPCX",
   "tier": "wishlist",
-  "score": 73.7,
+  "score": 70.5,
   "band": "強勢",
-  "close": 154.5,
-  "sma50": 141.87,
+  "close": 151.0,
+  "sma50": 141.93,
   "subs": {
    "trend": 1.0,
-   "mom": 0.54,
-   "str": 0.04,
-   "vol": 0.43,
-   "pos": -0.1,
-   "vola": 0.84
+   "mom": 0.47,
+   "str": 0.02,
+   "vol": 0.25,
+   "pos": -0.17,
+   "vola": 0.76
   },
   "trend_formula": "degraded",
   "divergence_detail": {
    "warn_items": [],
    "death_cross": null
   },
-  "rsi": 61.0,
+  "rsi": 56.0,
   "adx": 13.0,
-  "pct52": 81.0,
-  "range_pos": 45.0,
-  "history_days": 138,
+  "pct52": 72.0,
+  "range_pos": 41.0,
+  "history_days": 139,
   "degraded": [
-   "歷史得 138 日，無 200 日線"
+   "歷史得 139 日，無 200 日線"
   ],
   "data_quality": [],
   "flags": [],
@@ -254,28 +246,28 @@
  "SNDK": {
   "symbol": "SNDK",
   "tier": "wishlist",
-  "score": 35.1,
+  "score": 35.6,
   "band": "偏弱",
-  "close": 86.52,
-  "sma50": 110.11,
+  "close": 85.55,
+  "sma50": 108.4,
   "subs": {
    "trend": -1.0,
-   "mom": 0.3,
-   "str": -0.25,
-   "vol": -0.07,
+   "mom": 0.29,
+   "str": -0.22,
+   "vol": -0.05,
    "pos": -0.57,
-   "vola": -0.4
+   "vola": -0.36
   },
   "trend_formula": "standard",
   "divergence_detail": {
    "warn_items": [],
    "death_cross": null
   },
-  "rsi": 42.0,
-  "adx": 19.0,
-  "pct52": 26.0,
-  "range_pos": 22.0,
-  "history_days": 471,
+  "rsi": 41.0,
+  "adx": 18.0,
+  "pct52": 25.0,
+  "range_pos": 21.0,
+  "history_days": 472,
   "degraded": [],
   "data_quality": [],
   "flags": [],
@@ -284,27 +276,27 @@
  "ABSI": {
   "symbol": "ABSI",
   "tier": "holdings",
-  "score": 39.6,
+  "score": 37.1,
   "band": "偏弱",
-  "close": 7.9,
-  "sma50": 9.45,
+  "close": 7.69,
+  "sma50": 9.44,
   "subs": {
-   "trend": 0.4,
-   "mom": -0.51,
-   "str": -0.3,
-   "vol": -0.32,
-   "pos": 0.14,
-   "vola": -0.91
+   "trend": -0.4,
+   "mom": -0.52,
+   "str": -0.31,
+   "vol": 0.48,
+   "pos": 0.1,
+   "vola": -0.88
   },
   "trend_formula": "standard",
   "divergence_detail": {
    "warn_items": [],
    "death_cross": null
   },
-  "rsi": 41.0,
-  "adx": 20.0,
-  "pct52": 52.0,
-  "range_pos": 57.0,
+  "rsi": 40.0,
+  "adx": 21.0,
+  "pct52": 51.0,
+  "range_pos": 55.0,
   "history_days": 501,
   "degraded": [],
   "data_quality": [
@@ -319,7 +311,7 @@
   "score": null,
   "band": "資料不足",
   "insufficient_history": true,
-  "history_days": 27,
+  "history_days": 28,
   "close": null,
   "sma50": null,
   "subs": null,
@@ -336,17 +328,17 @@
  "BUG": {
   "symbol": "BUG",
   "tier": "holdings",
-  "score": 85.2,
+  "score": 86.6,
   "band": "強勢",
-  "close": 62.95,
-  "sma50": 51.06,
+  "close": 65.88,
+  "sma50": 51.48,
   "subs": {
    "trend": 1.0,
-   "mom": 0.67,
-   "str": 0.42,
-   "vol": 0.84,
+   "mom": 0.72,
+   "str": 0.5,
+   "vol": 0.92,
    "pos": 1.0,
-   "vola": -0.03
+   "vola": -0.11
   },
   "trend_formula": "standard",
   "divergence_detail": {
@@ -356,8 +348,8 @@
    ],
    "death_cross": null
   },
-  "rsi": 72.0,
-  "adx": 24.0,
+  "rsi": 76.0,
+  "adx": 26.0,
   "pct52": 100.0,
   "range_pos": 100.0,
   "history_days": 501,
@@ -365,56 +357,55 @@
   "data_quality": [],
   "flags": [
    "52週新高",
-   "RSI超買"
+   "RSI超買",
+   "布林上破"
   ],
   "divergence": true
  },
  "BYND": {
   "symbol": "BYND",
   "tier": "holdings",
-  "score": 26.1,
+  "score": 22.8,
   "band": "弱勢",
-  "close": 5.91,
-  "sma50": 6.43,
+  "close": 5.29,
+  "sma50": 6.41,
   "subs": {
    "trend": -1.0,
-   "mom": -0.47,
-   "str": 0.66,
-   "vol": -0.23,
-   "pos": -0.86,
-   "vola": -0.97
+   "mom": -0.51,
+   "str": 0.6,
+   "vol": -0.48,
+   "pos": -0.9,
+   "vola": -1.0
   },
   "trend_formula": "standard",
   "divergence_detail": {
    "warn_items": [],
    "death_cross": null
   },
-  "rsi": 44.0,
-  "adx": 31.0,
-  "pct52": 6.0,
-  "range_pos": 7.0,
+  "rsi": 41.0,
+  "adx": 29.0,
+  "pct52": 4.0,
+  "range_pos": 5.0,
   "history_days": 501,
   "degraded": [],
-  "data_quality": [
-   "低流動性"
-  ],
+  "data_quality": [],
   "flags": [],
   "divergence": false
  },
  "CIBR": {
   "symbol": "CIBR",
   "tier": "holdings",
-  "score": 81.9,
+  "score": 83.1,
   "band": "強勢",
-  "close": 120.64,
-  "sma50": 103.49,
+  "close": 124.3,
+  "sma50": 103.98,
   "subs": {
    "trend": 1.0,
-   "mom": 0.65,
-   "str": 0.48,
-   "vol": 0.64,
+   "mom": 0.69,
+   "str": 0.55,
+   "vol": 0.69,
    "pos": 1.0,
-   "vola": -0.43
+   "vola": -0.46
   },
   "trend_formula": "standard",
   "divergence_detail": {
@@ -424,8 +415,8 @@
    ],
    "death_cross": null
   },
-  "rsi": 71.0,
-  "adx": 25.0,
+  "rsi": 74.0,
+  "adx": 27.0,
   "pct52": 100.0,
   "range_pos": 100.0,
   "history_days": 501,
@@ -440,27 +431,27 @@
  "ISRG": {
   "symbol": "ISRG",
   "tier": "holdings",
-  "score": 73.1,
-  "band": "強勢",
-  "close": 432.49,
-  "sma50": 431.16,
+  "score": 66.7,
+  "band": "偏強",
+  "close": 429.76,
+  "sma50": 431.09,
   "subs": {
-   "trend": 1.0,
-   "mom": 0.46,
-   "str": 0.11,
-   "vol": 0.64,
-   "pos": -0.23,
-   "vola": 0.7
+   "trend": 0.4,
+   "mom": 0.44,
+   "str": 0.07,
+   "vol": 0.66,
+   "pos": -0.25,
+   "vola": 0.72
   },
   "trend_formula": "standard",
   "divergence_detail": {
    "warn_items": [],
    "death_cross": null
   },
-  "rsi": 55.0,
-  "adx": 15.0,
-  "pct52": 52.0,
-  "range_pos": 39.0,
+  "rsi": 53.0,
+  "adx": 14.0,
+  "pct52": 49.0,
+  "range_pos": 37.0,
   "history_days": 501,
   "degraded": [],
   "data_quality": [],
@@ -470,17 +461,49 @@
  "KO": {
   "symbol": "KO",
   "tier": "holdings",
-  "score": 66.3,
+  "score": 66.4,
   "band": "偏強",
-  "close": 94.7,
-  "sma50": 95.13,
+  "close": 94.11,
+  "sma50": 95.14,
   "subs": {
    "trend": 0.4,
+   "mom": 0.37,
+   "str": -0.17,
+   "vol": 0.04,
+   "pos": 0.66,
+   "vola": 0.76
+  },
+  "trend_formula": "standard",
+  "divergence_detail": {
+   "warn_items": [],
+   "death_cross": null
+  },
+  "rsi": 48.0,
+  "adx": 17.0,
+  "pct52": 88.0,
+  "range_pos": 83.0,
+  "history_days": 501,
+  "degraded": [],
+  "data_quality": [
+   "低流動性"
+  ],
+  "flags": [],
+  "divergence": false
+ },
+ "NFLX": {
+  "symbol": "NFLX",
+  "tier": "holdings",
+  "score": 54.8,
+  "band": "中性",
+  "close": 62.28,
+  "sma50": 61.93,
+  "subs": {
+   "trend": -0.4,
    "mom": 0.41,
-   "str": -0.21,
-   "vol": -0.0,
-   "pos": 0.7,
-   "vola": 0.7
+   "str": 0.34,
+   "vol": 0.59,
+   "pos": -0.78,
+   "vola": 0.52
   },
   "trend_formula": "standard",
   "divergence_detail": {
@@ -488,39 +511,9 @@
    "death_cross": null
   },
   "rsi": 51.0,
-  "adx": 18.0,
-  "pct52": 89.0,
-  "range_pos": 85.0,
-  "history_days": 501,
-  "degraded": [],
-  "data_quality": [],
-  "flags": [],
-  "divergence": false
- },
- "NFLX": {
-  "symbol": "NFLX",
-  "tier": "holdings",
-  "score": 54.5,
-  "band": "中性",
-  "close": 63.03,
-  "sma50": 62.08,
-  "subs": {
-   "trend": -0.4,
-   "mom": 0.44,
-   "str": 0.37,
-   "vol": 0.55,
-   "pos": -0.75,
-   "vola": 0.35
-  },
-  "trend_formula": "standard",
-  "divergence_detail": {
-   "warn_items": [],
-   "death_cross": null
-  },
-  "rsi": 54.0,
   "adx": 22.0,
-  "pct52": 13.0,
-  "range_pos": 12.0,
+  "pct52": 12.0,
+  "range_pos": 11.0,
   "history_days": 501,
   "degraded": [],
   "data_quality": [],
@@ -530,27 +523,27 @@
  "SYM": {
   "symbol": "SYM",
   "tier": "holdings",
-  "score": 36.9,
-  "band": "偏弱",
-  "close": 32.71,
-  "sma50": 36.24,
+  "score": 25.2,
+  "band": "弱勢",
+  "close": 32.13,
+  "sma50": 36.1,
   "subs": {
    "trend": -1.0,
-   "mom": 0.3,
+   "mom": -0.52,
    "str": -0.26,
-   "vol": 0.16,
-   "pos": -0.91,
-   "vola": 0.13
+   "vol": -0.03,
+   "pos": -0.93,
+   "vola": 0.17
   },
   "trend_formula": "standard",
   "divergence_detail": {
    "warn_items": [],
    "death_cross": null
   },
-  "rsi": 42.0,
+  "rsi": 40.0,
   "adx": 19.0,
   "pct52": 3.0,
-  "range_pos": 5.0,
+  "range_pos": 3.0,
   "history_days": 501,
   "degraded": [],
   "data_quality": [],
@@ -560,27 +553,27 @@
  "TQQQ": {
   "symbol": "TQQQ",
   "tier": "holdings",
-  "score": 43.2,
+  "score": 39.6,
   "band": "偏弱",
-  "close": 53.01,
-  "sma50": 55.13,
+  "close": 51.82,
+  "sma50": 54.75,
   "subs": {
    "trend": -1.0,
-   "mom": 0.42,
-   "str": 0.23,
-   "vol": 0.19,
-   "pos": -0.39,
-   "vola": -0.46
+   "mom": 0.4,
+   "str": -0.19,
+   "vol": 0.24,
+   "pos": -0.44,
+   "vola": -0.5
   },
   "trend_formula": "standard",
   "divergence_detail": {
    "warn_items": [],
    "death_cross": null
   },
-  "rsi": 52.0,
-  "adx": 19.0,
-  "pct52": 30.0,
-  "range_pos": 31.0,
+  "rsi": 50.0,
+  "adx": 17.0,
+  "pct52": 27.0,
+  "range_pos": 28.0,
   "history_days": 501,
   "degraded": [],
   "data_quality": [],
@@ -590,16 +583,16 @@
  "TXG": {
   "symbol": "TXG",
   "tier": "holdings",
-  "score": 72.7,
+  "score": 71.5,
   "band": "強勢",
-  "close": 72.69,
-  "sma50": 64.62,
+  "close": 71.94,
+  "sma50": 64.66,
   "subs": {
    "trend": 1.0,
-   "mom": 0.54,
-   "str": 0.3,
-   "vol": 0.31,
-   "pos": 0.39,
+   "mom": 0.52,
+   "str": 0.33,
+   "vol": 0.18,
+   "pos": 0.37,
    "vola": -0.3
   },
   "trend_formula": "standard",
@@ -607,10 +600,10 @@
    "warn_items": [],
    "death_cross": null
   },
-  "rsi": 61.0,
-  "adx": 20.0,
-  "pct52": 90.0,
-  "range_pos": 69.0,
+  "rsi": 60.0,
+  "adx": 21.0,
+  "pct52": 88.0,
+  "range_pos": 68.0,
   "history_days": 501,
   "degraded": [],
   "data_quality": [],
@@ -620,16 +613,16 @@
  "VOO": {
   "symbol": "VOO",
   "tier": "holdings",
-  "score": 51.3,
+  "score": 45.4,
   "band": "中性",
-  "close": 676.87,
-  "sma50": 677.93,
+  "close": 670.86,
+  "sma50": 677.26,
   "subs": {
    "trend": -1.0,
-   "mom": 0.45,
-   "str": 0.38,
-   "vol": 0.41,
-   "pos": 0.42,
+   "mom": 0.41,
+   "str": -0.34,
+   "vol": 0.51,
+   "pos": 0.33,
    "vola": -0.68
   },
   "trend_formula": "standard",
@@ -638,17 +631,19 @@
     "死叉"
    ],
    "death_cross": {
-    "days_ago": 0,
-    "days_remaining": 4
+    "days_ago": 1,
+    "days_remaining": 3
    }
   },
-  "rsi": 54.0,
-  "adx": 23.0,
-  "pct52": 49.0,
-  "range_pos": 71.0,
+  "rsi": 51.0,
+  "adx": 22.0,
+  "pct52": 43.0,
+  "range_pos": 66.0,
   "history_days": 501,
   "degraded": [],
-  "data_quality": [],
+  "data_quality": [
+   "低流動性"
+  ],
   "flags": [
    "死叉（5日內）"
   ],
@@ -657,27 +652,27 @@
  "VT": {
   "symbol": "VT",
   "tier": "holdings",
-  "score": 44.7,
+  "score": 44.4,
   "band": "偏弱",
-  "close": 150.06,
-  "sma50": 151.72,
+  "close": 148.98,
+  "sma50": 151.56,
   "subs": {
    "trend": -1.0,
-   "mom": 0.42,
-   "str": -0.3,
-   "vol": 0.33,
-   "pos": 0.13,
-   "vola": -0.33
+   "mom": 0.38,
+   "str": -0.27,
+   "vol": 0.38,
+   "pos": 0.05,
+   "vola": -0.32
   },
   "trend_formula": "standard",
   "divergence_detail": {
    "warn_items": [],
    "death_cross": null
   },
-  "rsi": 51.0,
+  "rsi": 48.0,
   "adx": 20.0,
-  "pct52": 38.0,
-  "range_pos": 56.0,
+  "pct52": 36.0,
+  "range_pos": 52.0,
   "history_days": 501,
   "degraded": [],
   "data_quality": [],
@@ -687,29 +682,27 @@
  "XLV": {
   "symbol": "XLV",
   "tier": "holdings",
-  "score": 71.3,
+  "score": 71.0,
   "band": "強勢",
-  "close": 181.71,
-  "sma50": 182.21,
+  "close": 180.7,
+  "sma50": 182.31,
   "subs": {
    "trend": 0.4,
-   "mom": 0.44,
-   "str": 0.14,
-   "vol": 0.52,
-   "pos": 0.66,
+   "mom": 0.4,
+   "str": 0.12,
+   "vol": 0.62,
+   "pos": 0.62,
    "vola": 0.37
   },
   "trend_formula": "standard",
   "divergence_detail": {
-   "warn_items": [
-    "pct52>=90"
-   ],
+   "warn_items": [],
    "death_cross": null
   },
-  "rsi": 53.0,
-  "adx": 16.0,
-  "pct52": 90.0,
-  "range_pos": 83.0,
+  "rsi": 50.0,
+  "adx": 15.0,
+  "pct52": 88.0,
+  "range_pos": 81.0,
   "history_days": 501,
   "degraded": [],
   "data_quality": [],
@@ -738,7 +731,7 @@
   "degraded": []
  },
  "_meta": {
-  "data_date": "2026-12-29",
-  "generated_at": "2026-12-30T06:13:37.412125+08:00"
+  "data_date": "2026-12-30",
+  "generated_at": "2026-12-31T06:13:36.856645+08:00"
  }
 }
