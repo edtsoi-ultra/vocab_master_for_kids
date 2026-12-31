@@ -2,20 +2,8 @@
   "service": "daughter-school",
   "student": "2A",
   "edition": "home",
-  "updated": "2026-12-31T06:29:48.121133+08:00",
-  "homework": [
-    {
-      "key": "ENG_VIDEO_2",
-      "subject": "英文",
-      "title": "英文科 Video Homework(2) My family",
-      "due": "2027-01-05",
-      "status": "pending",
-      "subject_en": "English",
-      "title_en": "English Video Homework (2) My family",
-      "due_display": "1月5日 (二)",
-      "days_left": 5
-    }
-  ],
+  "updated": "2026-12-31T10:10:46.072534+00:00",
+  "homework": [],
   "upcoming": [
     {
       "key": "CHI_DICT_20270107",
