@@ -1,16 +1,15 @@
 {
   "service": "card-repayment",
-  "updated": "2026-12-04T19:54:04.263941+08:00",
+  "updated": "2027-01-01T09:26:57.276697+08:00",
   "cards": [
     {
       "name": "HSBC",
       "tail": "group",
       "entries": [
         {
-          "due_date": "2026-12-11",
-          "amount": null,
-          "estimated": false,
-          "unknown": true
+          "due_date": "2027-01-11",
+          "amount": 69996,
+          "estimated": true
         }
       ]
     },
@@ -18,12 +17,6 @@
       "name": "WeWa",
       "tail": "4440/4457",
       "entries": [
-        {
-          "due_date": "2026-12-04",
-          "amount": null,
-          "estimated": false,
-          "unknown": true
-        },
         {
           "due_date": "2027-01-04",
           "amount": null,
@@ -49,10 +42,9 @@
       "tail": "51009",
       "entries": [
         {
-          "due_date": "2026-12-07",
-          "amount": null,
-          "estimated": false,
-          "unknown": true
+          "due_date": "2027-01-07",
+          "amount": 17499,
+          "estimated": true
         }
       ]
     },
@@ -61,7 +53,7 @@
       "tail": "7993",
       "entries": [
         {
-          "due_date": "2026-12-16",
+          "due_date": "2027-01-16",
           "amount": null,
           "estimated": false,
           "unknown": true
@@ -73,7 +65,7 @@
       "tail": "4011",
       "entries": [
         {
-          "due_date": "2026-12-19",
+          "due_date": "2027-01-19",
           "amount": null,
           "estimated": false,
           "unknown": true
@@ -85,7 +77,7 @@
       "tail": "4979",
       "entries": [
         {
-          "due_date": "2026-12-19",
+          "due_date": "2027-01-19",
           "amount": null,
           "estimated": false,
           "unknown": true
@@ -97,7 +89,7 @@
       "tail": "0856",
       "entries": [
         {
-          "due_date": "2026-12-21",
+          "due_date": "2027-01-21",
           "amount": null,
           "estimated": false,
           "unknown": true
@@ -109,7 +101,7 @@
       "tail": "8887",
       "entries": [
         {
-          "due_date": "2026-12-14",
+          "due_date": "2027-01-14",
           "amount": null,
           "estimated": false,
           "unknown": true
@@ -121,7 +113,7 @@
       "tail": "9006",
       "entries": [
         {
-          "due_date": "2026-12-11",
+          "due_date": "2027-01-11",
           "amount": null,
           "estimated": false,
           "unknown": true
@@ -145,7 +137,7 @@
       "tail": "1185",
       "entries": [
         {
-          "due_date": "2026-12-20",
+          "due_date": "2027-01-20",
           "amount": null,
           "estimated": false,
           "unknown": true
