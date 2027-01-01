@@ -2,7 +2,7 @@
   "service": "school-2a-detail",
   "student": "2A",
   "edition": "school",
-  "updated": "2027-01-01T06:29:38.926102+08:00",
+  "updated": "2027-01-02T06:29:35.036925+08:00",
   "homework": [],
   "upcoming": [
     {
@@ -16,7 +16,7 @@
       "subject_en": "Chinese",
       "title_en": "Chinese Dictation 5",
       "date_display": "1月7日 (四)",
-      "days_left": 6,
+      "days_left": 5,
       "detail": "第五次默書（1月7日，星期四）範圍 — 詞語：二上一冊第五、六課（12 個）；讀默課文：第六課（P.56 第二段及 P.63 第二、三節）；背默課文：第五課（P.57 第三段）；趣味默書：寫出五個「A一A」式詞語（不可重複丙部）。",
       "practice": [
         {
@@ -134,7 +134,7 @@
       "subject_en": "Chinese",
       "title_en": "Chinese Formative Assessment 2",
       "date_display": "1月14日 (四)",
-      "days_left": 13,
+      "days_left": 12,
       "detail": "中文進評二 — 1月14日（星期四），範圍：單元三、七。",
       "source_tier": "verified_capture",
       "source": "Eddie 口述 2026-12-19（中文進評二：1月14日，範圍單元三、七）"
@@ -151,7 +151,7 @@
         "deadline": "2027-01-02",
         "audience": "school",
         "deadline_display": "1月2日 (六)",
-        "days_left": 1,
+        "days_left": 0,
         "source_tier": "verified_capture",
         "source": "eClass 通告原文",
         "detail": "學校宣布（2026-12-02 發出）：「有關彈性更換冬季校服安排」。因應近日天氣轉涼，由2026年12月3日（星期四）至2027年1月2日（星期六）為彈性更換冬季校服期。期間家長可按當天之天氣及子女之體質，決定子女穿著夏季或冬季校服回校；惟須穿著整套夏季或整套冬季校服，不可混合穿著。",
