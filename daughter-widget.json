@@ -2,7 +2,7 @@
   "service": "daughter-school",
   "student": "2A",
   "edition": "home",
-  "updated": "2027-01-01T06:29:38.926102+08:00",
+  "updated": "2027-01-02T06:29:35.036925+08:00",
   "homework": [],
   "upcoming": [
     {
@@ -16,7 +16,7 @@
       "subject_en": "Chinese",
       "title_en": "Chinese Dictation 5",
       "date_display": "1月7日 (四)",
-      "days_left": 6
+      "days_left": 5
     },
     {
       "key": "CHI_PROGRESS_2",
@@ -29,7 +29,7 @@
       "subject_en": "Chinese",
       "title_en": "Chinese Formative Assessment 2",
       "date_display": "1月14日 (四)",
-      "days_left": 13
+      "days_left": 12
     }
   ],
   "notices": {
@@ -45,7 +45,7 @@
         "deadline": "2027-01-02",
         "audience": "school",
         "deadline_display": "1月2日 (六)",
-        "days_left": 1
+        "days_left": 0
       }
     ]
   }
